@@ -231,7 +231,7 @@ body.no-hero main{padding-top:64px}
 .cat-head{padding:56px 20px 40px;text-align:center}
 .cat-head h1{font-size:clamp(2.5rem,5vw,3.75rem);margin:10px 0 12px}
 .cat-head .cat-sub{color:var(--mut);font-size:1.2rem;max-width:56ch;margin:0 auto}
-.cat-banner{height:513px;background-size:contain;background-position:center;background-color:#f4f4f4;background-repeat:no-repeat}
+.cat-banner{height:513px;background-size:contain;background-position:center;background-color:#fff;background-repeat:no-repeat}
 /* support hero banner (DJI): shorter, ~493px, centred title + subtitle + search */
 .support-hero{position:relative;height:493px;background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff}
 .support-hero .support-inner{position:relative;z-index:1;padding:90px 20px 40px;max-width:760px;width:100%}
@@ -1044,7 +1044,7 @@ body.story .detail-hero .tagline{font-weight:300}
 /* R28-A — product cards (homepage Featured, category grids, related) */
 .card{display:flex;flex-direction:column;background:#fff;color:#111;aspect-ratio:auto;overflow:hidden}
 .card::before,.card::after{display:none}
-.card-img{position:static;order:1;animation:none;overflow:hidden;background:#f4f4f4}
+.card-img{position:static;order:1;animation:none;overflow:hidden;background:#fff}
 .card-img::after{display:none}
 .card-img img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;filter:none}
 .card-body{position:static;order:2;z-index:auto;display:flex;flex-direction:column;justify-content:flex-start;gap:8px;align-items:flex-start;text-align:left;padding:20px 20px 26px;color:#111;pointer-events:auto}
@@ -1079,7 +1079,7 @@ body.story .detail-hero .tagline{font-weight:300}
 .feature-tile.feat-banner .f-body{min-height:0}
 /* FIX 4 Dec 2026 — feat-banner photo: contain on a light stage so the whole
    product shows instead of a cropped giant (was cover at full width). */
-.feature-tile.feat-banner .f-img{background:#f4f4f4;display:flex;justify-content:center}
+.feature-tile.feat-banner .f-img{background:#fff;display:flex;justify-content:center}
 .feature-tile.feat-banner .f-img img{width:100%;max-height:520px;object-fit:contain}
 /* R28-C — field tiles (homepage Fields) */
 .field-tile{display:flex;flex-direction:column;background:#fff;color:#111;min-height:0;overflow:hidden}
@@ -1292,8 +1292,8 @@ body.story .detail-hero .tagline{font-weight:300}
 .sec-head.reveal.visible{opacity:1;transform:none}
 /* 7 — featured cards */
 .grid-fullbleed{grid-template-columns:repeat(3,1fr)}
-.card-img{background:#f4f4f4;animation:none}
-.card-img img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;object-position:center;background:#f4f4f4;padding:18px;filter:none}
+.card-img{background:#fff;animation:none}
+.card-img img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;object-position:center;background:#fff;padding:18px;filter:none}
 .card:hover .card-img img{transform:none}
 .card-body{flex:1 0 auto}
 @media(max-width:1100px){.grid-fullbleed{grid-template-columns:repeat(2,1fr)}}
@@ -1381,7 +1381,7 @@ body{overflow-x:clip}
   box-shadow:0 10px 28px rgba(0,0,0,.08);
 }
 #featured .card:hover, #catshow .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.13)}
-#featured .card-img, #catshow .card-img{background:#f4f4f4}
+#featured .card-img, #catshow .card-img{background:#fff}
 #featured .card-img img, #catshow .card-img img{padding:14px}
 #featured .card-body, #catshow .card-body{padding:16px 16px 18px;gap:6px}
 #featured .card-top, #catshow .card-top{gap:5px}
@@ -1407,7 +1407,7 @@ body{overflow-x:clip}
   .hero-carousel::after{content:"";position:absolute;left:0;right:0;bottom:0;height:190px;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.5));z-index:4;pointer-events:none}
   .hero-list{bottom:150px}
 }
-#featured .card-img img, #catshow .card-img img{aspect-ratio:4/3;object-fit:contain;padding:8px} /* FIX 4 Dec 2026: boss wants BIG pictures — 2/1 made them small; back to 4/3, grey stage kept */
+#featured .card-img img, #catshow .card-img img{aspect-ratio:4/3;object-fit:contain;padding:8px} /* FIX 4 Dec 2026: boss wants BIG pictures — 2/1 made them small; back to 4/3. Stage now WHITE (fix #4) so the white photo blends with the background. */
 #featured .card-body h3{font-size:1.35rem}
 #catshow .card-foot{flex-direction:row;justify-content:space-between;align-items:baseline}
 #featured .card-foot, #catshow .card-foot{min-height:28px}
