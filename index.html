@@ -278,7 +278,7 @@
 /* ================= Round 48 — products beautiful (boss order, 24 Nov) =================
    Featured + Category cards: product fills ~80% of a 4:3 picture on one soft tint,
    real cards with aligned captions, name + one short line only. Hero untouched. */
-#featured .card-img{height:auto;aspect-ratio:4/3;order:1;background:#eef1f4}
+#featured .card-img{height:auto;aspect-ratio:2/1;order:1;background:#f4f4f4}
 #featured .card-img img{width:100%;height:100%;object-fit:cover;object-position:center;padding:0;background:transparent;filter:none}
 #featured .card-body{order:2;flex:1;display:flex;flex-direction:column;padding:18px 18px 20px;gap:8px}
 #featured .card-top{flex:1;display:flex;flex-direction:column;gap:6px}
@@ -315,9 +315,13 @@
    object-fit:contain makes cropping mathematically impossible in the 4:3 frame whatever aspect the
    photo arrives in; for a true 4:3 photo contain renders pixel-identical to cover, so correct photos
    look unchanged. White stage (removes the R48 #eef1f4 grey tint, which contain+padding would expose)
-   + 14px breathing room + hover zoom off (it clipped 3% at the edges inside overflow:hidden). */
-#featured .card-img{background:#fff}
-#featured .card-img img{width:100%;height:100%;object-fit:contain;object-position:center;padding:14px;background:#fff}
+   + 14px breathing room + hover zoom off (it clipped 3% at the edges inside overflow:hidden).
+   FIX 4 Dec 2026 (live check: this white stage + the R48 4/3 box overrode the
+   style.css fix, so Featured stayed white and tall while the Drones grid went
+   grey and tight): stage is now the same #f4f4f4 as the category grids, and the
+   box is the same 2/1 as the grids (R48 aspect changed above). */
+#featured .card-img{background:#f4f4f4}
+#featured .card-img img{width:100%;height:100%;object-fit:contain;object-position:center;padding:14px;background:#f4f4f4}
 #featured .card:hover .card-img img{transform:none}
 #categories .cat-img{object-fit:contain;background:#fff;padding:14px}
 /* Round 62 — grid: 7 Featured cards in a 3-col grid (centre the lone 7th, desktop only);
