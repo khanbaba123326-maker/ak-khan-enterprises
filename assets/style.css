@@ -1770,3 +1770,10 @@ body{overflow-x:clip}
 #searchResults .card-img{aspect-ratio:1/1}
 #searchResults .card-img img{display:block;width:100%;height:100%;object-fit:cover}
 /* ================= END FIX 6 Dec 2026 ================= */
+/* FIX 6 Dec 2026 (late) — DESKTOP FOOTER vs BACK-TO-TOP: on laptop-width
+   viewports the centred 1280px footer reaches the viewport's right edge, so
+   the fixed back-to-top button (bottom:78px) covered the Contact column's
+   last line ("Liaqat"). Extra bottom padding on desktop only lifts the last
+   footer text line above the floating buttons when fully scrolled. Mobile is
+   untouched (button hidden there; footer-bottom already padded). */
+@media(min-width:721px){.footer-inner{padding-bottom:96px}}
