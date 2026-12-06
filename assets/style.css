@@ -189,7 +189,7 @@ body.no-hero main{padding-top:64px}
    behind the video (loading cover); .hero-video fills the slide with
    object-fit cover at z-index 0, under the overlay + text, and fades
    in only when the video really plays (hero-film-on). */
-.hero-poster{position:absolute;inset:0;background-size:cover;background-position:center;z-index:0;animation:kb-zoom 26s ease-in-out infinite alternate}
+.hero-poster{position:absolute;inset:0;background-size:cover;background-position:center;z-index:0;animation:hero-pan 26s ease-in-out infinite alternate}
 .hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;pointer-events:none;opacity:0;transition:opacity .8s ease}
 .hero-slide.hero-film-on .hero-video{opacity:1}
 /* Round 10 -- NO-GHOST text: the outgoing slide's text fades out fully
@@ -1122,7 +1122,7 @@ body.story .detail-hero .tagline{font-weight:300}
 .card .card-cta .btn-light{background:#000;color:#fff}
 .card .card-cta .btn-light:hover{background:#333}
 /* R28-I — long unbreakable model names must wrap, never clip at the card edge (mobile). The name text lives inside the heading's <a>, so the rule must cover the link too. */
-.card-body h3,.card-body h3 a,.feature-tile .f-body h2,.feature-tile .f-body h2 a,.cat-tile h3,.cat-tile h3 a,.field-tile h3,.field-tile h3 a{overflow-wrap:break-word;word-break:break-word}
+.card-body h3,.card-body h3 a,.feature-tile .f-body h2,.feature-tile .f-body h2 a,.cat-tile h3,.cat-tile h3 a,.field-tile h3,.field-tile h3 a{overflow-wrap:break-word;word-break:normal}
 /* R28-J — card headings must be normal wrapping blocks: the -webkit-box line-clamp laid the name out as one unbreakable flex line and clipped it instead of wrapping. */
 .card-body h3{display:block;-webkit-line-clamp:unset;overflow:visible}
 
@@ -1726,3 +1726,47 @@ body{overflow-x:clip}
 .ak-detail .spec-table th{width:38%;color:var(--ink);font-weight:700}
 .ak-detail .spec-table tr:last-child th,.ak-detail .spec-table tr:last-child td{border-bottom:0}
 /* ================= END R70 SPEC TABLES ================= */
+
+/* ================= FIX 6 Dec 2026 — audit fixes (fix1) =================
+   Local-only fixes for the 6 Dec 2026 audit. Hero slider untouched.
+   D-1 — hero posters used the kb-zoom scale transform, so the poster's
+   rect overshot the viewport (measured left=-2/right=1441 at 1440px).
+   The zoom is now a slow background-position pan: the poster box stays
+   exactly inset:0, full-bleed look unchanged, still gently moving. */
+@keyframes hero-pan{from{background-position:50% 38%}to{background-position:50% 62%}}
+/* B-01 — "Shop by Brand" strip (homepage): small text-only chips, no
+   logos. Nazuk on mobile. */
+.brand-strip-sec{padding-top:8px}
+.brand-chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.brand-chip{display:inline-flex;align-items:baseline;gap:6px;padding:9px 16px;border:1px solid #e4e6e8;border-radius:999px;background:#fff;color:#111;font-size:.95rem;font-weight:600;text-decoration:none}
+.brand-chip span{color:#767676;font-weight:400}
+.brand-chip:hover{border-color:#111}
+/* D-3 — search boxes stack on mobile so the full placeholder fits. */
+@media(max-width:720px){
+  .brand-chips{gap:8px}
+  .brand-chip{padding:6px 11px;font-size:.82rem}
+  /* Category banner: 2560x912 collage rendered as a 260px mostly-empty
+     band at 390px. Keep its true aspect ratio so the listing starts
+     right below it (~139px tall at 390px). */
+  .cat-banner{height:auto;aspect-ratio:2560/912}
+  .search-box{flex-direction:column}
+  .search-box input{width:100%}
+  .search-box button{width:100%}
+  /* .support-head adds its own 20px side padding on top of .wrap's 20px,
+     so the form only gets 310px and the placeholder clips by ~15px.
+     Reclaim the wrap padding with negative side margins (the section's
+     own padding still contains it — no overflow), and keep the white
+     field visible as a rounded box now that the button stacks below. */
+  .support-search{flex-direction:column;background:#fff;border-radius:20px;padding:6px;gap:10px;margin-left:-20px;margin-right:-20px}
+  .support-search input{width:100%}
+  .support-search button{width:100%}
+  /* Floating WhatsApp button (44px, bottom-right) covered the last lines
+     of full-width text on detail pages. Clearance below the main content;
+     the button itself is untouched. */
+  body.story main{padding-bottom:84px}
+}
+/* D-5 — reserve the search-result thumb box from first paint: the thumb
+   anchor gets a fixed 1:1 box so cards below never shift as images load. */
+#searchResults .card-img{aspect-ratio:1/1}
+#searchResults .card-img img{display:block;width:100%;height:100%;object-fit:cover}
+/* ================= END FIX 6 Dec 2026 ================= */

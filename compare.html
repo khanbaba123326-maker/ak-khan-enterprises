@@ -64,7 +64,7 @@ function render(){
     ['Brand',function(p){return p.brand;}],['Category',function(p){return p.cat;}],
     ['Price',function(p){return p.price;}],['About',function(p){return p.tag;}],
     ['Enquire',function(p){return '<a class="btn btn-dark" href="https://wa.me/923067000682?text='+encodeURIComponent('Assalam-o-Alaikum! I am interested in '+p.name+'. Please share its current price, availability and complete details.')+'" target="_blank" rel="noopener">WhatsApp Inquiry</a>';}]];
-  out.innerHTML='<div style="overflow-x:auto"><table class="compare-table"><tr><th></th>'+items.map(function(){return '<th></th>';}).join('')+'</tr>'+
+  out.innerHTML='<div style="overflow-x:auto"><table class="compare-table">'+
     rows.map(function(r){return '<tr><th>'+r[0]+'</th>'+items.map(function(p){return '<td>'+r[1](p)+'</td>';}).join('')+'</tr>';}).join('')+'</table></div>';
 }
 picks.forEach(function(s){s.addEventListener('change',render);});
