@@ -245,7 +245,8 @@
   { src: "../assets/gallery/titan-t-90-10000-mah/03.jpg", alt: "Dany Titan T-90 10000 mAh — photo 6", thumb: "../assets/gallery/titan-t-90-10000-mah/03.jpg" },
   { src: "../assets/gallery/titan-t-90-10000-mah/04.jpg", alt: "Dany Titan T-90 10000 mAh — photo 7", thumb: "../assets/gallery/titan-t-90-10000-mah/04.jpg" },
   { src: "../assets/gallery/titan-t-90-10000-mah/05.jpg", alt: "Dany Titan T-90 10000 mAh — photo 8", thumb: "../assets/gallery/titan-t-90-10000-mah/05.jpg" },
-  { src: "../assets/gallery/titan-t-90-10000-mah/06.jpg", alt: "Dany Titan T-90 10000 mAh — photo 9", thumb: "../assets/gallery/titan-t-90-10000-mah/06.jpg" }
+  { src: "../assets/gallery/titan-t-90-10000-mah/06.jpg", alt: "Dany Titan T-90 10000 mAh — photo 9", thumb: "../assets/gallery/titan-t-90-10000-mah/06.jpg" },
+  { src: "../assets/gallery/titan-t-90-10000-mah/c05.jpg", alt: "Dany Titan T-90 10000 mAh — photo 10", thumb: "../assets/gallery/titan-t-90-10000-mah/c05.jpg" }
 ];
   var ZOOM = 2.2;
   var stage = document.getElementById("stage");
@@ -260,7 +261,7 @@
     b.setAttribute("aria-pressed", i === 0 ? "true" : "false");
     b.setAttribute("aria-label", "Show photo " + (i + 1) + " of " + PHOTOS.length);
     var t = document.createElement("img");
-    t.src = p.thumb || p.src; t.alt = ""; t.loading = "eager";
+    t.src = p.thumb || p.src; t.alt = p.alt || ""; t.loading = "eager";
     b.appendChild(t);
     b.addEventListener("click", function () { setPhoto(i); });
     thumbs.appendChild(b);
