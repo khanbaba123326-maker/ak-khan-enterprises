@@ -169,7 +169,7 @@
 <p class="d-service">Sold by AK Khan Enterprises, Quetta</p>
 <h2>Highlights</h2>
 <ul class="highlights">
-<li>Smart Dual Light — colour after dark</li><li>Bullet for gates and yards</li><li>Smart dual-light camera for clearer night views</li><li>Two lights work together — infrared and white light</li><li>A bullet body on a bracket</li><li>A bullet body on a bracket, made for entrances, gates and yards that need watching after dark</li>
+<li>Smart Dual Light — colour after dark</li><li>Bullet for gates and yards</li><li>Smart dual-light camera for clearer night views</li><li>Two lights work together — infrared and white light</li><li>A bullet body on a bracket, made for entrances, gates and yards that need watching after dark</li>
 </ul>
 </div>
 </div>
@@ -261,7 +261,7 @@
     b.setAttribute("aria-pressed", i === 0 ? "true" : "false");
     b.setAttribute("aria-label", "Show photo " + (i + 1) + " of " + PHOTOS.length);
     var t = document.createElement("img");
-    t.src = p.thumb || p.src; t.alt = ""; t.loading = "eager";
+    t.src = p.thumb || p.src; t.alt = p.alt || ""; t.loading = "eager";
     b.appendChild(t);
     b.addEventListener("click", function () { setPhoto(i); });
     thumbs.appendChild(b);
