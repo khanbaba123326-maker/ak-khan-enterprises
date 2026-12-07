@@ -169,7 +169,7 @@
 <p class="d-service">Sold by AK Khan Enterprises, Quetta</p>
 <h2>Highlights</h2>
 <ul class="highlights">
-<li>4K 32CH 1U ePoE NVR (Series)</li><li>Thirty-two channels in a slim 1U-high box</li><li>4K 32CH 1U ePoE NVR (Series) from Dahua&#x27;s recording range</li>
+<li>Thirty-two channels in a slim 1U-high box</li><li>4K 32CH 1U ePoE NVR (Series) from Dahua&#x27;s recording range</li>
 </ul>
 </div>
 </div>
@@ -259,7 +259,7 @@
     b.setAttribute("aria-pressed", i === 0 ? "true" : "false");
     b.setAttribute("aria-label", "Show photo " + (i + 1) + " of " + PHOTOS.length);
     var t = document.createElement("img");
-    t.src = p.thumb || p.src; t.alt = ""; t.loading = "eager";
+    t.src = p.thumb || p.src; t.alt = p.alt || ""; t.loading = "eager";
     b.appendChild(t);
     b.addEventListener("click", function () { setPhoto(i); });
     thumbs.appendChild(b);
