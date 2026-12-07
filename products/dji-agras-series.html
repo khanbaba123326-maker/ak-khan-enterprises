@@ -284,7 +284,7 @@
     b.setAttribute("aria-pressed", i === 0 ? "true" : "false");
     b.setAttribute("aria-label", "Show photo " + (i + 1) + " of " + PHOTOS.length);
     var t = document.createElement("img");
-    t.src = p.thumb || p.src; t.alt = ""; t.loading = "eager";
+    t.src = p.thumb || p.src; t.alt = p.alt || ""; t.loading = "eager";
     b.appendChild(t);
     b.addEventListener("click", function () { setPhoto(i); });
     thumbs.appendChild(b);
