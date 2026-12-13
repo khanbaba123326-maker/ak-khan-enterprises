@@ -7,8 +7,32 @@
 <meta name="description" content="Search all 177 products at AK Khan Enterprises, Quetta — by name, brand or category.">
 <link rel="canonical" href="https://akkhanenterprises.store/search.html">
 <link rel="stylesheet" href="assets/style.css?v=42">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://akkhanenterprises.store/search.html">
+<meta property="og:title" content="Search — AK Khan Enterprises">
+<meta property="og:description" content="Search all 177 products at AK Khan Enterprises, Quetta — by name, brand or category.">
+<meta property="og:image" content="https://akkhanenterprises.store/assets/og-image.jpg">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="assets/logo-mark-black.svg" type="image/svg+xml">
 
+<style>
+/* Search results: large clear photo cards (owner fix 13 Dec 2026) */
+.search-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.scard{background:#fff;border:1px solid var(--line,#e5e5e5);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 14px rgba(0,0,0,.06)}
+.scard-img{display:block;background:#f4f4f6;aspect-ratio:4/3}
+.scard-img img{width:100%;height:100%;object-fit:contain;display:block;padding:10px;box-sizing:border-box}
+.scard-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.scard-cat{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#777;font-weight:700;margin:0}
+.scard h3{font-size:1.12rem;line-height:1.35;margin:0}
+.scard h3 a{color:#111;text-decoration:none}
+.scard-tag{color:#555;font-size:.95rem;line-height:1.45;margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.scard-foot{margin-top:auto;padding-top:10px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.scard .price{font-size:1.25rem;font-weight:800;color:#111;margin:0}
+.scard .more-link{font-size:.95rem;font-weight:700;color:#111;white-space:nowrap}
+@media(max-width:900px){.search-grid{grid-template-columns:repeat(2,1fr);gap:16px}}
+@media(max-width:560px){.search-grid{grid-template-columns:1fr;gap:18px}.scard h3{font-size:1.18rem}.scard .price{font-size:1.35rem}}
+</style>
 </head>
 <body>
 <header class="site-header" id="siteHeader">
@@ -38,7 +62,7 @@
 <div class="sec-head reveal"><p class="kicker">Search</p><h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Search all 177 products</h1><h2>Search all 177 products</h2><p class="sec-sub">Search by product name, brand or category.</p></div>
 <form class="search-box" id="searchForm" action="search.html" method="get" role="search"><input type="search" id="searchInput" name="q" placeholder="Try &lsquo;Mini 4 Pro&rsquo;, &lsquo;Dahua&rsquo; or &lsquo;NVR&rsquo;&hellip;" aria-label="Search products"><button class="btn btn-dark" type="submit" id="searchBtn">Search</button></form>
 <p style="text-align:center;color:var(--mut)" id="searchCount"></p>
-<div class="grid" id="searchResults"></div>
+<div class="search-grid" id="searchResults"></div>
 <div style="text-align:center;margin-top:28px"><button class="btn btn-dark" type="button" id="showMoreBtn" style="display:none">Show more</button></div>
 </div></section>
 <script src="assets/search-data.js?v=66"></script>
@@ -51,7 +75,7 @@ var input=document.getElementById('searchInput'),res=document.getElementById('se
 var PAGE=24,shown=PAGE,filtered=[];
 function cardHtml(p){
   var img=p.thumb?'<img src="'+p.thumb+'" alt="'+p.name+'" loading="lazy">':'<div class="no-photo"><span>Photo on request</span></div>';
-  return '<article class="card"><a class="card-img" href="products/'+p.slug+'.html">'+img+'</a><div class="card-body"><div class="card-top"><p class="card-cat">'+p.brand+' &middot; '+p.cat+'</p><h3><a href="products/'+p.slug+'.html">'+p.name+'</a></h3><p class="card-tag">'+p.tag+'</p></div><div class="card-foot"><p class="price">'+(p.price==='Price on Request'?'<span class="price por">'+p.price+'</span>':p.price)+'</p><a class="more-link" href="products/'+p.slug+'.html">Learn more &rsaquo;</a></div></div></article>';
+  return '<article class="scard"><a class="scard-img" href="products/'+p.slug+'.html">'+img+'</a><div class="scard-body"><p class="scard-cat">'+p.brand+' &middot; '+p.cat+'</p><h3><a href="products/'+p.slug+'.html">'+p.name+'</a></h3><p class="scard-tag">'+p.tag+'</p><div class="scard-foot"><p class="price">'+(p.price==='Price on Request'?'<span class="price por">'+p.price+'</span>':p.price)+'</p><a class="more-link" href="products/'+p.slug+'.html">Learn more &rsaquo;</a></div></div></article>';
 }
 function renderList(){
   var page=filtered.slice(0,shown);
@@ -62,7 +86,7 @@ function renderList(){
 }
 function run(){
   var q=input.value.trim().toLowerCase();
-  filtered=window.AK_PRODUCTS.filter(function(p){return !q||p.name.toLowerCase().indexOf(q)>-1||p.brand.toLowerCase().indexOf(q)>-1||p.cat.toLowerCase().indexOf(q)>-1||p.tag.toLowerCase().indexOf(q)>-1;});
+  filtered=(window.AK_PRODUCTS||window.SEARCH_DATA||[]).filter(function(p){return !q||p.name.toLowerCase().indexOf(q)>-1||p.brand.toLowerCase().indexOf(q)>-1||p.cat.toLowerCase().indexOf(q)>-1||p.tag.toLowerCase().indexOf(q)>-1;});
   cnt.textContent=filtered.length+' product'+(filtered.length===1?'':'s')+(q?' for \u201c'+input.value.trim()+'\u201d':'');
   shown=PAGE;renderList();
 }

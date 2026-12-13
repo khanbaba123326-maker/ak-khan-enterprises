@@ -15,6 +15,11 @@
 </style>
 <link rel="icon" href="assets/logo-mark-black.svg" type="image/svg+xml">
 
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://akkhanenterprises.store/compare.html">
+<meta property="og:title" content="Compare Products — AK Khan Enterprises">
+<meta property="og:description" content="Compare up to 3 products at AK Khan Enterprises — name, brand, category, price and description, all real.">
+<meta property="og:image" content="https://akkhanenterprises.store/assets/og-image.jpg">
 </head>
 <body>
 <header class="site-header" id="siteHeader">
@@ -59,7 +64,7 @@ function render(){
   slugs=slugs.filter(function(s,i){return slugs.indexOf(s)===i;});
   try{localStorage.setItem('akCompare',JSON.stringify(slugs));}catch(e){}
   if(!slugs.length){out.innerHTML='<p style="color:var(--mut)">Choose at least one product to compare.</p>';return;}
-  var items=slugs.map(function(s){return window.AK_PRODUCTS.find(function(p){return p.slug===s;});}).filter(Boolean);
+  var items=slugs.map(function(s){return (window.AK_PRODUCTS||window.SEARCH_DATA||[]).find(function(p){return p.slug===s;});}).filter(Boolean);
   var rows=[['Product',function(p){return '<a href="products/'+p.slug+'.html"><strong>'+p.name+'</strong></a>';}],
     ['Photo',function(p){return p.thumb?'<img src="'+p.thumb+'" alt="'+p.name+'">':'Photo on request';}],
     ['Brand',function(p){return p.brand;}],['Category',function(p){return p.cat;}],
@@ -76,7 +81,7 @@ if(clearBtn){clearBtn.addEventListener('click',function(){picks.forEach(function
 // pre-fill silently failed and render() then overwrote localStorage with [].
 // Any catalogue slug with no option gets one appended to every pick list,
 // so a future catalogue addition can never silently wipe a saved pick again.
-if(window.AK_PRODUCTS){window.AK_PRODUCTS.forEach(function(pr){picks.forEach(function(s){var has=false;for(var k=0;k<s.options.length;k++){if(s.options[k].value===pr.slug){has=true;break;}}if(!has){var o=document.createElement('option');o.value=pr.slug;o.textContent=pr.name+' ('+pr.brand+')';s.appendChild(o);}});});}
+var ALL=(window.AK_PRODUCTS||window.SEARCH_DATA||[]);if(ALL.length){ALL.forEach(function(pr){picks.forEach(function(s){var has=false;for(var k=0;k<s.options.length;k++){if(s.options[k].value===pr.slug){has=true;break;}}if(!has){var o=document.createElement('option');o.value=pr.slug;o.textContent=pr.name+' ('+pr.brand+')';s.appendChild(o);}});});}
 try{var saved=JSON.parse(localStorage.getItem('akCompare')||'[]');saved.slice(0,3).forEach(function(s,i){if(picks[i])picks[i].value=s;});}catch(e){}
 render();
 </script>
