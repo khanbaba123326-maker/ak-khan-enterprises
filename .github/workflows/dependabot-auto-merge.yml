@@ -1,0 +1,74 @@
+name: Dependabot auto-merge
+
+# Free, hands-free Dependabot merging for this public repository.
+# Patch and minor updates merge automatically, as do GitHub Actions
+# updates of any size, but only after every other check on the pull
+# request (website validation and CodeQL) has passed.
+
+on:
+  pull_request_target:
+    types: [opened, reopened, synchronize, ready_for_review]
+
+permissions:
+  contents: write
+  pull-requests: write
+  checks: read
+  statuses: read
+
+concurrency:
+  group: dependabot-auto-merge-${{ github.event.pull_request.number }}
+  cancel-in-progress: false
+
+jobs:
+  auto-merge:
+    if: >-
+      github.event.pull_request.user.login == 'dependabot[bot]' &&
+      github.event.pull_request.draft == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Fetch Dependabot metadata
+        id: metadata
+        uses: dependabot/fetch-metadata@v2
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Wait for validation and CodeQL checks to pass
+        if: >-
+          steps.metadata.outputs.update-type == 'version-update:semver-patch' ||
+          steps.metadata.outputs.update-type == 'version-update:semver-minor' ||
+          steps.metadata.outputs.package-ecosystem == 'github-actions'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          for attempt in $(seq 1 60); do
+            checks="$(gh api "repos/${GITHUB_REPOSITORY}/commits/${HEAD_SHA}/check-runs?per_page=100")"
+            failed="$(echo "$checks" | jq '[.check_runs[] | select(.name != "auto-merge" and (.conclusion == "failure" or .conclusion == "cancelled" or .conclusion == "timed_out" or .conclusion == "action_required" or .conclusion == "startup_failure"))] | length')"
+            pending="$(echo "$checks" | jq '[.check_runs[] | select(.name != "auto-merge" and .status != "completed")] | length')"
+            validated="$(echo "$checks" | jq '[.check_runs[] | select(.name == "Validate website" and .conclusion == "success")] | length')"
+            codeql="$(echo "$checks" | jq '[.check_runs[] | select((.name | startswith("Analyze")) and .conclusion == "success")] | length')"
+            echo "Attempt ${attempt}: failed=${failed} pending=${pending} validated=${validated} codeql=${codeql}"
+            if [ "$failed" -gt 0 ]; then
+              echo "::error::A check failed, so this Dependabot pull request will not be auto-merged."
+              exit 1
+            fi
+            if [ "$pending" -eq 0 ] && [ "$validated" -gt 0 ] && [ "$codeql" -gt 0 ]; then
+              echo "All checks passed."
+              exit 0
+            fi
+            sleep 15
+          done
+          echo "::error::Timed out waiting for checks to pass."
+          exit 1
+
+      - name: Merge the Dependabot pull request
+        if: >-
+          steps.metadata.outputs.update-type == 'version-update:semver-patch' ||
+          steps.metadata.outputs.update-type == 'version-update:semver-minor' ||
+          steps.metadata.outputs.package-ecosystem == 'github-actions'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_URL: ${{ github.event.pull_request.html_url }}
+        run: gh pr merge --squash --delete-branch "$PR_URL"
