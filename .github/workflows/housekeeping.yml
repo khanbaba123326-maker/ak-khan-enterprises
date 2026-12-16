@@ -1,0 +1,44 @@
+name: Housekeeping
+
+# Free weekly housekeeping. Inactive issues and pull requests are
+# labelled "stale" after 60 days, but never closed automatically.
+
+on:
+  schedule:
+    # Mondays 04:00 UTC (09:00 Pakistan time)
+    - cron: "0 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  issues: write
+  pull-requests: write
+
+concurrency:
+  group: housekeeping
+  cancel-in-progress: false
+
+jobs:
+  stale:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Mark inactive issues and pull requests as stale
+        uses: actions/stale@v9
+        with:
+          repo-token: ${{ secrets.GITHUB_TOKEN }}
+          days-before-stale: 60
+          days-before-close: -1
+          stale-issue-label: stale
+          stale-pr-label: stale
+          exempt-issue-labels: pinned,security
+          exempt-pr-labels: pinned,security
+          remove-stale-when-updated: true
+          operations-per-run: 100
+          stale-issue-message: >-
+            This issue has had no activity for 60 days, so it has been
+            marked as stale. It will not be closed automatically;
+            add a comment to keep it active.
+          stale-pr-message: >-
+            This pull request has had no activity for 60 days, so it has
+            been marked as stale. It will not be closed automatically;
+            add a comment or push an update to keep it active.
