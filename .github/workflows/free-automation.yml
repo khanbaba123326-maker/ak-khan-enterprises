@@ -1,0 +1,113 @@
+name: Free automation
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    # Mondays 04:00 UTC = 09:00 Asia/Karachi
+    - cron: "0 4 * * 1"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: free-automation-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Validate site (free)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Validate required files and HTML
+        run: |
+          python3 - <<'PY'
+          import os, re, sys
+          from pathlib import Path
+          from urllib.parse import unquote, urlparse
+
+          required = ["index.html", "CNAME", "robots.txt", "sitemap.xml", ".nojekyll"]
+          missing = [name for name in required if not Path(name).is_file()]
+          if missing:
+              print("::error::Missing required files: " + ", ".join(missing))
+              sys.exit(1)
+
+          domain = Path("CNAME").read_text(encoding="utf-8", errors="ignore").strip()
+          if domain != "akkhanenterprises.store":
+              print(f"::warning::Unexpected CNAME value: {domain}")
+
+          html_files = []
+          total_files = 0
+          total_bytes = 0
+          large_files = []
+          for root, dirs, files in os.walk("."):
+              if ".git" in dirs:
+                  dirs.remove(".git")
+              for filename in files:
+                  path = Path(root) / filename
+                  total_files += 1
+                  size = path.stat().st_size
+                  total_bytes += size
+                  if size > 25 * 1024 * 1024:
+                      large_files.append(str(path))
+                  if path.suffix.lower() in {".html", ".htm"}:
+                      html_files.append(path)
+
+          empty_html = []
+          missing_title = 0
+          broken_links = []
+          link_pattern = re.compile(r'''(?:href|src)\s*=\s*["']([^"'#]+)["']''', re.I)
+          for path in html_files:
+              text = path.read_text(encoding="utf-8", errors="ignore")
+              if not text.strip():
+                  empty_html.append(str(path))
+                  continue
+              if "<title" not in text.lower():
+                  missing_title += 1
+              for raw_link in link_pattern.findall(text):
+                  link = raw_link.strip()
+                  parsed = urlparse(link)
+                  if parsed.scheme or link.startswith(("//", "mailto:", "tel:", "data:", "javascript:")):
+                      continue
+                  target = unquote(parsed.path)
+                  if not target:
+                      continue
+                  candidate = Path(target.lstrip("/")) if target.startswith("/") else path.parent / target
+                  if candidate.is_dir():
+                      candidate = candidate / "index.html"
+                  if not candidate.exists() and len(broken_links) < 20:
+                      broken_links.append(f"{path} -> {link}")
+
+          if empty_html:
+              print("::error::Empty HTML files: " + ", ".join(empty_html[:20]))
+              sys.exit(1)
+
+          summary = [
+              "## Free automation check",
+              "",
+              f"- Domain: {domain}",
+              f"- Files checked: {total_files}",
+              f"- HTML pages checked: {len(html_files)}",
+              f"- Repository size checked: {total_bytes / 1024 / 1024:.1f} MB",
+              f"- Pages without a title tag (warning only): {missing_title}",
+              f"- Large files over 25 MB (warning only): {len(large_files)}",
+              f"- Possible broken internal links shown (warning only): {len(broken_links)}",
+          ]
+          if broken_links:
+              summary += ["", "### Possible broken internal links", ""] + [f"- `{item}`" for item in broken_links]
+          summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+          if summary_path:
+              with open(summary_path, "a", encoding="utf-8") as handle:
+                  handle.write("\n".join(summary) + "\n")
+          print("\n".join(summary))
+          PY
+
+      - name: Check live website on scheduled and manual runs
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: curl --fail --location --head --max-time 30 https://akkhanenterprises.store/
