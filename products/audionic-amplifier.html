@@ -20,6 +20,7 @@
 <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 <link rel="icon" href="../assets/logo-mark-black.svg" type="image/svg+xml">
 
+<script type="application/ld+json" id="product-data">{"@context":"https://schema.org","@type":"Product","name":"Audionic Glow III 2.1 Speaker System","url":"https://akkhanenterprises.store/products/audionic-amplifier.html","image":["https://akkhanenterprises.store/assets/gallery/audionic-amplifier/01.jpg"],"description":"The Audionic Glow III is a 2.1 speaker system with a central unit and two satellite speakers, made for home music, films and everyday listening. Ask on WhatsApp for price and complete details.","sku":"audionic-amplifier","brand":{"@type":"Brand","name":"Audionic"},"category":"Sound","offers":{"@type":"Offer","url":"https://akkhanenterprises.store/products/audionic-amplifier.html","price":3065,"priceCurrency":"PKR","seller":{"@type":"Organization","name":"AK Khan Enterprises"}}}</script>
 </head>
 <body>
 <header class="site-header" id="siteHeader">
@@ -194,6 +195,30 @@
 <li>Confirm price and stock on WhatsApp before ordering.</li>
 </ul>
 </div>
+<!-- related:start -->
+<style>
+.ak-related .rel-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;list-style:none;margin:0;padding:0}
+.ak-related .rel-grid a{display:block;height:100%;border:1px solid var(--line);background:#fff;color:var(--ink);text-decoration:none;transition:border-color .3s ease}
+.ak-related .rel-grid a:hover,.ak-related .rel-grid a:focus-visible{border-color:var(--ink)}
+.ak-related .rel-grid img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#fff}
+.ak-related .rel-name{display:block;padding:10px 12px 2px;font-size:15px;line-height:1.35}
+.ak-related .rel-price{display:block;padding:0 12px 12px;font-size:15px;font-weight:700}
+@media (max-width:900px){.ak-related .rel-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+</style>
+<section class="d-sec ak-related" aria-labelledby="relTitle">
+<h2 id="relTitle">Similar products</h2>
+<ul class="rel-grid">
+<li><a href="audionic-wireless-microphone.html"><img src="../assets/img/31ec6b4b979f2975.jpg" alt="" width="400" height="300" loading="lazy" decoding="async"><span class="rel-name">Audionic Mehfil MH-102 Wireless Microphone</span><span class="rel-price">Rs 3,299</span></a></li>
+<li><a href="audionic-conference-speaker.html"><img src="../assets/img/5792e00f46717651.jpg" alt="" width="400" height="300" loading="lazy" decoding="async"><span class="rel-name">Audionic MEHFIL MH-1212 ADVANCE</span><span class="rel-price">Rs 52,999</span></a></li>
+<li><a href="audionic-bluetooth-speaker.html"><img src="../assets/img/f463aff35ddb21af.jpg" alt="" width="400" height="300" loading="lazy" decoding="async"><span class="rel-name">Audionic Classic Masti-85 Bluetooth Speaker</span><span class="rel-price">Rs 6,999</span></a></li>
+<li><a href="audionic-soundbar.html"><img src="../assets/img/bf9e5d3848f248b4.jpg" alt="" width="400" height="300" loading="lazy" decoding="async"><span class="rel-name">Audionic Elite 1200 Soundbar</span><span class="rel-price">Rs 41,499</span></a></li>
+<li><a href="audionic-portable-speaker.html"><img src="../assets/img/edc70c212869d66f.jpg" alt="" width="400" height="300" loading="lazy" decoding="async"><span class="rel-name">Audionic MH-808 Plus 1.0 Portable Speaker</span><span class="rel-price">Rs 9,900</span></a></li>
+<li><a href="audionic-multimedia-speaker.html"><img src="../assets/img/3b8ca9360a808aac.jpg" alt="" width="400" height="300" loading="lazy" decoding="async"><span class="rel-name">Audionic Reborn RB-95 Multimedia Speaker</span><span class="rel-price">Rs 31,499</span></a></li>
+<li><a href="audionic-subwoofer.html"><img src="../assets/img/8a15b854340e2979.jpg" alt="" width="400" height="300" loading="lazy" decoding="async"><span class="rel-name">Audionic Vision 35 2.1 Speaker</span><span class="rel-price">Rs 14,900</span></a></li>
+<li><a href="audionic-home-theater-system.html"><img src="../assets/img/009d97de54919959.jpg" alt="" width="400" height="300" loading="lazy" decoding="async"><span class="rel-name">Audionic Pace 8 Home Theater System</span><span class="rel-price">Rs 27,499</span></a></li>
+</ul>
+</section>
+<!-- related:end -->
 </div>
 </div></main>
 <footer class="site-footer">
@@ -260,7 +285,7 @@
     b.setAttribute("aria-pressed", i === 0 ? "true" : "false");
     b.setAttribute("aria-label", "Show photo " + (i + 1) + " of " + PHOTOS.length);
     var t = document.createElement("img");
-    t.src = p.thumb || p.src; t.alt = p.alt || ""; t.loading = "eager";
+    t.loading = "lazy"; t.alt = p.alt || ""; t.src = p.thumb || p.src;
     b.appendChild(t);
     b.addEventListener("click", function () { setPhoto(i); });
     thumbs.appendChild(b);
