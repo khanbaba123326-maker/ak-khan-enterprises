@@ -131,8 +131,9 @@ function akLoadFilm(key,kind,parts,base,done,fail){
 var grid=document.getElementById('catGrid');
 if(grid){
   var brandSel=document.getElementById('brandFilter'),sortSel=document.getElementById('sortSel'),countEl=document.getElementById('resultCount');
+  var kids=Array.prototype.slice.call(grid.children),heads=Array.prototype.slice.call(grid.querySelectorAll('.group-head')),groupNav=document.getElementById('groupNav');
   function applyFilter(){
-    var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+    var cards=kids.filter(function(c){return c.classList.contains('card');});
     var b=brandSel?brandSel.value:'';
     var visible=cards.filter(function(c){var ok=!b||c.dataset.brand===b;c.style.display=ok?'':'none';return ok;});
     var s=sortSel?sortSel.value:'featured';
@@ -145,7 +146,14 @@ if(grid){
       if(s==='price-desc'){var pa=parseFloat(a.dataset.price)||0,pb=parseFloat(c.dataset.price)||0;return pb-pa;}
       return 0;
     });
-    visible.forEach(function(c){grid.appendChild(c);});
+    // 'featured' puts every range back in its place under its heading
+    var ranged=s==='featured';
+    (ranged?kids:visible).forEach(function(c){grid.appendChild(c);});
+    heads.forEach(function(h){
+      var left=visible.filter(function(c){return c.dataset.group===h.dataset.group;}).length;
+      h.style.display=ranged&&left?'':'none';
+    });
+    if(groupNav)groupNav.style.display=ranged&&!b?'':'none';
     if(countEl)countEl.textContent=visible.length+' product'+(visible.length===1?'':'s');
   }
   if(brandSel)brandSel.addEventListener('change',applyFilter);

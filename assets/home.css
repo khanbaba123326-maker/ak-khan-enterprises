@@ -112,3 +112,6 @@
   .hp-why{grid-template-columns:minmax(0,1fr);gap:34px;padding-bottom:56px}
 }
 @media(prefers-reduced-motion:reduce){.hp-pic img{transition:none}}
+
+.hp-item .hp-pic{height:auto;aspect-ratio:1/1;padding:0;overflow:hidden}
+.hp-item .hp-pic img{width:100%;height:100%;object-fit:cover;mix-blend-mode:normal}
