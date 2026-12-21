@@ -148,6 +148,7 @@ if(grid){
     });
     // 'featured' puts every range back in its place under its heading
     var ranged=s==='featured';
+    grid.classList.toggle('flat',!ranged||!!b);
     (ranged?kids:visible).forEach(function(c){grid.appendChild(c);});
     heads.forEach(function(h){
       var left=visible.filter(function(c){return c.dataset.group===h.dataset.group;}).length;
