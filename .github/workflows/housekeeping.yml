@@ -23,7 +23,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Mark inactive issues and pull requests as stale
-        uses: actions/stale@v9
+        uses: actions/stale@v11
         with:
           repo-token: ${{ secrets.GITHUB_TOKEN }}
           days-before-stale: 60
