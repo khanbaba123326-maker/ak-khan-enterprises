@@ -531,3 +531,80 @@ document.querySelectorAll('[data-compare]').forEach(function(b){
   if(plus){plus.addEventListener('click',function(){setQty((parseInt(qtyEl.textContent,10)||1)+1);});}
   refreshOrder();
 })();
+
+// ===== Bag: remembers chosen products on this device and takes every Order button to order.html =====
+// Only product codes and quantities are kept. The WhatsApp link stays on every button, so ordering still works without this script.
+(function(){
+  var KEY='akBag',me=document.querySelector('script[src*="assets/site.js"]');
+  if(!me)return;
+  var ROOT=me.getAttribute('src').split('assets/site.js')[0];
+  function read(){
+    try{
+      var a=JSON.parse(localStorage.getItem(KEY)||'[]');
+      return (Array.isArray(a)?a:[]).filter(function(x){return x&&/^[a-z0-9-]{2,90}$/.test(x.s)&&x.q>=1;}).map(function(x){return {s:x.s,q:Math.min(99,Math.floor(x.q))};});
+    }catch(e){return [];}
+  }
+  function write(a){try{localStorage.setItem(KEY,JSON.stringify(a));}catch(e){return false;}paint();return true;}
+  function count(){return read().reduce(function(n,x){return n+x.q;},0);}
+  function add(s,q){
+    var a=read(),f=a.filter(function(x){return x.s===s;})[0];
+    if(f)f.q=Math.min(99,f.q+(q||1));else a.push({s:s,q:q||1});
+    return write(a);
+  }
+  function has(s){return read().some(function(x){return x.s===s;});}
+  window.AKBag={read:read,write:write,add:add,has:has,count:count};
+
+  // bag in the header
+  var link=null;
+  var bar=document.querySelector('.header-inner');
+  if(bar){
+    link=document.createElement('a');link.className='bag-link';link.href=ROOT+'order.html';
+    link.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5.2 8.5h13.6l1 11.2a1.2 1.2 0 0 1-1.2 1.3H5.4a1.2 1.2 0 0 1-1.2-1.3z"/><path d="M8.6 11V7.4a3.4 3.4 0 0 1 6.8 0V11"/></svg><span class="bag-n"></span>';
+    bar.appendChild(link);
+  }
+  function paint(){
+    if(!link)return;
+    var n=count();link.querySelector('.bag-n').textContent=n?(n>99?'99+':n):'';
+    link.setAttribute('aria-label',n?'Your order, '+n+(n===1?' product':' products'):'Your order, empty');
+  }
+  paint();
+  window.addEventListener('storage',function(e){if(e.key===KEY)paint();});
+  window.addEventListener('pageshow',paint);
+
+  // small message after "Add to bag"
+  var toast=null,timer=0;
+  function say(name,pic){
+    if(!toast){toast=document.createElement('div');toast.className='bag-toast';toast.setAttribute('role','status');document.body.appendChild(toast);}
+    toast.textContent='';
+    if(pic){var i=document.createElement('img');i.src=pic;i.alt='';toast.appendChild(i);}
+    var p=document.createElement('p'),b=document.createElement('b'),s=document.createElement('span');b.textContent=name;s.textContent='Added to your order';p.appendChild(b);p.appendChild(s);toast.appendChild(p);
+    var a=document.createElement('a');a.href=ROOT+'order.html';a.textContent='View order';toast.appendChild(a);
+    void toast.offsetWidth;toast.classList.add('on');clearTimeout(timer);timer=setTimeout(function(){toast.classList.remove('on');},5200);
+  }
+
+  // which product does this button belong to?
+  function slugOf(el){
+    var m=location.pathname.match(/\/products\/([a-z0-9-]+)(?:\.html)?$/);
+    if(m&&el.closest('.ak-detail,.pp-bar')&&!el.closest('.ak-related'))return m[1];
+    var box=el.closest('.hx-big,.hx-tile,.hero-slide,.card,.scard'),a=box&&box.querySelector('a[href*="products/"]');
+    m=a&&a.getAttribute('href').match(/products\/([a-z0-9-]+)\.html/);
+    return m?m[1]:'';
+  }
+  document.addEventListener('click',function(e){
+    if(!e.target.closest)return;
+    var plus=e.target.closest('[data-add]');
+    if(plus){
+      var s=slugOf(plus)||plus.getAttribute('data-add');
+      if(add(s)){var d=document.querySelector('.ak-detail h1'),g=document.getElementById('mainImg');say(d?d.textContent.trim():'Product',g?ROOT+'assets/photos/s/'+s+'.jpg':'');}
+      else location.href=ROOT+'order.html';
+      return;
+    }
+    if(e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+    var go=e.target.closest('.d-info-col .wa-btn,.pp-bar-go,.hx-links .hx-btn.line[href*="wa.me"],.hero-cta a[href*="wa.me"]');
+    if(!go)return;
+    var slug=slugOf(go);
+    if(!slug||!(has(slug)||add(slug)))return;
+    e.preventDefault();location.href=ROOT+'order.html';
+  });
+})();
+// ===== Bag end =====
