@@ -20,345 +20,11 @@
 <meta name="description" content="AK Khan Enterprises, Quetta — DJI drones, Dahua &amp; Hikvision cameras, networking, Audionic sound and LED TVs. Order on WhatsApp.">
 <link rel="canonical" href="https://akkhanenterprises.store/">
 <link rel="stylesheet" href="assets/style.css?v=45">
+<link rel="stylesheet" href="assets/home.css?v=1">
 <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
    <link rel="icon" type="image/x-icon" href="favicon.ico">
    <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<style>
-/* ================= Round 41 — 23 Nov (boss: subah wali, real site) ======
-   Inline overrides only — assets/site.js and assets/style.css untouched.
-   1. NO-GHOST hero text: outgoing copy fades out fully (0.25s) BEFORE the
-      incoming copy starts (0.6s delay) — the two texts are never visible
-      at once. (Live style.css already sequences 0.35s/0.5s; R41 widens the
-      gap so the fade-out always completes first.)
-   2. MOBILE hero tabs (<=720px): 2x2 grid, left-aligned, max 280px wide,
-      so the row can never run under the WhatsApp float (bottom-right).
-   3. MOBILE kicker readable: on narrow screens the hero copy sits on a
-      WHITE background but the kicker was #ededed (near-white on white =
-      invisible, incl. "Mini Camera Drone"). Now dark grey, no shadow.
-   4. MOBILE header scrim: subtle dark top gradient behind the transparent
-      header so the white logo/nav read over a bright hero film.
-   5. WhatsApp float on mobile stays the 44px icon-only circle, bottom-
-      right; with the tabs constrained left it can no longer cover a tab,
-      and the footer keeps its 92px bottom padding, so footer text stays
-      clear. (A fixed button still passes over photos while scrolling —
-      that is by design on every site, DJI included.)
-   6. Hero video stays true 16:9, object-fit contain, no crop — verified
-      in the live CSS (Round 35 rules); no sizing change made here. */
-.hero-slide .hero-content{transition:opacity .25s ease,visibility 0s linear .25s}
-.hero-slide.active .hero-content{transition:opacity .6s ease .6s,visibility 0s}
-@media(max-width:1100px){
-  .hero-slide .hero-content .kicker{color:#5a5a5a;text-shadow:none}
-}
-@media(max-width:720px){
-  .site-header:not(.solid){background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.22) 65%,rgba(0,0,0,0))}
-  .hero-list{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px;max-width:280px;margin:16px 16px 0;padding-bottom:28px}
-  .hero-list button{font-size:12px;padding:7px 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center;max-width:none}
-}
-</style>
-<style>
-/* ================= Round 42 — 23 Nov (desktop live-check defects) ========
-   Inline overrides only — assets/site.js and assets/style.css untouched.
-   1. FEATURED PRICES VISIBLE: Round 28 (style.css line 1059, R28-G) hides
-      .card .price on EVERY tile by design (display:none) — that is why the
-      Featured prices existed in the markup (Rs 455,000 / 5x Price on
-      request) but never rendered, and never appeared in the page text.
-      Names were visible because R28-A restyled .card-body dark-on-white;
-      only .price was hidden. Shown here in the site's own style — dark
-      #111, Rs prices 1.3rem/800, "Price on request" 1.1rem/700, NO gold,
-no shadow. Scoped to #featured only; category grids keep R28's
-      no-price design.
-   2. INNOVATION BLACK AIR 3S CARD: the .light tile keeps its #111 black
-      background (base .feature-tile.light, specificity 0,2,0, beats R28-B's
-      0,1,0 white), but R28-B forced its heading + links dark (#111) —
-      dark on black = invisible, while the kicker/tagline stayed dimly
-      visible. Restored white text on the black card: heading #fff, kicker
-      #bbb, tagline #ddd, both links #fff. */
-#innovation .feature-tile.light .f-body h2{color:#fff;text-shadow:none}
-#innovation .feature-tile.light .f-body .kicker{color:#bbb;text-shadow:none}
-#innovation .feature-tile.light .f-body p{color:#ddd;text-shadow:none}
-#innovation .feature-tile.light .more-link{color:#fff;text-shadow:none}
-</style>
-<style>
-/* ================= Round 43 — 23 Nov (boss: "website pe animation daal", "picture sahi kar") ========
-   Inline overrides only — assets/site.js and assets/style.css untouched.
-   1. FEATURED PHOTOS LONGEST-SIDE NORMALISED: R41 (equal height) and R42
-      (equal area) both still looked unequal — the eye judges by HEIGHT, and
-      with different aspect ratios equal height leaves wide products looking
-      much wider, equal area leaves tall products looking much taller. New
-      rule: every product's LONGEST side is 500px in the 1200x600 pure-white
-      box (all downscales, LANCZOS, never cropped, never distorted). A tall
-      speaker (337x500) and a wide drone (500x242) now share the same 500px
-      visual span. Verified longest sides: all 500px, spread 1.00x.
-   2. SCROLL-REVEAL ON FEATURED CARDS: the .reveal system (style.css +
-      Round 30 observer + 1s fallback) already animates Innovation/Fields/
-      Why/section heads — but the 6 Featured cards never had the class, so
-      the first thing under the hero just sat there static ("khaali"). Added
-      class="card reveal" to all 6 (see below); the existing observer reveals
-      them (fade + 28px rise, .8s). No-JS covered by the <noscript> style.
-   3. HOVER LIFT: the card lift (-4px + shadow, R35) already exists; the
-      image zoom was killed by style.css line 1162 (transform:none). Gentle
-      1.03x photo zoom restored for Featured only.
-   4. HERO HEADING GAP: R41 sequenced the fade with a 0.6s delay, leaving a
-      0.35s blank gap the live check caught ("heading briefly invisible
-      mid-transition"). Incoming now starts at 0.25s — the moment the
-      outgoing finishes — so a heading is never fully absent; no overlap,
-      so no ghosting either. */
-.hero-slide .hero-content{transition:opacity .25s ease,visibility 0s linear .25s}
-.hero-slide.active .hero-content{transition:opacity .5s ease .25s,visibility 0s}
-</style>
-<style>
-/* ================= Round 44 — 23 Nov (boss: site looks "bekaar ganda"; R43 live check) ========
-   Inline overrides only — assets/site.js and assets/style.css untouched.
-   1. SQUARE TIGHT FILL: the 2:1 Featured image box (R37) could never make a
-      tall speaker and a wide drone both look big — a 500px longest side in a
-      1200x600 box renders ~250px in a ~610px card (~10-15% of the card).
-      The image area is now SQUARE (1:1) and every product fills ~87% of a
-      1200x1200 pure-white canvas (longest side ~1050px, LANCZOS, never
-      cropped, never distorted). A wide drone renders ~90% of the card width,
-      a tall speaker ~90% of the card height. Sources are the 1200x900 clean
-      heroes (product longest side 755-1021px), so the four ~755px products
-      are upscaled ~1.39x by LANCZOS — but the rendered size on the page
-      (~540px) stays below the original source size, so nothing looks soft.
-   2. REVEAL THAT ACTUALLY SHOWS: the Round 30 fail-safe's 1s fallback had
-      a `vis===0 -> reveal ALL` branch. On desktop the hero fills the
-      viewport at 1s, so vis was 0 and EVERY .reveal element (incl. the
-      below-fold Featured cards) got .visible before the user scrolled —
-      the live check saw cards already opaque in every screenshot. The
-      branch is removed (see the script at the end of <body>): the fallback
-      now reveals only in-viewport elements; the two observers (site.js io
-      + this fail-safe's io2) reveal below-fold cards on scroll (fade +
-      28px rise, .8s, staggered 0-0.35s as before).
-   3. HOVER THAT SHOWS: lift -4px -> -6px, shadow stronger, and the lift
-      animates in .35s on hover (the .8s reveal transition made it
-      sluggish); the 1.03x photo zoom from R43 is kept.
-   4. INNOVATION TIGHT FILL: same disease as Featured — the 1200x900
-      photos in tall tiles left a huge white void above each drone, and
-      object-fit:cover cropped the Air 3S controller at the bottom. All 3
-      Innovation photos are now the same square tight-fills (product ~87%,
-      controller included for Air 3S) shown with object-fit:contain — full
-      product, nothing cropped — on a white f-img that matches the photo.
-      The wide Mavic tile is taller (520px) with the product at the right,
-      text on the left, so the text block sits against the image instead of
-      floating over a void. Scrims shortened/lighter (top 36%, bottom 28%)
-      so less of the product is veiled; text stays readable via the scrims
-      + the heavy text-shadow already in the CSS. Heading, copy and links
-      unchanged.
-   5. HERO FILMS (no fix — reported honestly): the 4 self-hosted films were
-      decoded and frame-checked (8 samples each across the 4s). Only the
-      Air 3S film shows the drone itself (opening ~1s); Mavic 3 Pro, Mini 3
-      Pro and Mini 4 Pro are pure aerial footage — no drone visible in any
-      sampled frame. They are DJI "shot on" films (footage shot BY the
-      drone). No other model's film was substituted. */
-#innovation .f-img{background:#fff}
-#innovation .f-img img{object-fit:contain;object-position:center;filter:none}
-#innovation .feature-tile::before{height:36%;background:linear-gradient(180deg,rgba(0,0,0,.68),rgba(0,0,0,.25) 60%,rgba(0,0,0,0))}
-#innovation .feature-tile::after{height:28%;background:linear-gradient(0deg,rgba(0,0,0,.6),rgba(0,0,0,.2) 60%,rgba(0,0,0,0))}
-@media(min-width:721px){
-#innovation .feature-tile.wide{min-height:520px}
-#innovation .feature-tile.wide .f-body{min-height:520px}
-#innovation .feature-tile.wide .f-img img{object-position:right center}
-}
-</style>
-<style>
-/* ================= Round 45 — 23 Nov (boss: site looks "bekaar ganda"; R44 live check) ========
-   Inline overrides only — assets/site.js and assets/style.css untouched.
-   PER-SHAPE FRAMING: R41 height, R42 area, R43 longest-side and R44 square
-   all failed the eye test in different ways — no single box works for a
-   wide flat drone AND a tall narrow speaker. Every product now gets a
-   canvas whose aspect MATCHES its own shape, product filling ~90% in BOTH
-   dimensions (white band <=10% of the box in any direction, verified by
-   re-detection from the JPEG). Canvas aspect = the MEASURED product bbox
-   aspect from the clean hero (threshold <245), not an eyeball estimate:
-   Air 3S 2.07:1, Samsung 0.99:1, Audionic 0.67:1, IMOU 0.93:1, EZVIZ
-   0.62:1, Hikvision 1.99:1; Innovation Mavic 2.27:1, Air 3S 1.60:1
-   (~16:10, drone + controller complete), Mini 4 Pro 1.67:1. NOTE: the
-   brief's approximate aspects (IMOU ~0.63, Hikvision ~2.3) came from
-   eyeball measurements that under-measure white products (white body
-   blends into white); forcing IMOU (aspect 0.93) into a 0.63 canvas could
-   only fill ~68% in one dimension and would BREAK the <=10% band rule —
-   the band rule governs, the aspects follow from the shapes.
-   FEATURED: no <img> carries an inline aspect-ratio (verified on live) — all home
-   photos are 1200x900 (4:3) and the 4:3 frame + object-fit:contain shows them whole.
-   The grid gets align-items:start so each card hugs its content: with
-   stretch, a short card in a row with a tall card would grow a ~600px
-   white gap INSIDE the card (text top, image bottom) — the same void in
-   a new place. With start, every card is tight (text directly above its
-   image, no internal void); texts align at each row's top edge; row
-   bottoms are staggered. Cards have different image heights — that is
-   the point.
-   INNOVATION: photos rebuilt at their NATURAL aspect from the innov
-   sources (f-img img is height:auto, so the image area height follows
-   the photo's aspect directly — no per-tile aspect CSS needed). The wide
-   Mavic tile shrinks from a ~1280px-tall square image area to ~564px.
-   R44's wide-tile min-height:520px rules (which forced the wide tile's
-   TEXT block to 520px tall — white void inside the text block) are
-   overridden back to 0. VERIFIED from the layout: tiles are flex column,
-   f-body order:1 (text FIRST, solid white bg — black #111 on the Air 3S
-   tile — dark text) and f-img order:2 (photo BELOW the text); the
-   ::before/::after scrims are display:none (R28), so NO heading/link
-   sits on top of a photo and no scrim change is claimed or made.
-   ANIMATION: verified working by the R44 check (staggered fade on
-   scroll, hover lift + shadow + zoom) — NOT TOUCHED. */
-@media(min-width:721px){
-#innovation .feature-tile.wide{min-height:0}
-#innovation .feature-tile.wide .f-body{min-height:0}
-}
-</style>
-<style>
-/* ================= Round 46 — 23 Nov (boss approved the whole-homepage plan; R45 live check) ========
-   Inline overrides only — assets/site.js and assets/style.css untouched.
-   1. FEATURED GRID — UNIFORM AGAIN: R45's per-shape boxes + align-items:start
-      made the grid a masonry: speaker card ~2.5x the DJI card, ~600px grey
-      bands under short cards, row 2 waiting on the tallest row-1 card. Back
-      to stretch (uniform rows, row tops aligned) and ONE common image-area
-      height for every card: 500px desktop (420px on phones). The img fills
-      the box with object-fit:contain, so every product renders as large as
-      its shape allows inside the same box. The R45 feat5 photos are reused
-      as-is (their per-shape canvas aspects are exactly what contain needs);
-      NO photo rebuild. The inline aspect-ratio styles on the 6 featured
-      imgs are stripped (width:100% + height:100% make aspect-ratio inert).
-      Rendered products at 1919px (618x500 box): Air 3S ~556x270, Samsung
-      ~446x450, Audionic ~304x450, IMOU ~418x450, EZVIZ ~278x450, Hikvision
-      ~556x281 — heights 270-450 (1.67x), widths 278-556 (2.0x), areas
-      125k-201k (1.61x), longest sides 450-556 (1.24x). HONEST TRADE-OFF:
-      uniform heights + zero white bands + identical visual size cannot all
-      be true for a 2:1 drone and a 0.62:1 camera. The compromise: the grid
-      is uniform and tidy, every product is BIG (~2x R42's render), and no
-      spread exceeds 2.0x (R45: 3.2x height spread; R44: 2.65x area spread).
-      The drone/bullet stay shorter than the tall cameras (flat by nature)
-      and EZVIZ/speaker stay narrower; the white above/below the drone is
-      the box's, not the photo's.
-   2. DEAD SECTIONS (Why to Buy / Support / Genuine) — ONE compact visual
-      band: the three plain text columns on grey become three white cards
-      (border, radius, soft shadow, dark icon badge, left-aligned text),
-      tighter grid gap (20px) and section padding (48px). EVERY WORD
-      byte-identical — layout only: same headings, same paragraphs, same
-      links, same icons (why-section markup verified byte-identical).
-   3. ENTRY FADE — 0.8s -> 1.2s, rise 28px -> 36px (section heads 0.45s ->
-      0.7s), so the fade is perceptible on a normal scroll. The R44 hover
-      rule (transition-duration:.35s on :hover) still makes the lift snappy;
-      hover lift/shadow/zoom untouched. Reduced-motion guard included so
-      the lengthening never overrides the no-motion rule.
-   4. WHITE CAMERAS — NO background change (boss's pure-white rule stands).
-      Noted for the boss: white IMOU/EZVIZ bodies blend into the white
-      card; the eye sees mainly the dark lens/face. No fix invented.
-   INNOVATION untouched (R45 check: clear win). FIELDS untouched (best on
-   the page). HERO untouched. */
-.reveal{transform:translateY(36px);transition:opacity 1.2s cubic-bezier(.22,.61,.36,1),transform 1.2s cubic-bezier(.22,.61,.36,1)}
-.sec-head.reveal{transition:opacity .7s ease}
-@media(prefers-reduced-motion:reduce){.reveal{transition:none;opacity:1;transform:none}}
-#confidence{padding:48px 0}
-#confidence .why-strip-grid{gap:20px}
-#confidence .why-col{background:#fff;border:1px solid #e9e9e9;border-radius:16px;padding:28px 26px;text-align:left;box-shadow:0 8px 24px rgba(0,0,0,.06)}
-#confidence .why-col .ic{width:52px;height:52px;margin:0 0 16px;border-radius:50%;background:#111;color:#fff;display:flex;align-items:center;justify-content:center}
-#confidence .why-col .ic svg{width:26px;height:26px}
-#confidence .why-col h3{font-size:1.4rem;margin-bottom:8px}
-</style>
-<style>
-/* ================= Round 47 — Shop by Category (boss order, 23 Nov) =================
-   5 category cards in the Innovation/Fields slot. Reuses the site's own
-   .cat-tiles pattern (R28-D): text above, 16:9 image below, no prices. */
-#categories .cat-tiles{grid-template-columns:repeat(5,minmax(0,1fr))}
-#categories .cat-tile{transition:opacity 1.2s cubic-bezier(.22,.61,.36,1),transform 1.2s cubic-bezier(.22,.61,.36,1),box-shadow .35s ease}
-#categories .cat-tile:hover{transform:translateY(-6px);box-shadow:0 24px 48px rgba(0,0,0,.18)}
-@media(max-width:1100px){#categories .cat-tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:720px){#categories .cat-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
-/* ================= Round 48 — products beautiful (boss order, 24 Nov) =================
-   Featured + Category cards: product fills ~80% of a 4:3 picture on one soft tint,
-   real cards with aligned captions, name + one short line only. Hero untouched. */
-#categories.sec{padding:40px 0 28px}
-#categories .sec-head{margin-bottom:24px}
-#categories .cat-tiles{align-items:stretch;gap:16px}
-#categories .cat-tile{display:flex;flex-direction:column;align-items:stretch;background:#fff;border:1px solid #e9e9e9;border-radius:16px;box-shadow:0 10px 28px rgba(0,0,0,.08);overflow:hidden;min-height:0}
-#categories .cat-img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;order:1}
-#categories .cat-text{order:2;flex:1;display:flex;flex-direction:column;gap:4px;padding:16px 18px 18px}
-#categories .cat-text h3{font-size:1.15rem;line-height:1.25}
-#categories .cat-text p{color:#666;font-size:.95rem}
-#categories .cat-text .more-link{margin-top:auto;padding-top:8px;font-size:.95rem;font-weight:600;color:#111}
-#why.sec{padding-top:28px}
-@media(max-width:720px){#categories .cat-text h3{font-size:1.05rem}}
-</style>
-<style>
-/* ================= Round 49 — 24 Nov (boss order, voice call) ============
-   1. MOBILE HERO BIG (Round 51 correction): the 100svh min-height on .hero
-      did NOT make the film bigger — on <=1100px the poster/video heights
-      are locked to the 16:9 aspect (style.css), so a taller .hero box only
-      added white space below the copy. The min-height is removed; the
-      media itself is now 78svh in style.css (Round 51). Films,
-      assets/site.js and the desktop hero are NOT touched.
-   2. BANNER/FOOTER DIVIDER: the black CTA band and the black footer merged
-      into one black void — a hairline now separates the two blocks. */
-.cta-band{border-bottom:1px solid rgba(255,255,255,.15)}
-</style>
-<style>
-/* ================= Round 62 — home cards: whole product, always (boss order, 24 Nov) =================
-   Inline overrides only — assets/style.css untouched, no version bump.
-   object-fit:contain makes cropping mathematically impossible in the 4:3 frame whatever aspect the
-   photo arrives in; for a true 4:3 photo contain renders pixel-identical to cover, so correct photos
-   look unchanged. White stage (removes the R48 #eef1f4 grey tint, which contain+padding would expose)
-   + 14px breathing room + hover zoom off (it clipped 3% at the edges inside overflow:hidden).
-   FIX 4 Dec 2026 (boss: 2/1 box mein picture chhoti lag rahi thi, badi
-   chahiye): box wapas 4/3 — badi photo, poori bina crop ke; grey stage
-   waisi hi hai, aur grids bhi 4/3 (style.css line 1410).
-   FIX 4 Dec 2026 (4, boss: photo background se nahi mil rahi): stage
-   #f4f4f4 -> #fff — safed photo ab safed background mein bilkul mil
-   jayegi; 4/3 bada box waisa hi hai. */
-#categories .cat-img{object-fit:contain;background:#fff;padding:14px}
-/* Round 62 — grid: 7 Featured cards in a 3-col grid (centre the lone 7th, desktop only);
-   6 category tiles in a 3-col grid (was 5 cols for 5 tiles). Scoped min-width:1101px so the
-   existing <=1100px (3 cols) and <=720px (2 cols) rules keep working. The old mobile
-   :last-child span (written for 5 tiles) is deleted in the R47 rule above. */
-@media(min-width:1101px){#categories .cat-tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
-</style>
-<style>
-/* ================= Round 63 — Layout T homepage rebuild, 6 Dec 2026 ====
-   1. SECTIONS: only hero + categories + confidence (trust cards) + CTA +
-      footer remain. #featured / #brands / #collections / #why-choose /
-      #about-home / #support-home / #faq-home / #contact-home deleted;
-      old #confidence ("How Ordering Works") deleted; old #why trust cards
-      renamed to #confidence. Nav Brands mega + About/Support/Contact
-      links removed (footer links untouched).
-   2. CATEGORY TILES: each tile is now a 6-photo collage (3x2) of DIFFERENT
-      products from that category, so the range is visible at a glance.
-      Photos are the products' own gallery 01.jpg files; the two Displays
-      without gallery folders use their own product-page heroes, downscaled
-      to 400px. Accessories tile removed Dec 2026 (category deleted; six tiles remain).
-   3. MOBILE-NAZUK (<=720px only): smaller hero title, smaller hero tabs,
-      tighter tiles with no forced 340px min-height (that left big empty
-      white cards on phones), smaller/delicate tile + trust-card + CTA
-      text, tighter section padding. Desktop styles are NOT changed. */
-#categories .cat-collage{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:#fff;order:1;padding:0}
-#categories .cat-collage img{width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff;display:block;padding:6px}
-#categories .cat-tile.wide{grid-column:1/-1;min-height:0}
-#categories .cat-tile.wide .cat-collage{grid-template-columns:repeat(6,1fr)}
-#confidence{scroll-margin-top:120px}
-@media(max-width:720px){
-  .hero-slide h1{font-size:clamp(1.35rem,6.2vw,1.9rem)}
-  .hero-list button{font-size:11px;padding:5px 6px}
-  #categories .cat-tile{min-height:0}
-  #categories .cat-tile.wide{min-height:0}
-  #categories .cat-tile.wide .cat-collage{grid-template-columns:repeat(3,1fr)}
-  #categories .cat-collage img{padding:3px}
-  #categories .cat-text{padding:12px 12px 14px}
-  #categories .cat-text h3{font-size:1rem;font-weight:500}
-  #categories .cat-text p{font-size:.82rem}
-  #categories .cat-text .more-link{font-size:.85rem;font-weight:500;padding-top:6px}
-  #categories.sec{padding:28px 0 20px}
-  #categories .sec-head{margin-bottom:18px}
-  #confidence{padding:36px 0}
-  #confidence .why-col{padding:20px 18px}
-  #confidence .why-col .ic{width:40px;height:40px;margin-bottom:12px}
-  #confidence .why-col .ic svg{width:20px;height:20px}
-  #confidence .why-col h3{font-size:1.1rem;font-weight:500}
-  #confidence .why-col p{font-size:.88rem}
-  .cta-band{padding:40px 16px}
-  .cta-band h2{font-size:1.35rem;font-weight:500}
-  .cta-band p{font-size:.9rem}
-  .cta-band .btn{padding:9px 18px;font-size:.9rem;font-weight:500}
-  .cta-band .cta-addr{font-size:.8rem}
-}
-</style>
 </head>
 <body class="home">
 <header class="site-header" id="siteHeader">
@@ -424,43 +90,68 @@ no shadow. Scoped to #featured only; category grids keep R28's
     <button type="button" role="tab" data-go="3" aria-selected="false" aria-label="DJI Mini 4 Pro">DJI Mini 4 Pro</button>
   </div>
 </section>
-<section class="sec" id="categories"><div class="wrap">
-<div class="sec-head reveal"><p class="kicker">Categories</p><h2>Shop by Category</h2><p class="sec-sub">Six categories, 177 products.</p></div>
-<div class="cat-tiles"><a class="cat-tile reveal" href="categories/drones.html" style="transition-delay:0.00s"><div class="cat-collage"><img src="assets/gallery/dji-mini-4-pro/01.jpg" alt="DJI Mini 4 Pro" decoding="async"><img src="assets/gallery/dji-mini-3/01.jpg" alt="DJI Mini 3" decoding="async"><img src="assets/gallery/dji-air-3s/01.jpg" alt="DJI Air 3S" decoding="async"><img src="assets/gallery/dji-mavic-3-pro/01.jpg" alt="DJI Mavic 3 Pro" decoding="async"><img src="assets/gallery/dji-mini-3-pro/01.jpg" alt="DJI Mini 3 Pro" decoding="async"><img src="assets/gallery/dji-mini-5-pro/01.jpg" alt="DJI Mini 5 Pro" decoding="async"></div><div class="cat-text"><h3>Drones</h3><p>13 products</p><span class="more-link">Explore &rsaquo;</span></div></a><a class="cat-tile reveal" href="categories/cctv.html" style="transition-delay:0.07s"><div class="cat-collage"><img src="assets/gallery/hikvision-2mp-dome-camera/01.jpg" alt="Hikvision DS-2CD1323G2-LIU 2MP Turret Camera" decoding="async"><img src="assets/gallery/hikvision-5mp-bullet-camera/01.jpg" alt="Hikvision DS-2CD1053G0-I 5MP Bullet Camera" decoding="async"><img src="assets/gallery/dahua-2mp-dome-camera/01.jpg" alt="Dahua DH-HAC-T1A21P-U-IL-A 2MP Eyeball Camera" decoding="async"><img src="assets/gallery/dahua-5mp-bullet-camera/01.jpg" alt="Dahua DH-HAC-B1A51P-U-IL-A 5MP Bullet Camera" decoding="async"><img src="assets/gallery/imou-ranger-2-pro-2k/01.jpg" alt="IMOU Ranger 2 Pro 2K" decoding="async"><img src="assets/gallery/ezviz-indoor-camera/01.jpg" alt="EZVIZ C6N Indoor Camera" decoding="async"></div><div class="cat-text"><h3>Cameras</h3><p>60 products</p><span class="more-link">Explore &rsaquo;</span></div></a><a class="cat-tile reveal" href="categories/displays.html" style="transition-delay:0.14s"><div class="cat-collage"><img src="assets/gallery/samsung-55-inch-led/01.jpg" alt="Samsung 55 inch DU7000 Crystal UHD 4K Smart TV" decoding="async"><img src="assets/gallery/samsung-65-inch-led/01.jpg" alt="Samsung 65 inch DU7000 Crystal UHD 4K Smart TV" decoding="async"><img src="assets/gallery/sony-43-inch-bravia/01.jpg" alt="Sony 43 inch Bravia 3 (K-43S30)" decoding="async"><img src="assets/gallery/sony-55-inch-bravia/01.jpg" alt="Sony 55 inch Bravia X75K" decoding="async"><img src="assets/img/048cf35ebcfba637.jpg" alt="Samsung 43 inch DU7000 Crystal UHD 4K Smart TV" decoding="async"><img src="assets/img/7c687f6caf8786ce.jpg" alt="Sony 65 inch Bravia 7 (K-65XR70)" decoding="async"></div><div class="cat-text"><h3>Displays</h3><p>10 products</p><span class="more-link">Explore &rsaquo;</span></div></a><a class="cat-tile reveal" href="categories/networking.html" style="transition-delay:0.21s"><div class="cat-collage"><img src="assets/gallery/ruijie-access-point/01.jpg" alt="Ruijie RG-RAP2260(G) WiFi 6 Access Point" decoding="async"><img src="assets/gallery/tp-link-archer-router/01.jpg" alt="TP-Link Archer C6 Router" decoding="async"><img src="assets/gallery/tp-link-wifi-access-point/01.jpg" alt="TP-Link EAP225 Access Point" decoding="async"><img src="assets/gallery/tenda-wifi-router/01.jpg" alt="Tenda F3 WiFi Router" decoding="async"><img src="assets/gallery/tenda-network-switch/01.jpg" alt="Tenda TEG5310P-8-150W L3 Managed PoE Switch" decoding="async"><img src="assets/gallery/ubiquiti-unifi-access-point/01.jpg" alt="Ubiquiti UniFi U6 Lite Access Point" decoding="async"></div><div class="cat-text"><h3>Networking</h3><p>14 products</p><span class="more-link">Explore &rsaquo;</span></div></a><a class="cat-tile reveal" href="categories/audio.html" style="transition-delay:0.28s"><div class="cat-collage"><img src="assets/gallery/audionic-bluetooth-speaker/01.jpg" alt="Audionic Classic Masti-85 Bluetooth Speaker" decoding="async"><img src="assets/gallery/audionic-soundbar/01.jpg" alt="Audionic Elite 1200 Soundbar" decoding="async"><img src="assets/gallery/audionic-party-speaker/01.jpg" alt="Audionic Trance Hype Party Speaker" decoding="async"><img src="assets/gallery/audionic-multimedia-speaker/01.jpg" alt="Audionic Reborn RB-95 Multimedia Speaker" decoding="async"><img src="assets/gallery/audionic-portable-speaker/01.jpg" alt="Audionic MH-808 Plus 1.0 Portable Speaker" decoding="async"><img src="assets/gallery/audionic-home-theater-system/01.jpg" alt="Audionic Pace 8 Home Theater System" decoding="async"></div><div class="cat-text"><h3>Sound</h3><p>10 products</p><span class="more-link">Explore &rsaquo;</span></div></a><a class="cat-tile reveal" href="categories/headphones.html" style="transition-delay:0.35s"><div class="cat-collage"><img src="assets/gallery/max-pro-5/01.jpg" alt="Audionic Max Pro 5" decoding="async"><img src="assets/gallery/trance-airbud-810/01.jpg" alt="Audionic Trance Airbud 810 with Display and ANC" decoding="async"><img src="assets/gallery/audionic-earbuds/01.jpg" alt="Audionic Airbud 425 TWS Earbuds" decoding="async"><img src="assets/gallery/battlebuds-prime-anc/01.jpg" alt="Audionic Battlebuds Prime" decoding="async"><img src="assets/gallery/airdots-110/01.jpg" alt="Dany Airdots 110" decoding="async"><img src="assets/gallery/trance-820-quad-mic-anc/01.jpg" alt="Audionic Trance Airbud 820 with ANC" decoding="async"></div><div class="cat-text"><h3>Headphones</h3><p>70 products</p><span class="more-link">Explore &rsaquo;</span></div></a></div>
+<section class="hp-sec" id="featured">
+<div class="hp-head"><h2>Camera Drones</h2><p>For travel, family and professional filming.</p></div>
+<div class="hp-wide hp-duo">
+<div class="hp-tile reveal"><a class="hp-cover" href="products/dji-mini-5-pro.html" aria-hidden="true" tabindex="-1"></a><h3>DJI Mini 5 Pro</h3><p>A small drone for serious filming.</p><div class="hp-links"><a class="hp-link" href="products/dji-mini-5-pro.html" aria-label="Learn more about DJI Mini 5 Pro">Learn more</a><a class="hp-link" href="https://wa.me/923067000682?text=Assalam-o-Alaikum%21%20I%20am%20interested%20in%20DJI%20Mini%205%20Pro.%20Please%20share%20its%20current%20price%2C%20availability%20and%20complete%20details." target="_blank" rel="noopener" aria-label="Ask about DJI Mini 5 Pro on WhatsApp">WhatsApp</a></div><div class="hp-pic"><img src="assets/home/dji-mini-5-pro.jpg" width="1013" height="960" alt="DJI Mini 5 Pro" loading="lazy" decoding="async"></div></div>
+<div class="hp-tile reveal"><a class="hp-cover" href="products/dji-air-3s.html" aria-hidden="true" tabindex="-1"></a><h3>DJI Air 3S</h3><p>Two cameras, made for travel.</p><div class="hp-links"><a class="hp-link" href="products/dji-air-3s.html" aria-label="Learn more about DJI Air 3S">Learn more</a><a class="hp-link" href="https://wa.me/923067000682?text=Assalam-o-Alaikum%21%20I%20am%20interested%20in%20DJI%20Air%203S.%20Please%20share%20its%20current%20price%2C%20availability%20and%20complete%20details." target="_blank" rel="noopener" aria-label="Ask about DJI Air 3S on WhatsApp">WhatsApp</a></div><div class="hp-pic"><img src="assets/home/dji-air-3s.jpg" width="1173" height="847" alt="DJI Air 3S" loading="lazy" decoding="async"></div></div>
+<div class="hp-tile reveal"><a class="hp-cover" href="products/dji-mini-4-pro.html" aria-hidden="true" tabindex="-1"></a><h3>DJI Mini 4 Pro</h3><p>Light to carry, easy to fly.</p><div class="hp-links"><a class="hp-link" href="products/dji-mini-4-pro.html" aria-label="Learn more about DJI Mini 4 Pro">Learn more</a><a class="hp-link" href="https://wa.me/923067000682?text=Assalam-o-Alaikum%21%20I%20am%20interested%20in%20DJI%20Mini%204%20Pro.%20Please%20share%20its%20current%20price%2C%20availability%20and%20complete%20details." target="_blank" rel="noopener" aria-label="Ask about DJI Mini 4 Pro on WhatsApp">WhatsApp</a></div><div class="hp-pic"><img src="assets/home/dji-mini-4-pro.jpg" width="930" height="732" alt="DJI Mini 4 Pro" loading="lazy" decoding="async"></div></div>
+<div class="hp-tile reveal"><a class="hp-cover" href="products/dji-mini-4k.html" aria-hidden="true" tabindex="-1"></a><h3>DJI Mini 4K</h3><p>An easy first step into 4K aerial filming.</p><div class="hp-links"><a class="hp-link" href="products/dji-mini-4k.html" aria-label="Learn more about DJI Mini 4K">Learn more</a><a class="hp-link" href="https://wa.me/923067000682?text=Assalam-o-Alaikum%21%20I%20am%20interested%20in%20DJI%20Mini%204K.%20Please%20share%20its%20current%20price%2C%20availability%20and%20complete%20details." target="_blank" rel="noopener" aria-label="Ask about DJI Mini 4K on WhatsApp">WhatsApp</a></div><div class="hp-pic"><img src="assets/home/dji-mini-4k.jpg" width="1200" height="886" alt="DJI Mini 4K" loading="lazy" decoding="async"></div></div>
 </div></section>
 
-
-<section class="sec brand-strip-sec" id="brands"><div class="wrap">
-<div class="sec-head"><p class="kicker">Brands</p><h2>Shop by Brand</h2><p class="sec-sub">17 brands, 177 products.</p></div>
-<div class="brand-chips">
-<a class="brand-chip" href="brands/dji.html">DJI <span>(13)</span></a>
-<a class="brand-chip" href="brands/dahua.html">Dahua <span>(43)</span></a>
-<a class="brand-chip" href="brands/audionic.html">Audionic <span>(74)</span></a>
-<a class="brand-chip" href="brands/dany.html">Dany <span>(6)</span></a>
-
-<a class="brand-chip" href="brands/samsung.html">Samsung <span>(3)</span></a>
-<a class="brand-chip" href="brands/sony.html">Sony <span>(4)</span></a>
-<a class="brand-chip" href="brands/lg.html">LG <span>(3)</span></a>
-<a class="brand-chip" href="brands/imou.html">IMOU <span>(3)</span></a>
-<a class="brand-chip" href="brands/ezviz.html">EZVIZ <span>(2)</span></a>
-<a class="brand-chip" href="brands/hikvision.html">Hikvision <span>(2)</span></a>
-<a class="brand-chip" href="brands/tiandy.html">Tiandy <span>(7)</span></a>
-<a class="brand-chip" href="brands/ruijie.html">Ruijie <span>(4)</span></a>
-<a class="brand-chip" href="brands/tp-link.html">TP-Link <span>(4)</span></a>
-<a class="brand-chip" href="brands/tenda.html">Tenda <span>(4)</span></a>
-<a class="brand-chip" href="brands/ubiquiti.html">Ubiquiti <span>(2)</span></a>
-<a class="brand-chip" href="brands/v380.html">V380 <span>(2)</span></a>
-<a class="brand-chip" href="brands/icsee.html">iCSee <span>(1)</span></a>
-</div>
+<section class="hp-sec" id="categories">
+<div class="hp-head"><h2>Shop by Category</h2><p>Six categories, 177 products.</p></div>
+<div class="hp-wide hp-cats">
+<a class="hp-cat reveal" href="categories/drones.html"><h3>Drones</h3><p>13 products</p><div class="hp-pic"><img src="assets/home/cat-drones.jpg" width="1197" height="1044" alt="" loading="lazy" decoding="async"></div></a>
+<a class="hp-cat reveal" href="categories/cctv.html"><h3>Cameras</h3><p>60 products</p><div class="hp-pic"><img src="assets/home/cat-cameras.jpg" width="1211" height="1400" alt="" loading="lazy" decoding="async"></div></a>
+<a class="hp-cat reveal" href="categories/displays.html"><h3>Displays</h3><p>10 products</p><div class="hp-pic"><img src="assets/home/cat-displays.jpg" width="1342" height="1350" alt="" loading="lazy" decoding="async"></div></a>
+<a class="hp-cat reveal" href="categories/networking.html"><h3>Networking</h3><p>14 products</p><div class="hp-pic"><img src="assets/home/cat-networking.jpg" width="1400" height="1287" alt="" loading="lazy" decoding="async"></div></a>
+<a class="hp-cat reveal" href="categories/audio.html"><h3>Sound</h3><p>10 products</p><div class="hp-pic"><img src="assets/home/cat-sound.jpg" width="1400" height="1143" alt="" loading="lazy" decoding="async"></div></a>
+<a class="hp-cat reveal" href="categories/headphones.html"><h3>Headphones</h3><p>70 products</p><div class="hp-pic"><img src="assets/home/cat-headphones.jpg" width="947" height="904" alt="" loading="lazy" decoding="async"></div></a>
 </div></section>
 
-<section class="sec why-strip" id="confidence"><div class="wrap">
-<div class="sec-head reveal"><p class="kicker">Why AK Khan</p><h2>Shop with Confidence</h2></div>
-<div class="why-strip-grid">
-<div class="why-col reveal"><p class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></p><h3>Where to Buy</h3><p>Visit us at Faiz Muhammad Street, Liaqat Bazar, Quetta — see the product before you buy, or ask on WhatsApp for a photo of the exact unit in stock.</p><a class="more-link" href="contact.html">Learn More &rsaquo;</a></div>
-<div class="why-col reveal"><p class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01"/></svg></p><h3>Price &amp; Availability</h3><p>Price, availability and complete details confirmed personally on WhatsApp — 0306-7000682. Ask us which model fits your home, shop or site.</p><a class="more-link" href="support.html">Learn More &rsaquo;</a></div>
-<div class="why-col reveal"><p class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.6 2.6L16 9.5"/></svg></p><h3>Genuine Products</h3><p>Products from the brands on our shelves — DJI, Dahua, Hikvision, Tiandy, EZVIZ, IMOU, Ruijie, TP-Link, Audionic, Dany, Samsung, LG, Sony, Tenda, Ubiquiti, V380 and iCSee.</p><a class="more-link" href="about.html">Learn More &rsaquo;</a></div>
-</div></div></section>
+<section class="hp-sec" id="more">
+<div class="hp-head"><h2>More from the Shop</h2><p>Security, sound, WiFi and screens for home and work.</p></div>
+<div class="hp-wide hp-four">
+<a class="hp-item reveal" href="products/dahua-5mp-bullet-camera.html"><div class="hp-pic"><img src="assets/home/dahua-5mp-bullet-camera.jpg" width="825" height="565" alt="Dahua 5MP Bullet Camera" loading="lazy" decoding="async"></div><h3>Dahua 5MP Bullet Camera</h3><p>Clear outdoor detail</p></a>
+<a class="hp-item reveal" href="products/audionic-soundbar.html"><div class="hp-pic"><img src="assets/home/audionic-soundbar.jpg" width="1102" height="879" alt="Audionic Elite 1200 Soundbar" loading="lazy" decoding="async"></div><h3>Audionic Elite 1200 Soundbar</h3><p>Gives your TV its voice back</p></a>
+<a class="hp-item reveal" href="products/ruijie-access-point.html"><div class="hp-pic"><img src="assets/home/ruijie-access-point.jpg" width="1048" height="1200" alt="Ruijie WiFi 6 Access Point" loading="lazy" decoding="async"></div><h3>Ruijie WiFi 6 Access Point</h3><p>Coverage for larger spaces</p></a>
+<a class="hp-item reveal" href="products/battlebuds.html"><div class="hp-pic"><img src="assets/home/battlebuds.jpg" width="980" height="982" alt="Audionic Battlebuds" loading="lazy" decoding="async"></div><h3>Audionic Battlebuds</h3><p>Wireless earbuds</p></a>
+<a class="hp-item reveal" href="products/dji-avata-2.html"><div class="hp-pic"><img src="assets/home/dji-avata-2.jpg" width="830" height="764" alt="DJI Avata 2" loading="lazy" decoding="async"></div><h3>DJI Avata 2</h3><p>FPV drone with goggles</p></a>
+<a class="hp-item reveal" href="products/lg-65-inch-smart-led.html"><div class="hp-pic"><img src="assets/home/lg-65-inch-smart-led.jpg" width="1022" height="679" alt="LG 65 inch 4K Smart TV" loading="lazy" decoding="async"></div><h3>LG 65 inch 4K Smart TV</h3><p>UQ7500 series</p></a>
+<a class="hp-item reveal" href="products/audionic-portable-speaker.html"><div class="hp-pic"><img src="assets/home/audionic-portable-speaker.jpg" width="879" height="1200" alt="Audionic MH-808 Plus Speaker" loading="lazy" decoding="async"></div><h3>Audionic MH-808 Plus Speaker</h3><p>Portable party sound</p></a>
+<a class="hp-item reveal" href="products/airbud-495.html"><div class="hp-pic"><img src="assets/home/airbud-495.jpg" width="936" height="974" alt="Audionic Airbud 495" loading="lazy" decoding="async"></div><h3>Audionic Airbud 495</h3><p>Wireless earbuds</p></a>
+</div></section>
+
+<section class="hp-sec" id="brands">
+<div class="hp-head"><h2>Shop by Brand</h2></div>
+<div class="hp-brands">
+<a href="brands/dji.html">DJI</a>
+<a href="brands/dahua.html">Dahua</a>
+<a href="brands/audionic.html">Audionic</a>
+<a href="brands/dany.html">Dany</a>
+<a href="brands/samsung.html">Samsung</a>
+<a href="brands/sony.html">Sony</a>
+<a href="brands/lg.html">LG</a>
+<a href="brands/imou.html">IMOU</a>
+<a href="brands/ezviz.html">EZVIZ</a>
+<a href="brands/hikvision.html">Hikvision</a>
+<a href="brands/tiandy.html">Tiandy</a>
+<a href="brands/ruijie.html">Ruijie</a>
+<a href="brands/tp-link.html">TP-Link</a>
+<a href="brands/tenda.html">Tenda</a>
+<a href="brands/ubiquiti.html">Ubiquiti</a>
+<a href="brands/v380.html">V380</a>
+<a href="brands/icsee.html">iCSee</a>
+</div></section>
+
+<section class="hp-sec" id="confidence">
+<div class="hp-head"><h2>Shop with Confidence</h2></div>
+<div class="hp-why">
+<div class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg><h3>Where to Buy</h3><p>Visit us at Faiz Muhammad Street, Liaqat Bazar, Quetta — see the product before you buy, or ask on WhatsApp for a photo of the exact unit in stock.</p><a class="hp-link" href="contact.html" aria-label="Learn more: Where to Buy">Learn more</a></div>
+<div class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01"/></svg><h3>Price &amp; Availability</h3><p>Price, availability and complete details confirmed personally on WhatsApp — 0306-7000682. Ask us which model fits your home, shop or site.</p><a class="hp-link" href="support.html" aria-label="Learn more: Price &amp; Availability">Learn more</a></div>
+<div class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.6 2.6L16 9.5"/></svg><h3>Genuine Products</h3><p>Products from the brands on our shelves — DJI, Dahua, Hikvision, Tiandy, EZVIZ, IMOU, Ruijie, TP-Link, Audionic, Dany, Samsung, LG, Sony, Tenda, Ubiquiti, V380 and iCSee.</p><a class="hp-link" href="about.html" aria-label="Learn more: Genuine Products">Learn more</a></div>
+</div></section>
 <section class="cta-band" id="cta">
   <div class="wrap">
   <h2>Found something you like?</h2>
