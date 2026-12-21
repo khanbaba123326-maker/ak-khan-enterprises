@@ -14,7 +14,16 @@ h1,h2,h3{font-weight:600}
 .cat-head{padding:64px 20px 12px}
 .cat-head .kicker,#listing .sec-head .kicker{display:none}
 .cat-head h1{font-size:clamp(2.2rem,4vw,3.4rem);margin:0 0 8px}
-.cat-banner{display:none}
+
+/* The large scene at the top of each category page */
+.cat-hero{position:relative;max-width:1576px;margin:12px auto 0;width:calc(100% - 24px);border-radius:18px;overflow:hidden;color:#fff;background:#14264d}
+.cat-hero.light{color:#1d1d1f;background:#ffd9dc}
+.cat-hero img{display:block;width:100%;height:auto}
+.cat-hero-text{position:absolute;left:0;top:0;bottom:0;width:33.5%;padding:0 0 0 4.6%;display:flex;flex-direction:column;justify-content:center}
+.cat-hero h1{font-size:clamp(2.2rem,4.4vw,4.2rem);font-weight:600;letter-spacing:-.025em;line-height:1.05;margin:0 0 16px;color:inherit}
+.cat-hero .cat-sub{font-size:clamp(1rem,1.25vw,1.25rem);line-height:1.5;margin:0;max-width:26em;color:inherit;opacity:.92}
+.cat-brands{text-align:center;margin:26px 20px 0}
+.cat-brands a{color:#0066cc;margin:0 14px;font-size:1.05rem}
 #listing{padding-top:20px}
 #listing .sec-head{margin-bottom:28px}
 #listing .sec-head h2{font-size:1.1rem;font-weight:400;color:var(--soft);letter-spacing:0;margin:0}
@@ -39,15 +48,18 @@ h1,h2,h3{font-weight:600}
 .card .price{font-size:1rem;font-weight:600;margin-top:4px}
 @media(hover:hover){.card:hover .card-img img{transform:scale(1.035)}}
 
-/* Other categories */
+/* Other categories: the same scenes, smaller */
 .sec.grey{background:#fff}
-.cat-tiles{grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--gap)}
-.cat-tile,.cat-tile.wide{background:var(--tile);border-radius:18px;padding:0 20px 24px;text-align:center;align-items:stretch;grid-column:auto}
-.cat-tile:hover{transform:none;box-shadow:none}
-.cat-tile .cat-text{padding:28px 0 16px}
-.cat-tile h3{font-size:1.25rem;font-weight:600}
-.cat-tile p{color:var(--soft);font-size:.92rem}
-.cat-tile .cat-img{height:170px;aspect-ratio:auto;object-fit:contain;mix-blend-mode:multiply;margin-top:auto}
+.cat-tiles{gap:var(--gap)}
+.cat-tiles:has(.scene){grid-template-columns:repeat(5,minmax(0,1fr))}
+.cat-tile.scene{position:relative;display:block;aspect-ratio:4/5;border-radius:18px;overflow:hidden;color:#fff;background:#14264d;grid-column:auto;min-height:0;padding:0}
+.cat-tile.scene:hover{transform:none;box-shadow:none}
+.cat-tile.scene .cat-text{position:absolute;z-index:1;left:0;right:0;top:0;padding:22px 14px 0;text-align:center}
+.cat-tile.scene h3{color:inherit;font-size:1.3rem;font-weight:600;margin:0}
+.cat-tile.scene p{display:none}
+.cat-tile.scene.light{color:#1d1d1f}
+.cat-tile.scene .cat-img{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;margin:0;transition:transform .6s cubic-bezier(.22,.61,.36,1)}
+@media(hover:hover){.cat-tile.scene:hover .cat-img{transform:scale(1.035)}}
 
 /* Product page */
 body .ak-detail{--ink:#111;--body:#1d1d1f;--muted:#6e6e73;--line:#e3e3e6}
@@ -86,17 +98,6 @@ body .ak-related .rel-pic.full img{object-fit:cover;mix-blend-mode:normal}
 body .ak-related .rel-name{font-size:1rem;font-weight:600;padding:14px 6px 2px}
 body .ak-related .rel-price{font-size:.98rem;font-weight:400;color:var(--muted);padding:0 6px}
 
-/* The one large drone at the top of the drones page */
-body .feature-tile.feat-banner{max-width:1336px;width:calc(100% - 24px);margin:24px auto 0;min-height:0;background:var(--tile);color:#111;border-radius:18px;display:flex;flex-direction:column;align-items:center;padding:48px 24px 32px;text-align:center}
-body .feature-tile.feat-banner::before,body .feature-tile.feat-banner::after{display:none}
-body .feature-tile.feat-banner .f-img{order:2;position:static;inset:auto;background:none;width:100%;height:auto}
-body .feature-tile.feat-banner .f-img img{width:auto;max-width:100%;height:auto;max-height:420px;margin:0 auto;display:block;object-fit:contain;filter:none;mix-blend-mode:multiply}
-body .feature-tile.feat-banner .f-body{order:1;min-height:0;max-width:none;padding:0 0 16px;align-items:center;text-align:center;justify-content:flex-start;gap:6px}
-body .feature-tile.feat-banner .f-top{align-items:center;gap:6px}
-body .feature-tile.feat-banner .f-body p,body .feature-tile.feat-banner .f-body .kicker{color:var(--soft);text-shadow:none;margin:0}
-body .feature-tile.feat-banner .f-body h2{color:#111;text-shadow:none;font-weight:600;font-size:clamp(1.9rem,3.4vw,2.75rem);letter-spacing:-.02em;margin:0}
-body .feature-tile.feat-banner .more-link{color:#0066cc!important;text-shadow:none;font-weight:400}
-
 /* The WhatsApp button inside product cards (brand pages) becomes a quiet link */
 body .card .card-cta{margin-top:4px}
 body .card .card-cta .btn,body .card .card-cta .btn:hover{background:none;border:0;box-shadow:none;padding:0;min-height:0;color:#0066cc;font-weight:400;font-size:.95rem;transform:none}
@@ -127,8 +128,8 @@ body .scard-img img{padding:30px;object-fit:scale-down;mix-blend-mode:multiply}
 @media(max-width:900px){
   body .ak-detail .d-top{grid-template-columns:minmax(0,1fr);gap:20px}
   body .ak-detail .d-info-col{position:static}
-  .grid-fullbleed,.cat-tiles,body .search-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .cat-tile:last-child:nth-child(odd){grid-column:1/-1}
+  .grid-fullbleed,.cat-tiles:has(.scene),body .search-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cat-tile.scene:last-child:nth-child(odd){grid-column:auto}
 }
 @media(max-width:720px){
   .cat-head{padding:36px 20px 4px}
@@ -146,12 +147,14 @@ body .scard-img img{padding:30px;object-fit:scale-down;mix-blend-mode:multiply}
   body .scard-body{padding:12px 4px 0}
   body .scard h3{font-size:.95rem}
   body .scard-tag{font-size:.86rem}
-  body .feature-tile.feat-banner{border-radius:14px;padding:32px 16px 20px;width:calc(100% - 20px)}
-  .cat-tile,.cat-tile.wide{padding:0 12px 14px;border-radius:14px}
-  .cat-tile .cat-text{padding:18px 0 10px}
-  .cat-tile h3{font-size:1.08rem}
-  .cat-tile p{display:none}
-  .cat-tile .cat-img{height:120px}
+  .cat-hero{width:calc(100% - 20px);margin-top:10px;border-radius:14px}
+  .cat-hero-text{right:0;bottom:auto;width:auto;padding:18px 16px 0;text-align:center;align-items:center}
+  .cat-hero h1{font-size:1.85rem;margin:0 0 4px}
+  .cat-hero .cat-sub{font-size:.86rem;line-height:1.35}
+  .cat-tiles{gap:10px}
+  .cat-tile.scene{border-radius:14px}
+  .cat-tile.scene .cat-text{padding-top:16px}
+  .cat-tile.scene h3{font-size:1.1rem}
   body .ak-detail .wrap{padding:14px 14px 32px}
   body .ak-detail .d-gallery-col .thumbs{grid-template-columns:repeat(auto-fill,68px)}
   body .ak-detail .thumbs button{height:68px;padding:6px}
