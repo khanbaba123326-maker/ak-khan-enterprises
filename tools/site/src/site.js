@@ -1,6 +1,7 @@
 // AK Khan Enterprises. Top bar, menus, search, order buttons and film pop-ups. Page-only parts load when a page needs them.
 // Built with open libraries from GitHub: Lenis (smooth scroll), PhotoSwipe (photo zoom), Fuse.js (search).
 import { $, $$, B, D, R, add, calm, clamp, fine, has, lock, tick } from './core.js';
+import { hit } from './count.js';
 
 // ---------- order, compare and film buttons ----------
 let toast, timer;
@@ -17,12 +18,12 @@ function popFilm(id, t) {
 }
 D.addEventListener('click', e => {
   const a = e.target.closest('[data-add]');
-  if (a) { if (add(a.dataset.add)) say(a.dataset.add); else location.href = R + 'order.html'; return; }
+  if (a) { hit('add', { p: a.dataset.add }); if (add(a.dataset.add)) say(a.dataset.add); else location.href = R + 'order.html'; return; }
   const c = e.target.closest('[data-compare]');
   if (c) { let l = []; try { l = JSON.parse(localStorage.getItem('akCompare') || '[]'); } catch { l = []; } l = [c.dataset.compare, ...l.filter(s => s !== c.dataset.compare)].slice(0, 3); try { localStorage.setItem('akCompare', JSON.stringify(l)); } catch { /* private window */ } location.href = R + 'compare.html'; return; }
-  const y = e.target.closest('[data-yt]'); if (y) { popFilm(y.dataset.yt, y.dataset.title); return; }
+  const y = e.target.closest('[data-yt]'); if (y) { hit('film', { t: y.dataset.title }); popFilm(y.dataset.yt, y.dataset.title); return; }
   if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-  const o = e.target.closest('[data-order]'); if (o && (has(o.dataset.order) || add(o.dataset.order))) { e.preventDefault(); location.href = R + 'order.html'; }
+  const o = e.target.closest('[data-order]'); if (o) { if (!has(o.dataset.order)) hit('add', { p: o.dataset.order }); if (has(o.dataset.order) || add(o.dataset.order)) { e.preventDefault(); location.href = R + 'order.html'; } }
 });
 
 // ---------- top bar ----------

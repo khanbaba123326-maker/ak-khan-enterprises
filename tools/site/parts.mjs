@@ -1,5 +1,5 @@
 // The pieces every page shares: head, header, footer, cards, product line-ups.
-import { P, L, C, TH, I, CATS, BRANDS, SITE, METRIC, LADDER, GROUP, esc, tidy, codes, num, kind, ghost, nameOf, cutS, cut, stage, tone, brandSlug, waAsk, fact } from './lib.mjs';
+import { P, L, C, TH, I, CATS, BRANDS, SITE, SHOP, METRIC, LADDER, GROUP, esc, tidy, codes, num, kind, ghost, nameOf, cutS, cut, stage, tone, brandSlug, waAsk, fact } from './lib.mjs';
 export const V = process.env.AK_V || '1';
 const LOGO = '<svg class="ak" viewBox="0 0 244 200" fill="currentColor" aria-hidden="true"><path d="M122 2l3 3 32 52 4 7-.5 1.5L83 65l38.500-62.500zM169 80l3 2 12 20-8 11-16 27 34 54 1.500 4.500h-26l-23-37-3.500 3.500-20.500 33.500-74.500-.5 57-92-.5-2.500h-44l-.5-1.500L73.500 81.500 147 82l-58 93 .5 1.500h20l59-96zM193 118h1l7 11 41.500 69.500h-26L214 196l-34-56 7-13 6-8zM49 120l26.500-.5.5 1.500-37 59-10 18-26.500.5L2 197l47-76z"/></svg>';
 export const logo = LOGO;
@@ -22,7 +22,7 @@ ${o.verify ? '<meta name="google-site-verification" content="yx3JWJilZ__oYQ__L0v
 <meta property="og:url" content="${u}">
 <meta property="og:title" content="${esc(o.title)}">
 <meta property="og:description" content="${esc(o.desc)}">
-<meta property="og:image" content="${SITE}${o.img || 'assets/og-image.jpg'}">
+<meta property="og:image" content="${SITE}${o.img || 'assets/share.jpg'}">${o.img ? '' : '\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">'}
 <meta property="og:image:alt" content="${esc(o.imgAlt || 'AK Khan Enterprises')}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="${o.colour || '#ffffff'}">
@@ -31,9 +31,10 @@ ${o.preload || ''}<link rel="stylesheet" href="${R}assets/ak.css?v=${V}">
 <link rel="icon" href="${R}assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="${R}favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="${R}apple-touch-icon.png">
-<script>document.documentElement.className='js'</script>
+<script>${process.env.AK_FIRST}</script>
+<script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
 <script type="module" src="${R}assets/js/site.js?v=${V}"></script>
-${(o.ld || []).map(x => `<script type="application/ld+json"${x['@type'] === 'Product' ? ' id="product-data"' : ''}>${JSON.stringify(x).replace(/</g, '\\u003c')}</script>\n`).join('')}</head>
+${SHOP.umami ? `<script defer src="https://cloud.umami.is/script.js" data-website-id="${esc(SHOP.umami)}" data-domains="akkhanenterprises.store,www.akkhanenterprises.store"></script>\n` : ''}${(o.ld || []).map(x => `<script type="application/ld+json"${x['@type'] === 'Product' ? ' id="product-data"' : ''}>${JSON.stringify(x).replace(/</g, '\\u003c')}</script>\n`).join('')}</head>
 <body class="${o.cls || ''}" data-tone="${o.tone || 'light'}" data-root="${R}"${o.style ? ` style="${o.style}"` : ''}>
 `;
 }

@@ -13,6 +13,11 @@ export function read() {
 export function write(a) { try { localStorage.setItem(KEY, JSON.stringify(a)); } catch { return false; } paint(); return true; }
 export const has = s => read().some(x => x.s === s), count = () => read().reduce((n, x) => n + x.q, 0);
 export function add(s, q = 1) { const a = read(), f = a.find(x => x.s === s); if (f) f.q = Math.min(99, f.q + q); else a.push({ s, q }); return write(a); }
+// ---------- products this visitor looked at, newest first ----------
+export function looked(s) {
+  let a = []; try { a = JSON.parse(localStorage.getItem('akSeen') || '[]').filter(x => /^[a-z0-9-]{2,90}$/.test(x)); } catch { a = []; }
+  if (s) { a = [s, ...a.filter(x => x !== s)].slice(0, 7); try { localStorage.setItem('akSeen', JSON.stringify(a)); } catch { /* private window */ } } return a;
+}
 window.AKBag = { read, write, add, has, count };
 export function paint() {
   const n = count();
@@ -46,8 +51,10 @@ requestAnimationFrame(loop);
 export const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -12% 0px' });
 $$('[data-in],.pod').forEach(e => io.observe(e));
 
-// films are small, and load only when they are shown
+// Films are small and load only when they are shown. Nobody on a slow or metered line has to load one.
+export const lean = !!navigator.connection?.saveData || /2g|3g/.test(navigator.connection?.effectiveType || '');
 export function film(v, play = true) {
-  if (!v.src) { v.src = `${R}assets/film/${v.dataset.film}${matchMedia('(max-width:760px)').matches ? '-m' : ''}.mp4`; v.muted = true; }
-  if (play && !calm && !navigator.connection?.saveData) v.play().catch(() => { }); else v.pause();
+  if (!v.src) { v.src = `${R}assets/film/${v.dataset.film}${matchMedia('up' in v.dataset ? '(max-aspect-ratio:1/1)' : '(max-width:760px)').matches ? '-m' : ''}.mp4`; v.muted = true; }
+  if (!play || calm || lean) { v.pause(); return Promise.resolve(null); }
+  return v.play().then(() => true, e => e.name === 'NotAllowedError' ? false : null);
 }

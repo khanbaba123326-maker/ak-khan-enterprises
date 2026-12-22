@@ -1,5 +1,6 @@
 // Search: opens over any page, forgives spelling mistakes, and also fills the search page.
 import Fuse from 'fuse.js';
+import { searched } from './count.js';
 let DATA, WORDS;
 const loadScript = src => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = no; document.head.append(s); });
 export const data = R => DATA ||= (window.SEARCH_DATA ? Promise.resolve() : loadScript(R + 'assets/search-data.js')).then(() => {
@@ -47,7 +48,7 @@ export async function open(R, lock) {
     const go = () => { if (i.value.trim()) location.href = R + 'search.html?q=' + encodeURIComponent(i.value.trim()); };
     const draw = () => {
       const q = i.value.trim(), r = window.SEARCH_DATA && q ? find(q) : []; out.textContent = ''; tr.hidden = !!q; r.slice(0, 7).forEach(p => out.append(row(p, R)));
-      if (q && window.SEARCH_DATA && !r.length) out.append(el('p', 's-none', 'Nothing found. Try a brand, a size or a model number.'));
+      if (q && window.SEARCH_DATA) searched(q, r.length); if (q && window.SEARCH_DATA && !r.length) out.append(el('p', 's-none', 'Nothing found. Try a brand, a size or a model number.'));
       all.hidden = r.length <= 7; all.href = R + 'search.html?q=' + encodeURIComponent(q); all.textContent = `See all ${r.length} results`;
     };
     TRY.forEach(t => { const b = el('button', '', t); b.type = 'button'; b.onclick = () => { i.value = t; draw(); i.focus(); }; tr.append(b); });
@@ -62,7 +63,7 @@ export async function page(R) {
   const draw = () => {
     const q = i.value.trim(), r = q ? find(q) : d; out.textContent = '';
     n.textContent = !q ? `All ${d.length} products` : r.length ? `${r.length} result${r.length === 1 ? '' : 's'} for “${q}”` : `Nothing found for “${q}”. Try a brand, a size or a model number.`;
-    r.slice(0, show).forEach(p => out.append(row(p, R))); more.hidden = r.length <= show;
+    r.slice(0, show).forEach(p => out.append(row(p, R))); more.hidden = r.length <= show; if (q) searched(q, r.length);
   };
   const go = () => { show = 24; history.replaceState(null, '', i.value.trim() ? '?q=' + encodeURIComponent(i.value.trim()) : location.pathname); draw(); };
   more.onclick = () => { show += 24; draw(); };

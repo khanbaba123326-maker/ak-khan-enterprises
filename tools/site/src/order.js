@@ -1,7 +1,8 @@
 // Order page: lists the bag, takes a name and a place, and writes the whole order into one WhatsApp message.
-// Nothing typed here is stored or sent anywhere; it goes only into the message the customer sends.
+// The name, the city and the address go only into the message the customer sends. They are not stored or counted.
 import { $, D, el, read, write } from './core.js';
 import { data } from './search.js';
+import { hit } from './count.js';
 
 const by = {}, id = n => D.getElementById(n), NUM = '923067000682', rs = n => 'Rs ' + n.toLocaleString('en-US'), price = p => parseInt(String(p.price).replace(/[^\d]/g, ''), 10) || 0;
 const list = id('ordList'), full = id('ordFull'), empty = id('ordEmpty'), done = id('ordDone'), form = id('ordForm');
@@ -38,6 +39,7 @@ function send(e) {
   need.forEach(k => { const f = form.elements[k], bad = !val(k); f.closest('.ord-field').classList.toggle('bad', bad); f.setAttribute('aria-invalid', bad ? 'true' : 'false'); if (bad && !first) first = f; });
   if (first) { first.focus({ preventScroll: true }); first.closest('.ord-field').scrollIntoView({ block: 'center', behavior: 'smooth' }); return; }
   const url = 'https://wa.me/' + NUM + '?text=' + encodeURIComponent(message()); id('ordAgain').href = url; window.open(url, '_blank', 'noopener');
+  const a = items(); hit('order', { n: a.reduce((t, x) => t + x.q, 0), rs: a.reduce((t, x) => t + price(x.p) * x.q, 0), p: a.map(x => x.s).join(' ').slice(0, 400) }); // products only, never the name or the address
   done.hidden = false; draw(); scrollTo({ top: 0 }); id('ordDoneTitle').focus({ preventScroll: true });
 }
 data('').then(d => {

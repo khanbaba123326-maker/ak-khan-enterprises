@@ -53,16 +53,16 @@
      "Earbud Battery: 40 mAh"
     ],
     "img": "g/airbud-430-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1170,
+    "hh": 1170,
     "wide": false
    },
    {
     "h": "ENC microphone with Voice Assistant and Gaming Mode",
     "p": [],
     "img": "g/airbud-430-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 800,
+    "hh": 800,
     "wide": false
    },
    {
@@ -150,7 +150,9 @@
    "g/airbud-430-4.jpg",
    "g/airbud-430-5.jpg",
    "g/airbud-430-6.jpg",
-   "g/airbud-430-7.jpg"
+   "g/airbud-430-7.jpg",
+   "g/airbud-430-8.jpg",
+   "g/airbud-430-9.jpg"
   ],
   "ld": "The Audionic Airbud 430 are wireless earbuds with Bluetooth 5.3 and USB-C charging. Playtime is up to 5 hours from the earbuds and 35 hours total with the 400 mAh case. They include an ENC microphone, Voice Assistant, Gaming Mode, 10 mm drivers and IPX4 water resistance, plus a 1-year brand warranty. Order on WhatsApp from AK Khan Enterprises, Quetta — Rs 3,299.",
   "extra": [
@@ -204,8 +206,8 @@
     "h": "Quad Mic ENC microphone",
     "p": [],
     "img": "g/airbud-435-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 800,
+    "hh": 800,
     "wide": false
    },
    {
@@ -215,32 +217,32 @@
      "Earbud Battery: 30 mAh"
     ],
     "img": "g/airbud-435-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 800,
+    "hh": 800,
     "wide": false
    },
    {
     "h": "IPX5 water resistance with Full Touch Control",
     "p": [],
     "img": "g/airbud-435-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1004,
+    "hh": 1004,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/airbud-435-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1001,
+    "hh": 1001,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/airbud-435-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 800,
+    "hh": 800,
     "wide": false
    }
   ],
@@ -538,8 +540,8 @@
     "h": "Quad Mic ENC microphone",
     "p": [],
     "img": "g/airbud-495-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -549,48 +551,48 @@
      "Earbud Battery: 40 mAh"
     ],
     "img": "g/airbud-495-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "Gaming Mode with 50 ms low latency",
     "p": [],
     "img": "g/airbud-495-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/airbud-495-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/airbud-495-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/airbud-495-7.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/airbud-495-8.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    }
   ],
@@ -1143,8 +1145,8 @@
     "h": "Quad Mic ENC microphone",
     "p": [],
     "img": "g/airbud-585-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 800,
+    "hh": 800,
     "wide": false
    },
    {
@@ -1478,8 +1480,8 @@
     "h": "Quad Mic ENC microphone",
     "p": [],
     "img": "g/airbud-595-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -1489,8 +1491,8 @@
      "Earbud Battery: 40 mAh"
     ],
     "img": "g/airbud-595-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -1499,40 +1501,40 @@
      "Audio Decoding: AAC, SBC"
     ],
     "img": "g/airbud-595-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/airbud-595-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/airbud-595-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/airbud-595-7.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/airbud-595-8.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    }
   ],
@@ -1857,16 +1859,16 @@
     "h": "Bluetooth 5.4 with USB-C charging",
     "p": [],
     "img": "g/airbud-690-ion-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "Quad Mic ENC microphone",
     "p": [],
     "img": "g/airbud-690-ion-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -1876,40 +1878,40 @@
      "Earbud Battery: 35 mAh"
     ],
     "img": "g/airbud-690-ion-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/airbud-690-ion-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/airbud-690-ion-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/airbud-690-ion-7.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/airbud-690-ion-8.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    }
   ],
@@ -2391,8 +2393,8 @@
      "At 60% volume, with the charging case."
     ],
     "img": "g/airbud-730-quad-mic-enc-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -2401,8 +2403,8 @@
      "Quad Mic ENC keeps background noise out of your calls."
     ],
     "img": "g/airbud-730-quad-mic-enc-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -2411,8 +2413,8 @@
      "For full, deep sound."
     ],
     "img": "g/airbud-730-quad-mic-enc-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -2421,8 +2423,8 @@
      "Sound that keeps up with your game."
     ],
     "img": "g/airbud-730-quad-mic-enc-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -2431,24 +2433,24 @@
      "Rated IPX5."
     ],
     "img": "g/airbud-730-quad-mic-enc-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/airbud-730-quad-mic-enc-7.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/airbud-730-quad-mic-enc-8.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    }
   ],
@@ -2569,16 +2571,16 @@
      "Audio Decoding: AAC, SBC"
     ],
     "img": "g/airbud-735-ion-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "Quad Mic ANC",
     "p": [],
     "img": "g/airbud-735-ion-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -2588,40 +2590,40 @@
      "Earbud Battery: 40 mAh"
     ],
     "img": "g/airbud-735-ion-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/airbud-735-ion-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/airbud-735-ion-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/airbud-735-ion-7.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/airbud-735-ion-8.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    }
   ],
@@ -3147,8 +3149,8 @@
     "h": "",
     "p": [],
     "img": "g/airbud-a-20-wireless-earphone-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 891,
+    "hh": 891,
     "wide": false
    },
    {
@@ -3309,8 +3311,8 @@
     "h": "",
     "p": [],
     "img": "g/airbud-loop-plus-white-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 800,
+    "hh": 800,
     "wide": true
    }
   ],
@@ -3429,14 +3431,6 @@
     "w": 1200,
     "hh": 1200,
     "wide": false
-   },
-   {
-    "h": "",
-    "p": [],
-    "img": "g/airbud-loop-pro-7.jpg",
-    "w": 1000,
-    "hh": 1000,
-    "wide": false
    }
   ],
   "spec": [
@@ -3506,8 +3500,7 @@
    "g/airbud-loop-pro-3.jpg",
    "g/airbud-loop-pro-4.jpg",
    "g/airbud-loop-pro-5.jpg",
-   "g/airbud-loop-pro-6.jpg",
-   "g/airbud-loop-pro-7.jpg"
+   "g/airbud-loop-pro-6.jpg"
   ],
   "ld": "The Audionic Airbud Loop Pro are wireless earbuds with Bluetooth 5.0, a 10 metre range and touch controls. They offer up to 4 hours of play or talk time, wireless charging and IPX4 water resistance in a silicone case. Pop-up pairing, precision finding, an anti-lost cord and enhanced sensors are listed, along with 1-year brand warranty. Order on WhatsApp from AK Khan Enterprises, Quetta — Rs 3,550.",
   "extra": [
@@ -4171,8 +4164,8 @@
      "Bluetooth: 5.0"
     ],
     "img": "g/airbud-two-max-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 835,
+    "hh": 835,
     "wide": false
    },
    {
@@ -4306,9 +4299,9 @@
    {
     "h": "Bluetooth 5.1",
     "p": [],
-    "img": "g/airbud-two-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "img": "g/airbud-two-6.jpg",
+    "w": 800,
+    "hh": 800,
     "wide": false
    },
    {
@@ -4333,14 +4326,6 @@
     "h": "",
     "p": [],
     "img": "g/airbud-two-5.jpg",
-    "w": 800,
-    "hh": 800,
-    "wide": false
-   },
-   {
-    "h": "",
-    "p": [],
-    "img": "g/airbud-two-6.jpg",
     "w": 800,
     "hh": 800,
     "wide": false
@@ -4387,7 +4372,6 @@
    "airbud-two.jpg",
    "g/airbud-two-2.jpg",
    "g/airbud-two-3.jpg",
-   "g/airbud-two-4.jpg",
    "g/airbud-two-5.jpg",
    "g/airbud-two-6.jpg"
   ],
@@ -4600,16 +4584,16 @@
     "h": "Quad Mic ENC for clearer calls",
     "p": [],
     "img": "g/airdot-101-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 800,
+    "hh": 800,
     "wide": false
    },
    {
     "h": "Bluetooth 5.3",
     "p": [],
     "img": "g/airdot-101-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 800,
+    "hh": 800,
     "wide": false
    },
    {
@@ -4619,8 +4603,8 @@
      "Charging: Type-C"
     ],
     "img": "g/airdot-101-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 800,
+    "hh": 800,
     "wide": false
    },
    {
@@ -4776,8 +4760,8 @@
     "h": "IPX5 water resistance",
     "p": [],
     "img": "g/airdots-100-5.jpg",
-    "w": 1200,
-    "hh": 1200,
+    "w": 800,
+    "hh": 800,
     "wide": false
    },
    {
@@ -4895,16 +4879,16 @@
     "h": "Quad Mic ENC for clearer calls",
     "p": [],
     "img": "g/airdots-102-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "Bluetooth 5.3",
     "p": [],
     "img": "g/airdots-102-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -4914,24 +4898,24 @@
      "Charging: USB-C"
     ],
     "img": "g/airdots-102-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "50 ms gaming mode",
     "p": [],
     "img": "g/airdots-102-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "IPX54 water resistance",
     "p": [],
     "img": "g/airdots-102-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    }
   ],
@@ -5221,8 +5205,8 @@
     "h": "",
     "p": [],
     "img": "g/airdots-110-6.jpg",
-    "w": 883,
-    "hh": 883,
+    "w": 815,
+    "hh": 815,
     "wide": false
    }
   ],
@@ -5475,9 +5459,9 @@
     "p": [
      "Bluetooth: 5.3, 10 m range, USB-C charging"
     ],
-    "img": "w/airdots-220-pro-plus-1.jpg",
-    "w": 1200,
-    "hh": 900,
+    "img": "g/airdots-220-pro-plus-7.jpg",
+    "w": 1150,
+    "hh": 1150,
     "wide": false
    },
    {
@@ -5486,31 +5470,23 @@
      "Case Battery: 400 mAh",
      "Earbud Battery: 40 mAh"
     ],
-    "img": "w/airdots-220-pro-plus-2.jpg",
-    "w": 1200,
-    "hh": 900,
+    "img": "g/airdots-220-pro-plus-4.jpg",
+    "w": 1000,
+    "hh": 1000,
     "wide": false
    },
    {
     "h": "40 ms low-latency gaming mode and IPX5 water resistance",
     "p": [],
     "img": "g/airdots-220-pro-plus-2.jpg",
-    "w": 1200,
-    "hh": 1200,
+    "w": 800,
+    "hh": 800,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/airdots-220-pro-plus-3.jpg",
-    "w": 1000,
-    "hh": 1000,
-    "wide": false
-   },
-   {
-    "h": "",
-    "p": [],
-    "img": "g/airdots-220-pro-plus-4.jpg",
     "w": 1000,
     "hh": 1000,
     "wide": false
@@ -5527,16 +5503,8 @@
     "h": "",
     "p": [],
     "img": "g/airdots-220-pro-plus-6.jpg",
-    "w": 1200,
-    "hh": 1200,
-    "wide": false
-   },
-   {
-    "h": "",
-    "p": [],
-    "img": "g/airdots-220-pro-plus-7.jpg",
-    "w": 1150,
-    "hh": 1150,
+    "w": 800,
+    "hh": 800,
     "wide": false
    }
   ],
@@ -5697,7 +5665,9 @@
   "imgs": [
    "audionic-amplifier.jpg",
    "g/audionic-amplifier-2.jpg",
-   "g/audionic-amplifier-3.jpg"
+   "g/audionic-amplifier-3.jpg",
+   "g/audionic-amplifier-4.jpg",
+   "g/audionic-amplifier-5.jpg"
   ],
   "ld": "The Audionic Glow III is a 2.1 speaker system with a central unit and two satellite speakers, made for home music, films and everyday listening. Ask on WhatsApp for price and complete details.",
   "extra": [
@@ -5880,40 +5850,40 @@
     "h": "Two wireless microphones and three karaoke ports",
     "p": [],
     "img": "g/audionic-conference-speaker-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/audionic-conference-speaker-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 947,
+    "hh": 947,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/audionic-conference-speaker-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/audionic-conference-speaker-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 948,
+    "hh": 948,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/audionic-conference-speaker-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1058,
+    "hh": 1058,
     "wide": false
    }
   ],
@@ -6015,16 +5985,16 @@
     "h": "Quad Mic ENC for clearer calls",
     "p": [],
     "img": "g/audionic-earbuds-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "Bluetooth 5.3",
     "p": [],
     "img": "g/audionic-earbuds-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -6033,40 +6003,40 @@
      "Battery: 300 mAh case / 40 mAh buds, up to 40 h playtime"
     ],
     "img": "g/audionic-earbuds-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "10 mm drivers",
     "p": [],
     "img": "g/audionic-earbuds-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "50 ms gaming mode",
     "p": [],
     "img": "g/audionic-earbuds-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/audionic-earbuds-7.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/audionic-earbuds-8.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    }
   ],
@@ -6197,32 +6167,32 @@
     "h": "120W RMS of power",
     "p": [],
     "img": "g/audionic-home-theater-system-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1191,
+    "hh": 1191,
     "wide": false
    },
    {
     "h": "Bluetooth 5.0, USB, AUX and FM",
     "p": [],
     "img": "g/audionic-home-theater-system-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 944,
+    "hh": 944,
     "wide": false
    },
    {
     "h": "Five 3-inch satellite speakers and an 8-inch subwoofer",
     "p": [],
     "img": "g/audionic-home-theater-system-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 943,
+    "hh": 943,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/audionic-home-theater-system-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": true
    }
   ],
@@ -6344,40 +6314,40 @@
      "For PCs, TVs and music"
     ],
     "img": "g/audionic-multimedia-speaker-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/audionic-multimedia-speaker-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 945,
+    "hh": 945,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/audionic-multimedia-speaker-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1059,
+    "hh": 1059,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/audionic-multimedia-speaker-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 944,
+    "hh": 944,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/audionic-multimedia-speaker-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1158,
+    "hh": 1158,
     "wide": false
    }
   ],
@@ -6487,8 +6457,8 @@
     "h": "Big, loud party speakers for events, mehndis and gatherings",
     "p": [],
     "img": "g/audionic-party-speaker-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -6497,48 +6467,48 @@
      "Output: 100W"
     ],
     "img": "g/audionic-party-speaker-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/audionic-party-speaker-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/audionic-party-speaker-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/audionic-party-speaker-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/audionic-party-speaker-7.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/audionic-party-speaker-8.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    }
   ],
@@ -6644,40 +6614,40 @@
     "h": "Best for trips and music on the go",
     "p": [],
     "img": "g/audionic-portable-speaker-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1058,
+    "hh": 1058,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/audionic-portable-speaker-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1061,
+    "hh": 1061,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/audionic-portable-speaker-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/audionic-portable-speaker-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/audionic-portable-speaker-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    }
   ],
@@ -6803,8 +6773,8 @@
     "h": "240W RMS with an 8-inch wireless subwoofer",
     "p": [],
     "img": "g/audionic-soundbar-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -6813,48 +6783,48 @@
      "Subwoofer: 8-inch wireless subwoofer"
     ],
     "img": "g/audionic-soundbar-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/audionic-soundbar-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/audionic-soundbar-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/audionic-soundbar-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/audionic-soundbar-7.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/audionic-soundbar-8.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    }
   ],
@@ -7214,8 +7184,8 @@
      "Bluetooth: 5.4, 10 m range, USB-C charging"
     ],
     "img": "g/battlebuds-lite-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -7225,48 +7195,48 @@
      "Earbud Battery: 35 mAh"
     ],
     "img": "g/battlebuds-lite-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "50 ms low-latency gaming mode with RGB lights",
     "p": [],
     "img": "g/battlebuds-lite-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/battlebuds-lite-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/battlebuds-lite-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/battlebuds-lite-7.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/battlebuds-lite-8.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    }
   ],
@@ -7424,8 +7394,8 @@
      "Hear the game, not the room."
     ],
     "img": "g/battlebuds-neo-32-db-anc-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -7434,8 +7404,8 @@
      "Sound and action stay together."
     ],
     "img": "g/battlebuds-neo-32-db-anc-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -7444,8 +7414,8 @@
      "RGB edges and a number display on the case."
     ],
     "img": "g/battlebuds-neo-32-db-anc-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -7454,32 +7424,32 @@
      "For footsteps and explosions alike."
     ],
     "img": "g/battlebuds-neo-32-db-anc-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/battlebuds-neo-32-db-anc-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/battlebuds-neo-32-db-anc-7.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/battlebuds-neo-32-db-anc-8.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    }
   ],
@@ -7601,8 +7571,8 @@
      "With the 400 mAh charging case."
     ],
     "img": "g/battlebuds-prime-anc-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -7611,8 +7581,8 @@
      "Quad Mic ENC for team chat and calls."
     ],
     "img": "g/battlebuds-prime-anc-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -7621,8 +7591,8 @@
      "Sound that keeps up with the action."
     ],
     "img": "g/battlebuds-prime-anc-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -7631,32 +7601,32 @@
      "Works with the Audionic Suite app."
     ],
     "img": "g/battlebuds-prime-anc-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/battlebuds-prime-anc-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/battlebuds-prime-anc-7.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/battlebuds-prime-anc-8.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    }
   ],
@@ -7781,8 +7751,8 @@
      "Bluetooth: 5.4, 10 m range, USB-C charging"
     ],
     "img": "g/battlebuds-pro-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -7792,48 +7762,48 @@
      "Earbud Battery: 40 mAh"
     ],
     "img": "g/battlebuds-pro-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "40 ms low-latency gaming mode with RGB lights",
     "p": [],
     "img": "g/battlebuds-pro-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/battlebuds-pro-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/battlebuds-pro-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/battlebuds-pro-7.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/battlebuds-pro-8.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    }
   ],
@@ -7953,8 +7923,8 @@
      "The Battlebuds case in its lightest colour."
     ],
     "img": "g/battlebuds-white-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -7963,8 +7933,8 @@
      "Built for play first."
     ],
     "img": "g/battlebuds-white-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -7973,32 +7943,32 @@
      "Drop the buds in and they charge."
     ],
     "img": "g/battlebuds-white-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/battlebuds-white-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/battlebuds-white-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/battlebuds-white-7.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    }
   ],
@@ -8090,8 +8060,8 @@
      "Bluetooth: 5.4, 10 m range, USB-C charging"
     ],
     "img": "g/battlebuds-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -8101,48 +8071,48 @@
      "Earbud Battery: 35 mAh"
     ],
     "img": "g/battlebuds-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "45 ms low-latency gaming mode with RGB lights",
     "p": [],
     "img": "g/battlebuds-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/battlebuds-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/battlebuds-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/battlebuds-7.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/battlebuds-8.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    }
   ],
@@ -8296,8 +8266,8 @@
      "Audio decoding: AAC, SBC"
     ],
     "img": "g/business-klip-on-7-dns-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -8307,40 +8277,40 @@
      "Charging: USB Type-C, approx. 40 minutes (DC 5V-0.3A)"
     ],
     "img": "g/business-klip-on-7-dns-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "Retractable cable with collar clip, IPX5 water resistance",
     "p": [],
     "img": "g/business-klip-on-7-dns-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/business-klip-on-7-dns-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/business-klip-on-7-dns-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/business-klip-on-7-dns-7.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    }
   ],
@@ -8471,40 +8441,40 @@
     "h": "Clip-on retractable Bluetooth earphone",
     "p": [],
     "img": "g/business-klip-on-ii-pro-dns-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/business-klip-on-ii-pro-dns-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/business-klip-on-ii-pro-dns-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/business-klip-on-ii-pro-dns-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/business-klip-on-ii-pro-dns-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    }
   ],
@@ -9344,8 +9314,8 @@
     "h": "",
     "p": [],
     "img": "g/dahua-dh-hac-t1a41p-4mp-ir-eyeball-5.jpg",
-    "w": 972,
-    "hh": 972,
+    "w": 800,
+    "hh": 800,
     "wide": false
    }
   ],
@@ -9861,7 +9831,8 @@
    "dahua-dh-ipc-b1e49-a-il-smart-dual-light-camera.jpg",
    "g/dahua-dh-ipc-b1e49-a-il-smart-dual-light-camera-2.jpg",
    "g/dahua-dh-ipc-b1e49-a-il-smart-dual-light-camera-3.jpg",
-   "g/dahua-dh-ipc-b1e49-a-il-smart-dual-light-camera-4.jpg"
+   "g/dahua-dh-ipc-b1e49-a-il-smart-dual-light-camera-4.jpg",
+   "g/dahua-dh-ipc-b1e49-a-il-smart-dual-light-camera-5.jpg"
   ],
   "ld": "The Dahua DH-IPC-B1E49-A-IL is a 4MP ECO bullet camera with Smart Dual Light — infrared at night, switching to warm white light when a person appears, so key moments are recorded in full colour. Human detection cuts false alarms, a built-in microphone adds audio, and IP67 sealing stands up to rain. Smart, clear security for gates and yards, day and night. — price Rs 7,200.",
   "extra": [
@@ -10105,8 +10076,7 @@
    "g/dahua-dh-ipc-hdbw4239rn-ase-2.jpg",
    "g/dahua-dh-ipc-hdbw4239rn-ase-3.jpg",
    "g/dahua-dh-ipc-hdbw4239rn-ase-4.jpg",
-   "g/dahua-dh-ipc-hdbw4239rn-ase-5.jpg",
-   "g/dahua-dh-ipc-hdbw4239rn-ase-6.jpg"
+   "g/dahua-dh-ipc-hdbw4239rn-ase-5.jpg"
   ],
   "ld": "The Dahua DH-IPC-HDBW4239RN-ASE is a 2MP ePoE dome with Night Color technology, keeping the night picture in colour through a 3.6 mm lens. ePoE carries power and data over a single long cable, simplifying installation across larger sites. Colour after dark, with fewer cables to run.",
   "extra": [
@@ -10256,8 +10226,7 @@
    "g/dahua-dh-ipc-hdbw5231en-ze-hdmi-2.jpg",
    "g/dahua-dh-ipc-hdbw5231en-ze-hdmi-3.jpg",
    "g/dahua-dh-ipc-hdbw5231en-ze-hdmi-4.jpg",
-   "g/dahua-dh-ipc-hdbw5231en-ze-hdmi-5.jpg",
-   "g/dahua-dh-ipc-hdbw5231en-ze-hdmi-6.jpg"
+   "g/dahua-dh-ipc-hdbw5231en-ze-hdmi-5.jpg"
   ],
   "ld": "The Dahua DH-IPC-HDBW5231EN-ZE-HDMI is a 2MP dome with an HDMI output that feeds a public-viewing monitor directly, so visitors can see themselves on screen as they enter. Its motorised vari-focal zoom adjusts the view without climbing a ladder. Made for shops, entrances and showrooms where a live monitor deters trouble before it starts.",
   "extra": [
@@ -10589,7 +10558,9 @@
   "imgs": [
    "dahua-dh-ipc-t1e29-a-il-2mp-dome.jpg",
    "g/dahua-dh-ipc-t1e29-a-il-2mp-dome-2.jpg",
-   "g/dahua-dh-ipc-t1e29-a-il-2mp-dome-3.jpg"
+   "g/dahua-dh-ipc-t1e29-a-il-2mp-dome-3.jpg",
+   "g/dahua-dh-ipc-t1e29-a-il-2mp-dome-4.jpg",
+   "g/dahua-dh-ipc-t1e29-a-il-2mp-dome-5.jpg"
   ],
   "ld": "The Dahua DH-IPC-T1E29-A-IL is a 2MP Smart Dual Light eyeball for network systems, pairing infrared and warm light to 30 metres with human detection for fewer false alarms. It joins the recorder over the LAN with 12 VDC or PoE power, in a compact eyeball that suits ceilings indoors and out. A smart, modern eyeball for IP camera systems. — price Rs 7,200.",
   "extra": [
@@ -12034,8 +12005,8 @@
     "h": "",
     "p": [],
     "img": "g/dahua-dhi-nvr4216-16p-i-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 823,
+    "hh": 823,
     "wide": false
    },
    {
@@ -12163,8 +12134,8 @@
     "h": "",
     "p": [],
     "img": "g/dahua-dhi-nvr5216-16p-i-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 832,
+    "hh": 832,
     "wide": true
    },
    {
@@ -12309,16 +12280,16 @@
     "h": "",
     "p": [],
     "img": "g/dahua-dhi-nvr6a08-128-4ks2-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 800,
+    "hh": 800,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/dahua-dhi-nvr6a08-128-4ks2-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 800,
+    "hh": 800,
     "wide": false
    }
   ],
@@ -12573,8 +12544,8 @@
     "h": "",
     "p": [],
     "img": "g/dahua-dhi-nvr6a08-64-4ks2-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 800,
+    "hh": 800,
     "wide": false
    },
    {
@@ -12802,8 +12773,8 @@
     "h": "",
     "p": [],
     "img": "g/dahua-n24cb33-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 800,
+    "hh": 800,
     "wide": false
    },
    {
@@ -13237,7 +13208,8 @@
    "dahua-n25cb5z.jpg",
    "g/dahua-n25cb5z-2.jpg",
    "g/dahua-n25cb5z-3.jpg",
-   "g/dahua-n25cb5z-4.jpg"
+   "g/dahua-n25cb5z-4.jpg",
+   "g/dahua-n25cb5z-5.jpg"
   ],
   "ld": "The Dahua N25CB5Z is a 2MP Starlight vari-focal bullet whose adjustable lens zooms from wide to tight to fit the scene, with an on-board card slot for local recording. Starlight colour in low light and ePoE power make it a versatile outdoor watcher. One bullet that adapts to gates, yards and perimeters alike.",
   "extra": [
@@ -13755,8 +13727,8 @@
     "h": "",
     "p": [],
     "img": "g/dahua-n52b2p-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 800,
+    "hh": 800,
     "wide": true
    },
    {
@@ -14182,7 +14154,9 @@
    "dahua-n54a4p.jpg",
    "g/dahua-n54a4p-2.jpg",
    "g/dahua-n54a4p-3.jpg",
-   "g/dahua-n54a4p-4.jpg"
+   "g/dahua-n54a4p-4.jpg",
+   "g/dahua-n54a4p-5.jpg",
+   "g/dahua-n54a4p-6.jpg"
   ],
   "ld": "The Dahua N54A4P is a 4K 24-channel NVR in a deeper 1.5U chassis, built for bigger jobs where twenty-four cameras need reliable, high-resolution recording. Its larger body gives the system room to breathe and grow. A workhorse recorder for serious multi-camera sites.",
   "extra": [
@@ -14410,8 +14384,7 @@
    "g/dahua-n54b5n-2.jpg",
    "g/dahua-n54b5n-3.jpg",
    "g/dahua-n54b5n-4.jpg",
-   "g/dahua-n54b5n-5.jpg",
-   "g/dahua-n54b5n-6.jpg"
+   "g/dahua-n54b5n-5.jpg"
   ],
   "ld": "The Dahua N54B5N is a 4K 32-channel NVR with dual network ports, letting the camera network and the viewing network run separately for security and performance. With 320 Mbps of incoming bandwidth and up to 12MP preview, it handles demanding multi-camera systems with ease. A professional recorder for sites that take their network seriously.",
   "extra": [
@@ -14533,8 +14506,7 @@
    "g/dahua-n84cg52-2.jpg",
    "g/dahua-n84cg52-3.jpg",
    "g/dahua-n84cg52-4.jpg",
-   "g/dahua-n84cg52-5.jpg",
-   "g/dahua-n84cg52-6.jpg"
+   "g/dahua-n84cg52-5.jpg"
   ],
   "ld": "The Dahua N84CG52 is a 4K eyeball camera with a 2.8 mm wide view, infrared night vision and ePoE on a single cable. It brings four-times-Full-HD detail to entrances and rooms, catching faces and fine detail that 2MP would miss. 4K clarity in a small, aim-anywhere eyeball.",
   "extra": [
@@ -14726,16 +14698,16 @@
     "h": "4K/60fps HDR video and 4K/100fps slow motion",
     "p": [],
     "img": "g/dji-air-3-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "DJI O4 transmission up to 20 km",
     "p": [],
     "img": "g/dji-air-3-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -14744,24 +14716,24 @@
      "Battery: 4241 mAh, 14.76 V, 62.6 Wh, Li-ion 4S, approx. 267 g"
     ],
     "img": "g/dji-air-3-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/dji-air-3-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/dji-air-3-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    }
   ],
@@ -15534,9 +15506,7 @@
   ],
   "lead": "The DJI Mini 2 weighs under 249 grams and fits in a palm, yet carries a 12MP camera with a 1/2.3-inch sensor on a 3-axis gimbal, flying for 31 minutes with OcuSync 2.0 out to 10 km.",
   "rest": "It is the pocket drone that made 4K aerial filming accessible to everyone.",
-  "bands": [
-   "w/dji-mini-2-1.jpg"
-  ],
+  "bands": [],
   "cards": [
    {
     "h": "Less than 249 g",
@@ -15570,8 +15540,8 @@
      "Lens: FOV 83°, 24 mm equiv., f/2.8, focus 1 m–∞"
     ],
     "img": "g/dji-mini-2-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 800,
+    "hh": 800,
     "wide": false
    },
    {
@@ -15594,14 +15564,6 @@
     "h": "",
     "p": [],
     "img": "g/dji-mini-2-7.jpg",
-    "w": 920,
-    "hh": 920,
-    "wide": false
-   },
-   {
-    "h": "",
-    "p": [],
-    "img": "g/dji-mini-2-8.jpg",
     "w": 920,
     "hh": 920,
     "wide": false
@@ -15764,7 +15726,6 @@
    "g/dji-mini-2-5.jpg",
    "g/dji-mini-2-6.jpg",
    "g/dji-mini-2-7.jpg",
-   "g/dji-mini-2-8.jpg",
    "g/dji-mini-2-9.jpg"
   ],
   "ld": "The DJI Mini 2 weighs under 249 grams and fits in a palm, yet carries a 12MP camera with a 1/2.3-inch sensor on a 3-axis gimbal, flying for 31 minutes with OcuSync 2.0 out to 10 km. It is the pocket drone that made 4K aerial filming accessible to everyone. Small enough to carry anywhere, capable enough to impress everywhere. — price Rs 140,000.",
@@ -16139,24 +16100,24 @@
     "h": "Under 249 g",
     "p": [],
     "img": "g/dji-mini-4-pro-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "Extended Battery Life",
     "p": [],
     "img": "g/dji-mini-4-pro-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "4K/60fps HDR True Vertical Shooting",
     "p": [],
     "img": "g/dji-mini-4-pro-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -16165,32 +16126,32 @@
      "Video: 4K/60fps HDR, true vertical shooting"
     ],
     "img": "g/dji-mini-4-pro-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "Omnidirectional Obstacle Sensing",
     "p": [],
     "img": "g/dji-mini-4-pro-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/dji-mini-4-pro-7.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/dji-mini-4-pro-8.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    }
   ],
@@ -17296,8 +17257,8 @@
     "h": "",
     "p": [],
     "img": "g/hikvision-5mp-bullet-camera-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 800,
+    "hh": 800,
     "wide": false
    }
   ],
@@ -17649,7 +17610,9 @@
   "imgs": [
    "icsee-v1-single-lens.jpg",
    "g/icsee-v1-single-lens-2.jpg",
-   "g/icsee-v1-single-lens-3.jpg"
+   "g/icsee-v1-single-lens-3.jpg",
+   "g/icsee-v1-single-lens-4.jpg",
+   "g/icsee-v1-single-lens-5.jpg"
   ],
   "ld": "A single-lens WiFi camera that works with the iCSee app for straightforward home and shop monitoring from a phone. One lens, one app, no complications — made for first-time camera buyers who want to keep it simple. Note that 'V1' is a generic label used by many sellers, so confirm the exact unit on WhatsApp before ordering.",
   "extra": [
@@ -17710,14 +17673,6 @@
     "img": "g/imou-ranger-2-2k-3mp-3.jpg",
     "w": 800,
     "hh": 800,
-    "wide": false
-   },
-   {
-    "h": "",
-    "p": [],
-    "img": "g/imou-ranger-2-2k-3mp-4.jpg",
-    "w": 841,
-    "hh": 841,
     "wide": false
    },
    {
@@ -17862,7 +17817,6 @@
    "imou-ranger-2-2k-3mp.jpg",
    "g/imou-ranger-2-2k-3mp-2.jpg",
    "g/imou-ranger-2-2k-3mp-3.jpg",
-   "g/imou-ranger-2-2k-3mp-4.jpg",
    "g/imou-ranger-2-2k-3mp-5.jpg",
    "g/imou-ranger-2-2k-3mp-6.jpg"
   ],
@@ -18064,16 +18018,16 @@
     "h": "",
     "p": [],
     "img": "g/imou-ranger-series-4.jpg",
-    "w": 862,
-    "hh": 862,
+    "w": 800,
+    "hh": 800,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/imou-ranger-series-5.jpg",
-    "w": 967,
-    "hh": 967,
+    "w": 800,
+    "hh": 800,
     "wide": false
    }
   ],
@@ -18296,16 +18250,16 @@
     "h": "Made for calls and gaming, in white",
     "p": [],
     "img": "g/jionee-2-4.jpg",
-    "w": 1200,
-    "hh": 1200,
+    "w": 1092,
+    "hh": 1092,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/jionee-2-5.jpg",
-    "w": 1150,
-    "hh": 1150,
+    "w": 800,
+    "hh": 800,
     "wide": true
    }
   ],
@@ -18416,8 +18370,8 @@
      "They seal the sound in."
     ],
     "img": "g/jionee-type-c-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 800,
+    "hh": 800,
     "wide": false
    },
    {
@@ -18559,14 +18513,6 @@
     "w": 1000,
     "hh": 1000,
     "wide": false
-   },
-   {
-    "h": "",
-    "p": [],
-    "img": "g/lg-43-inch-smart-led-6.jpg",
-    "w": 1035,
-    "hh": 1035,
-    "wide": false
    }
   ],
   "spec": [
@@ -18611,8 +18557,7 @@
    "g/lg-43-inch-smart-led-2.jpg",
    "g/lg-43-inch-smart-led-3.jpg",
    "g/lg-43-inch-smart-led-4.jpg",
-   "g/lg-43-inch-smart-led-5.jpg",
-   "g/lg-43-inch-smart-led-6.jpg"
+   "g/lg-43-inch-smart-led-5.jpg"
   ],
   "ld": "The LG 43UQ7500 is a 43-inch 4K Smart LED TV that brings streaming apps, vivid colour and smart features to bedrooms and smaller living rooms. Its HDR10 Pro picture and α5 Gen5 AI Processor 4K deliver sharp, colourful detail, while webOS puts every app on the home screen. Everyday entertainment, made simple and beautiful.",
   "extra": [
@@ -18677,14 +18622,6 @@
    {
     "h": "",
     "p": [],
-    "img": "g/lg-55-inch-smart-led-2.jpg",
-    "w": 1600,
-    "hh": 900,
-    "wide": false
-   },
-   {
-    "h": "",
-    "p": [],
     "img": "g/lg-55-inch-smart-led-3.jpg",
     "w": 1200,
     "hh": 1200,
@@ -18694,8 +18631,8 @@
     "h": "",
     "p": [],
     "img": "g/lg-55-inch-smart-led-4.jpg",
-    "w": 1600,
-    "hh": 980,
+    "w": 1200,
+    "hh": 948,
     "wide": false
    },
    {
@@ -18746,7 +18683,6 @@
   "vids": [],
   "imgs": [
    "lg-55-inch-smart-led.jpg",
-   "g/lg-55-inch-smart-led-2.jpg",
    "g/lg-55-inch-smart-led-3.jpg",
    "g/lg-55-inch-smart-led-4.jpg",
    "g/lg-55-inch-smart-led-5.jpg",
@@ -18828,14 +18764,6 @@
    {
     "h": "",
     "p": [],
-    "img": "g/lg-65-inch-smart-led-5.jpg",
-    "w": 1200,
-    "hh": 1200,
-    "wide": false
-   },
-   {
-    "h": "",
-    "p": [],
     "img": "g/lg-65-inch-smart-led-6.jpg",
     "w": 1200,
     "hh": 1200,
@@ -18884,7 +18812,6 @@
    "g/lg-65-inch-smart-led-2.jpg",
    "g/lg-65-inch-smart-led-3.jpg",
    "g/lg-65-inch-smart-led-4.jpg",
-   "g/lg-65-inch-smart-led-5.jpg",
    "g/lg-65-inch-smart-led-6.jpg"
   ],
   "ld": "The LG 65UQ7500 is a 65-inch 4K Smart LED TV that brings streaming apps, vivid colour and smart features to big rooms and family entertainment. Its HDR10 Pro picture and α5 Gen5 AI Processor 4K deliver sharp, colourful detail, while webOS puts every app on the home screen. Everyday entertainment, made simple and beautiful.",
@@ -19339,7 +19266,8 @@
    "mark-3.jpg",
    "g/mark-3-2.jpg",
    "g/mark-3-3.jpg",
-   "g/mark-3-4.jpg"
+   "g/mark-3-4.jpg",
+   "g/mark-3-5.jpg"
   ],
   "ld": "The Audionic Mark-3 is a wired earphone for day-to-day listening without any setup — just plug in and play. With no charging needed, it is handy as a main earphone or a spare to keep in your bag. It carries a 1 year brand warranty (manufacturing defects; warranty card/invoice required). Order on WhatsApp from AK Khan Enterprises, Quetta — Rs 800.",
   "extra": [
@@ -19406,8 +19334,8 @@
     "h": "",
     "p": [],
     "img": "g/mark-ii-4.jpg",
-    "w": 800,
-    "hh": 800,
+    "w": 957,
+    "hh": 957,
     "wide": false
    },
    {
@@ -19922,22 +19850,6 @@
     "w": 1000,
     "hh": 1000,
     "wide": false
-   },
-   {
-    "h": "",
-    "p": [],
-    "img": "g/ruijie-access-point-6.jpg",
-    "w": 1000,
-    "hh": 1000,
-    "wide": false
-   },
-   {
-    "h": "",
-    "p": [],
-    "img": "g/ruijie-access-point-7.jpg",
-    "w": 1000,
-    "hh": 1000,
-    "wide": false
    }
   ],
   "spec": [
@@ -20184,8 +20096,8 @@
      "Ports: 1 × WAN + 3 × LAN (10/100 Mbps)"
     ],
     "img": "g/ruijie-rg-ew300n-n300-wireless-smart-router-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 800,
+    "hh": 800,
     "wide": false
    }
   ],
@@ -20289,8 +20201,8 @@
     "h": "Best for families and shops tired of weak signals and dropouts",
     "p": [],
     "img": "g/ruijie-wifi-router-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 800,
+    "hh": 800,
     "wide": false
    },
    {
@@ -20307,6 +20219,14 @@
     "img": "g/ruijie-wifi-router-5.jpg",
     "w": 1000,
     "hh": 1000,
+    "wide": false
+   },
+   {
+    "h": "",
+    "p": [],
+    "img": "g/ruijie-wifi-router-6.jpg",
+    "w": 800,
+    "hh": 800,
     "wide": false
    }
   ],
@@ -20399,32 +20319,32 @@
      "The right size for bedrooms and small lounges"
     ],
     "img": "g/samsung-43-inch-led-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "Best for personal rooms and small families",
     "p": [],
     "img": "g/samsung-43-inch-led-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/samsung-43-inch-led-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1059,
+    "hh": 1059,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/samsung-43-inch-led-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    }
   ],
@@ -20561,32 +20481,32 @@
     "h": "Best for everyday dramas, sports and movies watched together",
     "p": [],
     "img": "g/samsung-55-inch-led-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/samsung-55-inch-led-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/samsung-55-inch-led-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1059,
+    "hh": 1059,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/samsung-55-inch-led-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    }
   ],
@@ -20725,32 +20645,32 @@
      "A true big-screen centre of the room"
     ],
     "img": "g/samsung-65-inch-led-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "Best for large lounges and serious movie nights",
     "p": [],
     "img": "g/samsung-65-inch-led-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/samsung-65-inch-led-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1059,
+    "hh": 1059,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/samsung-65-inch-led-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    }
   ],
@@ -20877,9 +20797,7 @@
   ],
   "lead": "A wireless neckband built around a Qualcomm QCC3003 chip with Bluetooth 5.0 for wireless listening.",
   "rest": "Its 110 mAh battery gives about 11 hours of playtime and up to 300 hours of standby, charges in about 1 hour, and the waterproof build suits daily use. It comes with a 1-year brand warranty.",
-  "bands": [
-   "w/signature-n-210-1.jpg"
-  ],
+  "bands": [],
   "cards": [
    {
     "h": "Qualcomm QCC3003 chip",
@@ -20893,8 +20811,8 @@
     "h": "Bluetooth 5.0",
     "p": [],
     "img": "g/signature-n-210-2.jpg",
-    "w": 1200,
-    "hh": 598,
+    "w": 910,
+    "hh": 910,
     "wide": false
    },
    {
@@ -21082,8 +21000,8 @@
     "h": "Micro USB charging",
     "p": [],
     "img": "g/signature-n-220-6.jpg",
-    "w": 1200,
-    "hh": 1200,
+    "w": 1086,
+    "hh": 1086,
     "wide": false
    }
   ],
@@ -21220,8 +21138,8 @@
     "h": "",
     "p": [],
     "img": "g/signature-n-25-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1022,
+    "hh": 1022,
     "wide": false
    },
    {
@@ -21334,8 +21252,8 @@
     "h": "Touch control",
     "p": [],
     "img": "g/signature-s-300-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 800,
+    "hh": 800,
     "wide": false
    },
    {
@@ -21618,16 +21536,16 @@
     "h": "Hybrid ANC (triple mic)",
     "p": [],
     "img": "g/signature-s-75-2.jpg",
-    "w": 1200,
-    "hh": 1200,
+    "w": 1052,
+    "hh": 1052,
     "wide": false
    },
    {
     "h": "Transparency mode",
     "p": [],
     "img": "g/signature-s-75-3.jpg",
-    "w": 1200,
-    "hh": 1200,
+    "w": 800,
+    "hh": 800,
     "wide": false
    },
    {
@@ -21960,8 +21878,8 @@
     "h": "Bluetooth 5.3",
     "p": [],
     "img": "g/signature-s680-airbud-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -21970,48 +21888,48 @@
      "Battery: 500 mAh case / 40 mAh buds, up to 40 h playtime"
     ],
     "img": "g/signature-s680-airbud-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "13 mm drivers",
     "p": [],
     "img": "g/signature-s680-airbud-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "50 ms gaming mode",
     "p": [],
     "img": "g/signature-s680-airbud-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/signature-s680-airbud-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/signature-s680-airbud-7.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/signature-s680-airbud-8.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    }
   ],
@@ -22119,8 +22037,8 @@
      "Processor: 4K HDR Processor X1"
     ],
     "img": "g/sony-43-inch-bravia-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -22129,40 +22047,40 @@
      "HDR: Dolby Vision"
     ],
     "img": "g/sony-43-inch-bravia-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 947,
+    "hh": 947,
     "wide": false
    },
    {
     "h": "Movies come alive at home",
     "p": [],
     "img": "g/sony-43-inch-bravia-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 944,
+    "hh": 944,
     "wide": false
    },
    {
     "h": "Best for bedrooms and viewers who notice detail",
     "p": [],
     "img": "g/sony-43-inch-bravia-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 800,
+    "hh": 800,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/sony-43-inch-bravia-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/sony-43-inch-bravia-7.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    }
   ],
@@ -22477,16 +22395,16 @@
      "Bright, deep and detailed"
     ],
     "img": "g/sony-65-inch-bravia-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "Big on entertainment, easy to love",
     "p": [],
     "img": "g/sony-65-inch-bravia-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1059,
+    "hh": 1059,
     "wide": false
    },
    {
@@ -22495,40 +22413,40 @@
      "Processor: XR Processor"
     ],
     "img": "g/sony-65-inch-bravia-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 800,
+    "hh": 800,
     "wide": false
    },
    {
     "h": "Best for home-cinema lovers with a big lounge",
     "p": [],
     "img": "g/sony-65-inch-bravia-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/sony-65-inch-bravia-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/sony-65-inch-bravia-7.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 800,
+    "hh": 800,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/sony-65-inch-bravia-8.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    }
   ],
@@ -22668,8 +22586,8 @@
     "h": "",
     "p": [],
     "img": "g/sony-75-inch-bravia-7.jpg",
-    "w": 1200,
-    "hh": 1200,
+    "w": 1192,
+    "hh": 1192,
     "wide": false
    },
    {
@@ -23613,8 +23531,8 @@
     "h": "",
     "p": [],
     "img": "g/tiandy-ip-camera-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 800,
+    "hh": 800,
     "wide": false
    },
    {
@@ -24251,8 +24169,8 @@
     "h": "",
     "p": [],
     "img": "g/tiandy-tc-c331-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 800,
+    "hh": 800,
     "wide": false
    },
    {
@@ -24744,16 +24662,16 @@
     "h": "Auto MDI/MDIX means any Ethernet cable works",
     "p": [],
     "img": "g/tp-link-network-switch-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 800,
+    "hh": 800,
     "wide": false
    },
    {
     "h": "Best for CCTV installers and offices connecting many devices reliably",
     "p": [],
     "img": "g/tp-link-network-switch-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 800,
+    "hh": 800,
     "wide": false
    }
   ],
@@ -25150,16 +25068,16 @@
     "h": "Dual Mic ANC (Active Noise Cancellation)",
     "p": [],
     "img": "g/trance-820-quad-mic-anc-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "Bluetooth 5.4",
     "p": [],
     "img": "g/trance-820-quad-mic-anc-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -25168,40 +25086,40 @@
      "Battery: 350 mAh case / 40 mAh buds, about 60 h playtime"
     ],
     "img": "g/trance-820-quad-mic-anc-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "60 ms gaming mode",
     "p": [],
     "img": "g/trance-820-quad-mic-anc-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "IPX4 water resistance",
     "p": [],
     "img": "g/trance-820-quad-mic-anc-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/trance-820-quad-mic-anc-7.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/trance-820-quad-mic-anc-8.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    }
   ],
@@ -25323,56 +25241,56 @@
      "Battery: 600 mAh case / 40 mAh buds, 20 h playtime"
     ],
     "img": "g/trance-airbud-810-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "Quad Mic ANC (Active Noise Cancellation)",
     "p": [],
     "img": "g/trance-airbud-810-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "Bluetooth 5.4",
     "p": [],
     "img": "g/trance-airbud-810-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "IPX4 water resistance",
     "p": [],
     "img": "g/trance-airbud-810-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/trance-airbud-810-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/trance-airbud-810-7.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/trance-airbud-810-8.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    }
   ],
@@ -25496,16 +25414,16 @@
     "h": "Quad Mic ANC (Active Noise Cancellation)",
     "p": [],
     "img": "g/trance-airbud-815-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "Bluetooth 5.4",
     "p": [],
     "img": "g/trance-airbud-815-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -25514,40 +25432,40 @@
      "Battery: 800 mAh case / 40 mAh buds, up to 120 h playtime"
     ],
     "img": "g/trance-airbud-815-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "45 ms gaming mode",
     "p": [],
     "img": "g/trance-airbud-815-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "IPX4 water resistance",
     "p": [],
     "img": "g/trance-airbud-815-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/trance-airbud-815-7.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/trance-airbud-815-8.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    }
   ],
@@ -25663,16 +25581,16 @@
     "h": "Hexa Mic ANC (6 mics)",
     "p": [],
     "img": "g/trance-airbud-850-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1058,
+    "hh": 1058,
     "wide": false
    },
    {
     "h": "Bluetooth 5.4",
     "p": [],
     "img": "g/trance-airbud-850-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
@@ -25681,40 +25599,40 @@
      "Battery: 500 mAh case / 40 mAh buds, up to 50 h playtime"
     ],
     "img": "g/trance-airbud-850-3.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "13 mm drivers",
     "p": [],
     "img": "g/trance-airbud-850-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "45 ms gaming mode",
     "p": [],
     "img": "g/trance-airbud-850-6.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/trance-airbud-850-7.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    },
    {
     "h": "",
     "p": [],
     "img": "g/trance-airbud-850-8.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 1200,
+    "hh": 1200,
     "wide": false
    }
   ],
@@ -25955,8 +25873,8 @@
     "h": "",
     "p": [],
     "img": "g/ubiquiti-unifi-switch-5.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 800,
+    "hh": 800,
     "wide": false
    },
    {
@@ -26056,8 +25974,8 @@
     "h": "",
     "p": [],
     "img": "g/v380-e27-4.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 800,
+    "hh": 800,
     "wide": false
    },
    {
@@ -26128,8 +26046,8 @@
     "h": "",
     "p": [],
     "img": "g/v380-pro-wifi-camera-2.jpg",
-    "w": 1000,
-    "hh": 1000,
+    "w": 800,
+    "hh": 800,
     "wide": true
    },
    {
@@ -26169,7 +26087,8 @@
    "v380-pro-wifi-camera.jpg",
    "g/v380-pro-wifi-camera-2.jpg",
    "g/v380-pro-wifi-camera-3.jpg",
-   "g/v380-pro-wifi-camera-4.jpg"
+   "g/v380-pro-wifi-camera-4.jpg",
+   "g/v380-pro-wifi-camera-5.jpg"
   ],
   "ld": "A budget WiFi camera with simple app viewing for straightforward home monitoring, checked on your phone from anywhere. It is a first camera with no fuss — made for small rooms, shop counters and anyone starting with home security. Simple, affordable and easy to set up — confirm the exact unit on WhatsApp before ordering.",
   "extra": [

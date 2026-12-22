@@ -6,23 +6,25 @@ const HERE = path.dirname(fileURLToPath(import.meta.url)), ROOT = path.resolve(H
 const esbuild = need('esbuild'), t0 = Date.now(), put = (f, s) => { const p = path.join(ROOT, f); fs.mkdirSync(path.dirname(p), { recursive: true }); if (!fs.existsSync(p) || fs.readFileSync(p, 'utf8') !== s) { fs.writeFileSync(p, s); wrote++; } }; let wrote = 0;
 
 // ---------- style and scripts ----------
-const js = await esbuild.build({ entryPoints: [path.join(HERE, 'src/site.js')], bundle: true, splitting: true, format: 'esm', minify: true, target: 'es2021', outdir: path.join(OUT, 'js'), chunkNames: 'c-[name]-[hash]', nodePaths, write: false, legalComments: 'none', metafile: true });
+const js = await esbuild.build({ entryPoints: [path.join(HERE, 'src/site.js'), path.join(HERE, 'src/visitors.js')], bundle: true, splitting: true, format: 'esm', minify: true, target: 'es2021', outdir: path.join(OUT, 'js'), chunkNames: 'c-[name]-[hash]', nodePaths, write: false, legalComments: 'none', metafile: true });
 const keep = new Set(js.outputFiles.map(f => path.basename(f.path))); fs.mkdirSync(path.join(OUT, 'js'), { recursive: true });
 for (const f of fs.readdirSync(path.join(OUT, 'js'))) if (/^c-.*\.js$/.test(f) && !keep.has(f)) fs.unlinkSync(path.join(OUT, 'js', f));
 for (const f of js.outputFiles) fs.writeFileSync(f.path, f.contents);
 const css = await esbuild.build({ stdin: { contents: '@import "./site.css";@import "./pages.css";', resolveDir: path.join(HERE, 'src'), loader: 'css' }, bundle: true, minify: true, external: ['fonts/*', '*.jpg'], target: ['chrome111', 'safari15.4', 'firefox113'], write: false, legalComments: 'none' });
-fs.writeFileSync(path.join(OUT, 'ak.css'), css.outputFiles[0].contents); fs.copyFileSync(need.resolve('photoswipe/style.css'), path.join(OUT, 'photoswipe.css'));
+fs.writeFileSync(path.join(OUT, 'ak.css'), css.outputFiles[0].contents); fs.writeFileSync(path.join(OUT, 'visitors.css'), (await esbuild.build({ entryPoints: [path.join(HERE, 'src/visitors.css')], minify: true, target: ['chrome111', 'safari15.4', 'firefox113'], write: false })).outputFiles[0].contents); fs.copyFileSync(need.resolve('photoswipe/style.css'), path.join(OUT, 'photoswipe.css'));
 process.env.AK_V = crypto.createHash('sha1').update(css.outputFiles[0].contents).update(js.outputFiles.map(f => f.path + f.text).join('')).digest('hex').slice(0, 8);
 console.log('style', (css.outputFiles[0].contents.length / 1024).toFixed(0) + ' KB,', 'scripts', js.outputFiles.map(f => path.basename(f.path).replace(/-[A-Z0-9]{8}/, '') + ' ' + (f.contents.length / 1024).toFixed(0)).join(', '));
 
+process.env.AK_FIRST = (await esbuild.transform(fs.readFileSync(path.join(HERE, 'src/first.js'), 'utf8'), { minify: true, target: 'es2019' })).code.trim();
+
 // ---------- pages ----------
 if (process.argv[2] !== 'only') {
-  const { P, L, C, TH, BRANDS, CATS, COPY, SITE, GROUP, METRIC, kind, brandSlug, savePrices } = await import('./lib.mjs'), { product } = await import('./product.mjs'), { home, range, brand, info, mega } = await import('./pages.mjs'), { tags } = await import('./parts.mjs');
+  const { P, L, C, TH, BRANDS, CATS, COPY, SITE, GROUP, METRIC, kind, brandSlug, savePrices } = await import('./lib.mjs'), { product } = await import('./product.mjs'), { home, range, brand, info, mega } = await import('./pages.mjs'), { tags } = await import('./parts.mjs'), { visitors } = await import('./visitors.mjs');
   const want = process.argv[2] ? new Set(process.argv[2].split(',')) : null, all = Object.values(P), list = want ? all.filter(p => want.has(p.slug)) : all; savePrices();
   for (const p of list) put('products/' + p.slug + '.html', product(p));
   put('index.html', home()); for (const [k] of CATS) put('categories/' + k + '.html', range(k)); for (const b of BRANDS) put('brands/' + brandSlug(b) + '.html', brand(b)); for (const [k, f] of Object.entries(info)) put(k + '.html', f());
   put('brands/signature.html', '<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>Signature is now part of Audionic | AK Khan Enterprises, Quetta</title>\n<meta name="description" content="Signature is now part of Audionic at AK Khan Enterprises, Quetta.">\n<link rel="canonical" href="' + SITE + 'brands/audionic.html">\n<meta http-equiv="refresh" content="0; url=audionic.html">\n</head>\n<body>\n<p>Signature is now part of Audionic. <a href="audionic.html">Go to Audionic</a>.</p>\n</body>\n</html>\n');
-  put('assets/menu.txt', mega());
+  put('visitors.html', visitors()); put('assets/menu.txt', mega());
   // the words people here use for each kind of product
   const words = { drone: 'drone drones flying camera', cam: 'camera cameras cctv security', rec: 'recorder nvr dvr cctv security', server: 'server recorder cctv security', tv: 'tv television led lcd screen display', router: 'wifi router internet', ap: 'wifi access point ceiling internet', switch: 'switch lan network ports', speaker: 'speaker speakers sound music', mic: 'mic microphone wireless',
     buds: 'earbuds earbud airbuds airpods tws wireless bluetooth headphones', game: 'gaming earbuds earbud airbuds airpods tws wireless bluetooth headphones', neck: 'neckband neckbands bluetooth wireless headphones', klip: 'clip bluetooth headset wireless headphones', wired: 'wired earphone earphones handsfree handfree headphones' };

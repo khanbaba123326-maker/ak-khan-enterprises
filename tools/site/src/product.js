@@ -1,5 +1,7 @@
 // Product pages: tilt with the mouse, hours ring, recorder wall, true-size screens, feature photos, photo zoom.
-import { $, $$, D, R, calm, clamp, el, film, fine, lenis, secs } from './core.js';
+import { $, $$, calm, clamp, D, el, film, fine, lenis, looked, R, secs } from './core.js';
+
+{ const s = document.body.classList.contains('p-product') && document.querySelector('[data-order]')?.dataset.order; if (s) looked(s); }
 
 const ph = $('.ph');
 if (ph && fine && !calm) {
