@@ -50,7 +50,7 @@ export const header = (R, cur = '') => `<header class="top" id="top">
 `;
 export const LEAD = { drones: 'dji-air-3s', cctv: 'ezviz-outdoor-camera', displays: 'sony-65-inch-bravia', networking: 'ruijie-wifi-router', audio: 'audionic-party-speaker', headphones: 'trance-airbud-815' };
 
-const SOC = [['Instagram', 'https://www.instagram.com/akkhanenterpises'], ['Facebook', 'https://www.facebook.com/profile.php?id=61595712927205'], ['YouTube', 'https://www.youtube.com/@AkKhanEnterprisesQuetta'], ['TikTok', 'https://www.tiktok.com/@akkhanenterprises5']];
+const SOC = [['Instagram', 'https://www.instagram.com/akkhanenterprises'], ['Facebook', 'https://www.facebook.com/profile.php?id=61595712927205'], ['YouTube', 'https://www.youtube.com/@AkKhanEnterprisesQuetta'], ['TikTok', 'https://www.tiktok.com/@akkhanenterprises5']];
 export const social = SOC;
 export const footer = (R, plain) => `<footer class="foot">
 ${plain ? '' : `<div class="foot-cta"><h2>See it in the shop.</h2><p>Faiz Muhammad Street, Liaqat Bazar, Quetta. Message us before you come and we tell you if the product is there.</p><div class="acts"><a class="b b1" href="${waAsk}" target="_blank" rel="noopener">${I.wa}<span>Message us</span></a><a class="b b2" href="${R}contact.html">All contacts</a></div></div>`}
