@@ -97,7 +97,7 @@ function paint(d) {
   const g = sum(d.pages, x => goods[slugOf(x.x)] && slugOf(x.x)); rows('#goods', sorted(g).map(x => ({ ...x, name: goods[x.name].name, img: goods[x.name].cut, tile: goods[x.name].tile, href: 'products/' + x.name + '.html' })), { show: 8, none: 'No product opened yet' }); $('#goodsN').textContent = g.size ? `${nf(g.size)} of ${Object.keys(goods).length} products were opened` : '';
   // a tagged link and its website name the same visit, so the larger of the two counts, never both
   const a = sum(d.domains, x => from(x.x)), b = sum(d.tags, x => from(x.x)), f = new Map(); for (const k of new Set([...a.keys(), ...b.keys()])) f.set(k, Math.max(a.get(k) || 0, b.get(k) || 0)); const known = [...f.values()].reduce((x, y) => x + y, 0); if (who > known) f.set('Direct (a link or WhatsApp)', who - known);
-  rows('#from', sorted(f), { none: 'Nobody yet' }); rows('#device', sorted(sum(d.devices, x => DEVICE[x.x] || 'Other')), { none: 'Nobody yet' }); rows('#city', sorted(sum(d.cities, x => place(x.x, x.country))), { none: 'Nobody yet' });
+  rows('#from', sorted(f), { none: 'Nobody yet' }); rows('#device', sorted(sum(d.devices, x => DEVICE[x.x] || 'Other')), { none: 'Nobody yet' }); rows('#city', sorted(sum(d.cities, x => place(x.x, x.country))), { none: who ? 'Not known for these visits' : 'Nobody yet' });
   const w = l => l.map(x => ({ name: x.value, n: +x.total })); rows('#words', w(d.words), { none: 'No searches yet' }); rows('#none', w(d.none), { none: 'Nothing so far' }); visits(d);
 }
 let k = 'today', turn = 0; const seen = {}, board = $('#board'), gate = $('#gate'), note = $('#note');
