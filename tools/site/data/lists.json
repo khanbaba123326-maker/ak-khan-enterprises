@@ -1,0 +1,1212 @@
+{
+ "categories/audio": {
+  "title": "Sound — AK Khan Enterprises, Quetta",
+  "desc": "Sound at AK Khan Enterprises, Quetta. Audionic sound — Bluetooth speakers, soundbars, home theatre, party speakers and more.",
+  "h1": "Sound",
+  "sub": "Audionic sound — Bluetooth speakers, soundbars, home theatre, party speakers and more.",
+  "groups": [
+   [
+    "Party & Bluetooth speakers",
+    [
+     "audionic-conference-speaker",
+     "audionic-party-speaker",
+     "audionic-portable-speaker",
+     "audionic-bluetooth-speaker"
+    ]
+   ],
+   [
+    "Home audio & soundbars",
+    [
+     "audionic-soundbar",
+     "audionic-multimedia-speaker",
+     "audionic-home-theater-system",
+     "audionic-subwoofer",
+     "audionic-amplifier"
+    ]
+   ],
+   [
+    "Microphones",
+    [
+     "audionic-wireless-microphone"
+    ]
+   ]
+  ],
+  "hero": {
+   "slug": "audionic-party-speaker",
+   "h": "Audionic Trance Hype",
+   "p": "100 W party sound. Up to 11 hours on battery.",
+   "img": "h/hype.jpg"
+  },
+  "extra": [
+   "All Sound — 10 products",
+   "Party & Bluetooth speakers",
+   "Home audio & soundbars"
+  ],
+  "chips": [
+   "Party & Bluetooth speakers",
+   "Home audio & soundbars",
+   "Microphones"
+  ]
+ },
+ "categories/cctv": {
+  "title": "Cameras — AK Khan Enterprises, Quetta",
+  "desc": "Cameras at AK Khan Enterprises, Quetta. Security cameras, NVRs and video servers from Dahua, Hikvision, Tiandy, EZVIZ, IMOU, V380 and iCSee — for homes, shops and full sites.",
+  "h1": "Cameras",
+  "sub": "Security cameras, NVRs and video servers — for homes, shops and full sites.",
+  "groups": [
+   [
+    "Dahua HD cameras",
+    [
+     "dahua-5mp-bullet-camera",
+     "dahua-2mp-dome-camera",
+     "dahua-dh-hac-t1a41p-4mp-ir-eyeball",
+     "dahua-dh-hac-t5e20p-2mp-economy-hd-indoor-eyeball",
+     "dahua-dh-hac-hdw1209tlqp-led"
+    ]
+   ],
+   [
+    "Dahua IP cameras",
+    [
+     "dahua-dh-epc230u",
+     "dahua-dh-ipc-hdbw8232en-z-sl",
+     "dahua-n25cl5z",
+     "dahua-n25cb5z",
+     "dahua-dh-ipc-hdbw4231fn-e2-m",
+     "dahua-dh-ipc-hdbw5231en-ze-hdmi",
+     "dahua-n84cg52",
+     "dahua-4k-ir-epoe-mini-dome",
+     "dahua-dh-ipc-hdbw4239rn-ase",
+     "dahua-dh-ipc-hfw4239tn-ase",
+     "dahua-n24cb33",
+     "dahua-n24cg52",
+     "dahua-n24cl52",
+     "dahua-n22al12",
+     "dahua-dh-ipc-t1e29-a-il-2mp-dome",
+     "dahua-dh-ipc-b1e49-a-il-smart-dual-light-camera"
+    ]
+   ],
+   [
+    "Dahua recorders (NVR)",
+    [
+     "dahua-dhi-nvr6a08-128-4ks2",
+     "dahua-dhi-nvr6a08-64-4ks2",
+     "dahua-dhi-nvr6a08-32-4ks2",
+     "dahua-n54b5n",
+     "dahua-n52a4p",
+     "dahua-n52b5p",
+     "dahua-dhi-nvr5216-16p-i",
+     "dahua-dhi-nvr4216-16p-i",
+     "dahua-n54b3p",
+     "dahua-n54a4p",
+     "dahua-n52b3p",
+     "dahua-n42b3p",
+     "dahua-n52b2p",
+     "dahua-n42b2p",
+     "dahua-dhi-nvr2108hs-4ks3",
+     "dahua-dhi-nvr4116hs-4ks3",
+     "dahua-dhi-nvr2104hs-1",
+     "dahua-dhi-nvr1108hs-s3-h"
+    ]
+   ],
+   [
+    "Dahua video servers",
+    [
+     "dahua-dhi-ivss7016dr-4t",
+     "dahua-dhi-dss7016dr-s2",
+     "dahua-dhi-ivss7008-1t",
+     "dahua-dhi-dss4004-s2"
+    ]
+   ],
+   [
+    "Hikvision",
+    [
+     "hikvision-5mp-bullet-camera",
+     "hikvision-2mp-dome-camera"
+    ]
+   ],
+   [
+    "Tiandy cameras",
+    [
+     "tiandy-5mp-camera",
+     "tiandy-tc-c331",
+     "tiandy-ip-camera",
+     "tiandy-tc-321-2mp"
+    ]
+   ],
+   [
+    "Tiandy recorders (NVR)",
+    [
+     "tiandy-nvr-tc-r3120",
+     "tiandy-tc-r3108",
+     "tiandy-tc-r3104"
+    ]
+   ],
+   [
+    "IMOU",
+    [
+     "imou-ranger-series",
+     "imou-ranger-2-pro-2k",
+     "imou-ranger-2-2k-3mp"
+    ]
+   ],
+   [
+    "EZVIZ",
+    [
+     "ezviz-outdoor-camera",
+     "ezviz-indoor-camera"
+    ]
+   ],
+   [
+    "V380",
+    [
+     "v380-pro-wifi-camera",
+     "v380-e27"
+    ]
+   ],
+   [
+    "iCSee",
+    [
+     "icsee-v1-single-lens"
+    ]
+   ]
+  ],
+  "hero": {
+   "slug": "ezviz-outdoor-camera",
+   "h": "EZVIZ C8c",
+   "p": "Full HD outdoor camera with 350° pan and 30 m night vision.",
+   "img": "h/ezviz.jpg"
+  },
+  "extra": [
+   "All Cameras — 60 products",
+   "Dahua HD cameras",
+   "Dahua IP cameras"
+  ],
+  "chips": [
+   "Dahua HD",
+   "Dahua IP",
+   "Dahua NVR",
+   "Dahua servers",
+   "Hikvision",
+   "Tiandy cameras",
+   "Tiandy NVR",
+   "IMOU",
+   "EZVIZ",
+   "V380",
+   "iCSee"
+  ]
+ },
+ "categories/displays": {
+  "title": "Displays — AK Khan Enterprises, Quetta",
+  "desc": "Displays at AK Khan Enterprises, Quetta. LED TVs from Samsung, LG and Sony — from 43 inch to cinema-size 75 inch Bravia.",
+  "h1": "Displays",
+  "sub": "LED TVs from Samsung, LG and Sony — from 43 inch to cinema-size 75 inch Bravia.",
+  "groups": [
+   [
+    "Samsung",
+    [
+     "samsung-65-inch-led",
+     "samsung-55-inch-led",
+     "samsung-43-inch-led"
+    ]
+   ],
+   [
+    "LG",
+    [
+     "lg-65-inch-smart-led",
+     "lg-55-inch-smart-led",
+     "lg-43-inch-smart-led"
+    ]
+   ],
+   [
+    "Sony",
+    [
+     "sony-75-inch-bravia",
+     "sony-65-inch-bravia",
+     "sony-55-inch-bravia",
+     "sony-43-inch-bravia"
+    ]
+   ]
+  ],
+  "hero": {
+   "slug": "lg-55-inch-smart-led",
+   "h": "LG 55 inch UQ7500",
+   "p": "4K UHD picture with HDR10 Pro and webOS.",
+   "img": "h/lg.jpg"
+  },
+  "extra": [
+   "All Displays — 10 products",
+   "Samsung",
+   "LG"
+  ],
+  "chips": [
+   "Samsung",
+   "LG",
+   "Sony"
+  ]
+ },
+ "categories/drones": {
+  "title": "Drones — AK Khan Enterprises, Quetta",
+  "desc": "Drones at AK Khan Enterprises, Quetta. Capture your moments from above with a mini drone, FPV, or professional aerial camera.",
+  "h1": "Camera Drones",
+  "sub": "Capture your moments from above with a mini drone, FPV, or professional aerial camera.",
+  "groups": [
+   [
+    "DJI Mavic & Air",
+    [
+     "dji-mavic-3-pro",
+     "dji-air-3s",
+     "dji-air-3"
+    ]
+   ],
+   [
+    "DJI Mini",
+    [
+     "dji-mini-5-pro",
+     "dji-mini-4-pro",
+     "dji-mini-3-pro",
+     "dji-mini-3",
+     "dji-mini-2",
+     "dji-mini-4k"
+    ]
+   ],
+   [
+    "DJI Neo & Avata",
+    [
+     "dji-avata-2",
+     "dji-neo"
+    ]
+   ],
+   [
+    "DJI for business & farming",
+    [
+     "dji-agras-series",
+     "dji-matrice-30t"
+    ]
+   ]
+  ],
+  "hero": {
+   "slug": "dji-mini-5-pro",
+   "h": "DJI Mini 5 Pro",
+   "p": "A 1-inch 50MP camera in a drone under 250 g.",
+   "img": "h/mini5.jpg"
+  },
+  "extra": [
+   "All Drones — 13 products",
+   "DJI Mavic & Air",
+   "DJI Mini"
+  ],
+  "chips": [
+   "DJI Mavic & Air",
+   "DJI Mini",
+   "DJI Neo & Avata",
+   "DJI for business & farming"
+  ]
+ },
+ "categories/headphones": {
+  "title": "Headphones — AK Khan Enterprises, Quetta",
+  "desc": "Headphones at AK Khan Enterprises, Quetta. Audionic earbuds — Trance Airbud 810 with Display and ANC and Audionic Airbud 425 TWS Earbuds. Prices shown on every product.",
+  "h1": "Headphones",
+  "sub": "Wireless earbuds, neckbands and wired earphones from Audionic and Dany — every product shows its price.",
+  "groups": [
+   [
+    "Audionic Trance",
+    [
+     "trance-airbud-850",
+     "trance-airbud-810",
+     "trance-airbud-815",
+     "trance-820-quad-mic-anc"
+    ]
+   ],
+   [
+    "Audionic Airbud",
+    [
+     "aircuffs",
+     "airbud-735-ion",
+     "airbud-740-ion-32-db-anc",
+     "airbud-maverick",
+     "airbud-pro",
+     "airbud-695-ion",
+     "airbud-725-pro",
+     "airbud-500-enc-quad-mic",
+     "airbud-595",
+     "airbud-5-max",
+     "airbud-585",
+     "airbud-625-pro",
+     "airbud-590",
+     "airbud-730-quad-mic-enc",
+     "airbud-745-ion-enc",
+     "airbud-a-20-wireless-earphone",
+     "airbud-495",
+     "airbud-pro-3rd-gen",
+     "airbud-5",
+     "airbud-loop-pro",
+     "airbud-loop-plus-white",
+     "airbud-two-max",
+     "airdots-215",
+     "audionic-earbuds",
+     "airbud-430",
+     "airbud-435",
+     "airbud-two",
+     "airbud-690-ion",
+     "airbud-450"
+    ]
+   ],
+   [
+    "Audionic Signature",
+    [
+     "signature-s-75",
+     "signature-s-35-earphone-tws",
+     "signature-s650-airbud",
+     "airbud-signature-s600",
+     "signature-s680-airbud"
+    ]
+   ],
+   [
+    "Audionic Battlebuds — gaming",
+    [
+     "battlebuds-pro",
+     "battlebuds-neo-32-db-anc",
+     "battlebuds-lite",
+     "battlebuds-prime-anc",
+     "battlebuds",
+     "battlebuds-white"
+    ]
+   ],
+   [
+    "Audionic neckbands",
+    [
+     "signature-s-300",
+     "signature-n-25",
+     "signature-n-220",
+     "signature-n-210"
+    ]
+   ],
+   [
+    "Audionic Business Klip-On",
+    [
+     "business-klip-on-v",
+     "business-klip-on-ii-pro-dns",
+     "business-klip-on-7-dns"
+    ]
+   ],
+   [
+    "Audionic wired earphones",
+    [
+     "mag-3",
+     "max-v",
+     "mark-3",
+     "jionee-type-c",
+     "jionee-2",
+     "max-pro-5",
+     "iron-x-earphone",
+     "mag-2",
+     "mark-1",
+     "icon-2",
+     "icon-earphone",
+     "mn-250-music-note",
+     "mark-ii"
+    ]
+   ],
+   [
+    "Dany Airdots",
+    [
+     "airdots-102",
+     "airdots-220-pro-plus",
+     "airdots-105-black",
+     "airdots-100",
+     "airdot-101",
+     "airdots-110"
+    ]
+   ]
+  ],
+  "hero": {
+   "slug": "trance-airbud-810",
+   "h": "Audionic Trance 810",
+   "p": "Touch display case. Active noise cancellation.",
+   "img": "h/t810.jpg"
+  },
+  "extra": [
+   "All Headphones — 70 products",
+   "Audionic Trance",
+   "Audionic Airbud"
+  ],
+  "chips": [
+   "Trance",
+   "Airbud",
+   "Signature",
+   "Battlebuds",
+   "Neckbands",
+   "Klip-On",
+   "Wired earphones",
+   "Dany Airdots"
+  ]
+ },
+ "categories/networking": {
+  "title": "Networking — AK Khan Enterprises, Quetta",
+  "desc": "Networking at AK Khan Enterprises, Quetta. Routers, access points and switches from Ruijie, TP-Link, Tenda and Ubiquiti — home Wi-Fi to business networks.",
+  "h1": "Networking",
+  "sub": "Routers, access points and switches from Ruijie, TP-Link, Tenda and Ubiquiti — home Wi-Fi to business networks.",
+  "groups": [
+   [
+    "Ruijie",
+    [
+     "ruijie-access-point",
+     "ruijie-wifi-router",
+     "ruijie-rg-ew300-pro",
+     "ruijie-rg-ew300n-n300-wireless-smart-router"
+    ]
+   ],
+   [
+    "TP-Link",
+    [
+     "tp-link-network-switch",
+     "tp-link-wifi-access-point",
+     "tp-link-archer-router",
+     "tp-link-tl-wr840n"
+    ]
+   ],
+   [
+    "Tenda",
+    [
+     "tenda-network-switch",
+     "tenda-access-point",
+     "tenda-wifi-router",
+     "tenda-n300-wireless-router"
+    ]
+   ],
+   [
+    "Ubiquiti",
+    [
+     "ubiquiti-unifi-switch",
+     "ubiquiti-unifi-access-point"
+    ]
+   ]
+  ],
+  "hero": {
+   "slug": "tp-link-wifi-access-point",
+   "h": "TP-Link EAP225",
+   "p": "Dual-band WiFi for the whole building, from one neat ceiling unit.",
+   "img": "h/eap.jpg"
+  },
+  "extra": [
+   "All Networking — 14 products",
+   "Ruijie",
+   "TP-Link"
+  ],
+  "chips": [
+   "Ruijie",
+   "TP-Link",
+   "Tenda",
+   "Ubiquiti"
+  ]
+ },
+ "brands/audionic": {
+  "title": "Audionic — AK Khan Enterprises, Quetta",
+  "desc": "Audionic at AK Khan Enterprises, Quetta — earbuds, Bluetooth speakers, soundbars, home theatre, party speakers and more.",
+  "h1": "Audionic",
+  "sub": "Audionic sound — earbuds, Bluetooth speakers, soundbars, home theatre, party speakers and more.",
+  "groups": [
+   [
+    "Party & Bluetooth speakers",
+    [
+     "audionic-conference-speaker",
+     "audionic-party-speaker",
+     "audionic-portable-speaker",
+     "audionic-bluetooth-speaker"
+    ]
+   ],
+   [
+    "Home audio & soundbars",
+    [
+     "audionic-soundbar",
+     "audionic-multimedia-speaker",
+     "audionic-home-theater-system",
+     "audionic-subwoofer",
+     "audionic-amplifier"
+    ]
+   ],
+   [
+    "Microphones",
+    [
+     "audionic-wireless-microphone"
+    ]
+   ],
+   [
+    "Audionic Trance",
+    [
+     "trance-airbud-850",
+     "trance-airbud-810",
+     "trance-airbud-815",
+     "trance-820-quad-mic-anc"
+    ]
+   ],
+   [
+    "Audionic Airbud",
+    [
+     "aircuffs",
+     "airbud-735-ion",
+     "airbud-740-ion-32-db-anc",
+     "airbud-maverick",
+     "airbud-pro",
+     "airbud-695-ion",
+     "airbud-725-pro",
+     "airbud-500-enc-quad-mic",
+     "airbud-595",
+     "airbud-5-max",
+     "airbud-585",
+     "airbud-625-pro",
+     "airbud-590",
+     "airbud-730-quad-mic-enc",
+     "airbud-745-ion-enc",
+     "airbud-a-20-wireless-earphone",
+     "airbud-495",
+     "airbud-pro-3rd-gen",
+     "airbud-5",
+     "airbud-loop-pro",
+     "airbud-loop-plus-white",
+     "airbud-two-max",
+     "airdots-215",
+     "audionic-earbuds",
+     "airbud-430",
+     "airbud-435",
+     "airbud-two",
+     "airbud-690-ion",
+     "airbud-450"
+    ]
+   ],
+   [
+    "Audionic Signature",
+    [
+     "signature-s-75",
+     "signature-s-35-earphone-tws",
+     "signature-s650-airbud",
+     "airbud-signature-s600",
+     "signature-s680-airbud"
+    ]
+   ],
+   [
+    "Audionic Battlebuds — gaming",
+    [
+     "battlebuds-pro",
+     "battlebuds-neo-32-db-anc",
+     "battlebuds-lite",
+     "battlebuds-prime-anc",
+     "battlebuds",
+     "battlebuds-white"
+    ]
+   ],
+   [
+    "Audionic neckbands",
+    [
+     "signature-s-300",
+     "signature-n-25",
+     "signature-n-220",
+     "signature-n-210"
+    ]
+   ],
+   [
+    "Audionic Business Klip-On",
+    [
+     "business-klip-on-v",
+     "business-klip-on-ii-pro-dns",
+     "business-klip-on-7-dns"
+    ]
+   ],
+   [
+    "Audionic wired earphones",
+    [
+     "mag-3",
+     "max-v",
+     "mark-3",
+     "jionee-type-c",
+     "jionee-2",
+     "max-pro-5",
+     "iron-x-earphone",
+     "mag-2",
+     "mark-1",
+     "icon-2",
+     "icon-earphone",
+     "mn-250-music-note",
+     "mark-ii"
+    ]
+   ]
+  ],
+  "hero": {
+   "slug": "trance-airbud-815",
+   "h": "Audionic Trance 815",
+   "p": "Noise cancellation, and up to 120 hours of play.",
+   "img": "h/b-audionic.jpg"
+  },
+  "extra": [
+   "Audionic Trance 815",
+   "All Audionic — 74 products",
+   "Party & Bluetooth speakers"
+  ],
+  "chips": [
+   "Party & Bluetooth speakers",
+   "Home audio & soundbars",
+   "Microphones",
+   "Trance",
+   "Airbud",
+   "Signature",
+   "Battlebuds",
+   "Neckbands",
+   "Klip-On",
+   "Wired earphones"
+  ]
+ },
+ "brands/dahua": {
+  "title": "Dahua — AK Khan Enterprises, Quetta",
+  "desc": "Dahua at AK Khan Enterprises, Quetta — dome, bullet and eyeball cameras, NVRs, video servers and management systems.",
+  "h1": "Dahua",
+  "sub": "Dahua CCTV — dome, bullet and eyeball cameras, NVRs, video servers and management systems.",
+  "groups": [
+   [
+    "Dahua HD cameras",
+    [
+     "dahua-5mp-bullet-camera",
+     "dahua-2mp-dome-camera",
+     "dahua-dh-hac-t1a41p-4mp-ir-eyeball",
+     "dahua-dh-hac-t5e20p-2mp-economy-hd-indoor-eyeball",
+     "dahua-dh-hac-hdw1209tlqp-led"
+    ]
+   ],
+   [
+    "Dahua IP cameras",
+    [
+     "dahua-dh-epc230u",
+     "dahua-dh-ipc-hdbw8232en-z-sl",
+     "dahua-n25cl5z",
+     "dahua-n25cb5z",
+     "dahua-dh-ipc-hdbw4231fn-e2-m",
+     "dahua-dh-ipc-hdbw5231en-ze-hdmi",
+     "dahua-n84cg52",
+     "dahua-4k-ir-epoe-mini-dome",
+     "dahua-dh-ipc-hdbw4239rn-ase",
+     "dahua-dh-ipc-hfw4239tn-ase",
+     "dahua-n24cb33",
+     "dahua-n24cg52",
+     "dahua-n24cl52",
+     "dahua-n22al12",
+     "dahua-dh-ipc-t1e29-a-il-2mp-dome",
+     "dahua-dh-ipc-b1e49-a-il-smart-dual-light-camera"
+    ]
+   ],
+   [
+    "Dahua recorders (NVR)",
+    [
+     "dahua-dhi-nvr6a08-128-4ks2",
+     "dahua-dhi-nvr6a08-64-4ks2",
+     "dahua-dhi-nvr6a08-32-4ks2",
+     "dahua-n54b5n",
+     "dahua-n52a4p",
+     "dahua-n52b5p",
+     "dahua-dhi-nvr5216-16p-i",
+     "dahua-dhi-nvr4216-16p-i",
+     "dahua-n54b3p",
+     "dahua-n54a4p",
+     "dahua-n52b3p",
+     "dahua-n42b3p",
+     "dahua-n52b2p",
+     "dahua-n42b2p",
+     "dahua-dhi-nvr2108hs-4ks3",
+     "dahua-dhi-nvr4116hs-4ks3",
+     "dahua-dhi-nvr2104hs-1",
+     "dahua-dhi-nvr1108hs-s3-h"
+    ]
+   ],
+   [
+    "Dahua video servers",
+    [
+     "dahua-dhi-ivss7016dr-4t",
+     "dahua-dhi-dss7016dr-s2",
+     "dahua-dhi-ivss7008-1t",
+     "dahua-dhi-dss4004-s2"
+    ]
+   ]
+  ],
+  "hero": {
+   "slug": "dahua-dh-ipc-hdbw5231en-ze-hdmi",
+   "h": "Dahua HDMI dome",
+   "p": "A 2MP dome that sends its picture straight to a monitor.",
+   "img": "h/b-dahua.jpg"
+  },
+  "extra": [
+   "Dahua HDMI dome",
+   "All Dahua — 43 products",
+   "Dahua HD cameras"
+  ],
+  "chips": [
+   "Dahua HD",
+   "Dahua IP",
+   "Dahua NVR",
+   "Dahua servers"
+  ]
+ },
+ "brands/dany": {
+  "title": "Dany — AK Khan Enterprises, Quetta",
+  "desc": "Dany earbuds at AK Khan Enterprises, Quetta — prices on every product, confirmed on WhatsApp.",
+  "h1": "Dany",
+  "sub": "Dany earbuds — sound for every phone, at home and on the go.",
+  "groups": [
+   [
+    "",
+    [
+     "airdots-100",
+     "airdot-101",
+     "airdots-102",
+     "airdots-105-black",
+     "airdots-110",
+     "airdots-220-pro-plus"
+    ]
+   ]
+  ],
+  "hero": {
+   "slug": "airdots-102",
+   "h": "Dany Airdots 102",
+   "p": "A glowing case and up to 40 hours of play.",
+   "img": "h/b-dany.jpg"
+  },
+  "extra": [
+   "Dany Airdots 102",
+   "All Dany — 6 products",
+   "Found something you like?"
+  ],
+  "chips": []
+ },
+ "brands/dji": {
+  "title": "DJI — AK Khan Enterprises, Quetta",
+  "desc": "DJI at AK Khan Enterprises, Quetta — Mini, Air, Mavic, Avata and Neo camera drones, plus Matrice and Agras for professional work.",
+  "h1": "DJI",
+  "sub": "DJI drones — Mini, Air, Mavic, Avata and Neo camera drones, plus Matrice and Agras for professional work.",
+  "groups": [
+   [
+    "DJI Mavic & Air",
+    [
+     "dji-mavic-3-pro",
+     "dji-air-3s",
+     "dji-air-3"
+    ]
+   ],
+   [
+    "DJI Mini",
+    [
+     "dji-mini-5-pro",
+     "dji-mini-4-pro",
+     "dji-mini-3-pro",
+     "dji-mini-3",
+     "dji-mini-2",
+     "dji-mini-4k"
+    ]
+   ],
+   [
+    "DJI Neo & Avata",
+    [
+     "dji-avata-2",
+     "dji-neo"
+    ]
+   ],
+   [
+    "DJI for business & farming",
+    [
+     "dji-agras-series",
+     "dji-matrice-30t"
+    ]
+   ]
+  ],
+  "hero": {
+   "slug": "dji-air-3s",
+   "h": "DJI Air 3S",
+   "p": "Two cameras. 45 minutes of flight.",
+   "img": "h/b-dji.jpg"
+  },
+  "extra": [
+   "DJI Air 3S",
+   "All DJI — 13 products",
+   "DJI Mavic & Air"
+  ],
+  "chips": [
+   "DJI Mavic & Air",
+   "DJI Mini",
+   "DJI Neo & Avata",
+   "DJI for business & farming"
+  ]
+ },
+ "brands/ezviz": {
+  "title": "EZVIZ — AK Khan Enterprises, Quetta",
+  "desc": "EZVIZ at AK Khan Enterprises, Quetta — indoor and outdoor WiFi cameras you watch from your phone.",
+  "h1": "EZVIZ",
+  "sub": "EZVIZ WiFi cameras — indoor and outdoor WiFi cameras you watch from your phone.",
+  "groups": [
+   [
+    "",
+    [
+     "ezviz-indoor-camera",
+     "ezviz-outdoor-camera"
+    ]
+   ]
+  ],
+  "hero": {
+   "slug": "ezviz-outdoor-camera",
+   "h": "EZVIZ C8c",
+   "p": "Full HD outdoor camera with 350° pan and 30 m night vision.",
+   "img": "h/ezviz.jpg"
+  },
+  "extra": [
+   "EZVIZ C8c",
+   "All EZVIZ — 2 products",
+   "Found something you like?"
+  ],
+  "chips": []
+ },
+ "brands/hikvision": {
+  "title": "Hikvision — AK Khan Enterprises, Quetta",
+  "desc": "Hikvision at AK Khan Enterprises, Quetta — turret and bullet security cameras.",
+  "h1": "Hikvision",
+  "sub": "Hikvision CCTV — turret and bullet security cameras.",
+  "groups": [
+   [
+    "",
+    [
+     "hikvision-2mp-dome-camera",
+     "hikvision-5mp-bullet-camera"
+    ]
+   ]
+  ],
+  "hero": {
+   "slug": "hikvision-2mp-dome-camera",
+   "h": "Hikvision 2MP Turret",
+   "p": "30 m night vision and IP67 protection.",
+   "img": "h/b-hikvision.jpg"
+  },
+  "extra": [
+   "Hikvision 2MP Turret",
+   "All Hikvision — 2 products",
+   "Found something you like?"
+  ],
+  "chips": []
+ },
+ "brands/icsee": {
+  "title": "iCSee — AK Khan Enterprises, Quetta",
+  "desc": "iCSee at AK Khan Enterprises, Quetta — a single-lens WiFi camera you watch from your phone.",
+  "h1": "iCSee",
+  "sub": "iCSee WiFi camera — a single-lens WiFi camera you watch from your phone.",
+  "groups": [
+   [
+    "",
+    [
+     "icsee-v1-single-lens"
+    ]
+   ]
+  ],
+  "hero": {
+   "slug": "icsee-v1-single-lens",
+   "h": "iCSee WiFi Camera",
+   "p": "A simple camera you open in the iCSee app.",
+   "img": "h/b-icsee.jpg"
+  },
+  "extra": [
+   "iCSee WiFi Camera",
+   "All iCSee — 1 product",
+   "Found something you like?"
+  ],
+  "chips": []
+ },
+ "brands/imou": {
+  "title": "IMOU — AK Khan Enterprises, Quetta",
+  "desc": "IMOU at AK Khan Enterprises, Quetta — Ranger pan-and-tilt WiFi cameras that follow the action.",
+  "h1": "IMOU",
+  "sub": "IMOU Ranger cameras — Ranger pan-and-tilt WiFi cameras that follow the action.",
+  "groups": [
+   [
+    "",
+    [
+     "imou-ranger-2-2k-3mp",
+     "imou-ranger-2-pro-2k",
+     "imou-ranger-series"
+    ]
+   ]
+  ],
+  "hero": {
+   "slug": "imou-ranger-2-2k-3mp",
+   "h": "IMOU Ranger 2",
+   "p": "A 2K picture that pans and tilts around the room.",
+   "img": "h/b-imou.jpg"
+  },
+  "extra": [
+   "IMOU Ranger 2",
+   "All IMOU — 3 products",
+   "Found something you like?"
+  ],
+  "chips": []
+ },
+ "brands/lg": {
+  "title": "LG — AK Khan Enterprises, Quetta",
+  "desc": "LG at AK Khan Enterprises, Quetta — 43, 55 and 65 inch Smart LED TVs.",
+  "h1": "LG",
+  "sub": "LG Smart LED TVs — 43, 55 and 65 inch Smart LED TVs.",
+  "groups": [
+   [
+    "",
+    [
+     "lg-43-inch-smart-led",
+     "lg-55-inch-smart-led",
+     "lg-65-inch-smart-led"
+    ]
+   ]
+  ],
+  "hero": {
+   "slug": "lg-55-inch-smart-led",
+   "h": "LG UQ7500",
+   "p": "4K UHD picture with HDR10 Pro and webOS.",
+   "img": "h/b-lg.jpg"
+  },
+  "extra": [
+   "LG UQ7500",
+   "All LG — 3 products",
+   "Found something you like?"
+  ],
+  "chips": []
+ },
+ "brands/ruijie": {
+  "title": "Ruijie — AK Khan Enterprises, Quetta",
+  "desc": "Ruijie at AK Khan Enterprises, Quetta — WiFi routers and access points for home and small office.",
+  "h1": "Ruijie",
+  "sub": "Ruijie WiFi — WiFi routers and access points for home and small office.",
+  "groups": [
+   [
+    "",
+    [
+     "ruijie-rg-ew300n-n300-wireless-smart-router",
+     "ruijie-rg-ew300-pro",
+     "ruijie-wifi-router",
+     "ruijie-access-point"
+    ]
+   ]
+  ],
+  "hero": {
+   "slug": "ruijie-rg-ew300-pro",
+   "h": "Ruijie EW300 PRO",
+   "p": "Four antennas for steady home WiFi.",
+   "img": "h/b-ruijie.jpg"
+  },
+  "extra": [
+   "Ruijie EW300 PRO",
+   "All Ruijie — 4 products",
+   "Found something you like?"
+  ],
+  "chips": []
+ },
+ "brands/samsung": {
+  "title": "Samsung — AK Khan Enterprises, Quetta",
+  "desc": "Samsung at AK Khan Enterprises, Quetta — 43, 55 and 65 inch LED TVs.",
+  "h1": "Samsung",
+  "sub": "Samsung LED TVs — 43, 55 and 65 inch LED TVs.",
+  "groups": [
+   [
+    "",
+    [
+     "samsung-43-inch-led",
+     "samsung-55-inch-led",
+     "samsung-65-inch-led"
+    ]
+   ]
+  ],
+  "hero": {
+   "slug": "samsung-43-inch-led",
+   "h": "Samsung DU7000",
+   "p": "Crystal UHD 4K with HDR10+ and Tizen.",
+   "img": "h/b-samsung.jpg"
+  },
+  "extra": [
+   "Samsung DU7000",
+   "All Samsung — 3 products",
+   "Found something you like?"
+  ],
+  "chips": []
+ },
+ "brands/signature": {
+  "redirect": 1
+ },
+ "brands/sony": {
+  "title": "Sony — AK Khan Enterprises, Quetta",
+  "desc": "Sony at AK Khan Enterprises, Quetta — 43, 55, 65 and 75 inch Bravia TVs.",
+  "h1": "Sony",
+  "sub": "Sony Bravia TVs — 43, 55, 65 and 75 inch Bravia TVs.",
+  "groups": [
+   [
+    "",
+    [
+     "sony-43-inch-bravia",
+     "sony-55-inch-bravia",
+     "sony-65-inch-bravia",
+     "sony-75-inch-bravia"
+    ]
+   ]
+  ],
+  "hero": {
+   "slug": "sony-75-inch-bravia",
+   "h": "Sony Bravia 3",
+   "p": "75 inches of 4K HDR with Google TV.",
+   "img": "h/b-sony.jpg"
+  },
+  "extra": [
+   "Sony Bravia 3",
+   "All Sony — 4 products",
+   "Found something you like?"
+  ],
+  "chips": []
+ },
+ "brands/tenda": {
+  "title": "Tenda — AK Khan Enterprises, Quetta",
+  "desc": "Tenda at AK Khan Enterprises, Quetta — WiFi routers, access points and network switches.",
+  "h1": "Tenda",
+  "sub": "Tenda networking — WiFi routers, access points and network switches.",
+  "groups": [
+   [
+    "",
+    [
+     "tenda-n300-wireless-router",
+     "tenda-wifi-router",
+     "tenda-access-point",
+     "tenda-network-switch"
+    ]
+   ]
+  ],
+  "hero": {
+   "slug": "tenda-wifi-router",
+   "h": "Tenda F3",
+   "p": "Three antennas for everyday WiFi.",
+   "img": "h/b-tenda.jpg"
+  },
+  "extra": [
+   "Tenda F3",
+   "All Tenda — 4 products",
+   "Found something you like?"
+  ],
+  "chips": []
+ },
+ "brands/tiandy": {
+  "title": "Tiandy — AK Khan Enterprises, Quetta",
+  "desc": "Tiandy at AK Khan Enterprises, Quetta — IP cameras and NVR recorders for homes, shops and larger systems.",
+  "h1": "Tiandy",
+  "sub": "Tiandy CCTV — IP cameras and NVR recorders for homes, shops and larger systems.",
+  "groups": [
+   [
+    "Tiandy cameras",
+    [
+     "tiandy-5mp-camera",
+     "tiandy-tc-c331",
+     "tiandy-ip-camera",
+     "tiandy-tc-321-2mp"
+    ]
+   ],
+   [
+    "Tiandy recorders (NVR)",
+    [
+     "tiandy-nvr-tc-r3120",
+     "tiandy-tc-r3108",
+     "tiandy-tc-r3104"
+    ]
+   ]
+  ],
+  "hero": {
+   "slug": "tiandy-tc-321-2mp",
+   "h": "Tiandy TC-C321N",
+   "p": "A 2MP bullet camera for everyday watching.",
+   "img": "h/b-tiandy.jpg"
+  },
+  "extra": [
+   "Tiandy TC-C321N",
+   "All Tiandy — 7 products",
+   "Tiandy cameras"
+  ],
+  "chips": [
+   "Tiandy cameras",
+   "Tiandy NVR"
+  ]
+ },
+ "brands/tp-link": {
+  "title": "TP-Link — AK Khan Enterprises, Quetta",
+  "desc": "TP-Link at AK Khan Enterprises, Quetta — routers, access points and switches for home and office.",
+  "h1": "TP-Link",
+  "sub": "TP-Link networking — routers, access points and switches for home and office.",
+  "groups": [
+   [
+    "",
+    [
+     "tp-link-tl-wr840n",
+     "tp-link-archer-router",
+     "tp-link-wifi-access-point",
+     "tp-link-network-switch"
+    ]
+   ]
+  ],
+  "hero": {
+   "slug": "tp-link-wifi-access-point",
+   "h": "TP-Link EAP225",
+   "p": "Dual-band WiFi for the whole building, from one neat ceiling unit.",
+   "img": "h/eap.jpg"
+  },
+  "extra": [
+   "TP-Link EAP225",
+   "All TP-Link — 4 products",
+   "Found something you like?"
+  ],
+  "chips": []
+ },
+ "brands/ubiquiti": {
+  "title": "Ubiquiti — AK Khan Enterprises, Quetta",
+  "desc": "Ubiquiti at AK Khan Enterprises, Quetta — UniFi access points and switches for business WiFi.",
+  "h1": "Ubiquiti",
+  "sub": "Ubiquiti UniFi networking — UniFi access points and switches for business WiFi.",
+  "groups": [
+   [
+    "",
+    [
+     "ubiquiti-unifi-access-point",
+     "ubiquiti-unifi-switch"
+    ]
+   ]
+  ],
+  "hero": {
+   "slug": "ubiquiti-unifi-access-point",
+   "h": "Ubiquiti UniFi U6 Lite",
+   "p": "Wi-Fi 6 for 300+ devices.",
+   "img": "h/b-ubiquiti.jpg"
+  },
+  "extra": [
+   "Ubiquiti UniFi U6 Lite",
+   "All Ubiquiti — 2 products",
+   "Found something you like?"
+  ],
+  "chips": []
+ },
+ "brands/v380": {
+  "title": "V380 — AK Khan Enterprises, Quetta",
+  "desc": "V380 at AK Khan Enterprises, Quetta — WiFi cameras you watch from your phone, including a bulb-socket E27 camera.",
+  "h1": "V380",
+  "sub": "V380 WiFi cameras — WiFi cameras you watch from your phone, including a bulb-socket E27 camera.",
+  "groups": [
+   [
+    "",
+    [
+     "v380-e27",
+     "v380-pro-wifi-camera"
+    ]
+   ]
+  ],
+  "hero": {
+   "slug": "v380-pro-wifi-camera",
+   "h": "V380 Pro",
+   "p": "A WiFi camera with two antennas and app viewing.",
+   "img": "h/b-v380.jpg"
+  },
+  "extra": [
+   "V380 Pro",
+   "All V380 — 2 products",
+   "Found something you like?"
+  ],
+  "chips": []
+ }
+}

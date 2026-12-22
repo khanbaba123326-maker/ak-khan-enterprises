@@ -1,0 +1,203 @@
+{
+ "ghost": {
+  "aircuffs": "Clip",
+  "airbud-maverick": "Open",
+  "airbud-pro": "Pro",
+  "airbud-pro-3rd-gen": "3rd",
+  "airbud-5": "5",
+  "airbud-5-max": "5 Max",
+  "airbud-two": "Two",
+  "airbud-two-max": "Two",
+  "airbud-loop-pro": "Loop",
+  "airbud-loop-plus-white": "Loop+",
+  "airbud-a-20-wireless-earphone": "A-20",
+  "audionic-earbuds": "425",
+  "battlebuds": "Battle",
+  "battlebuds-white": "White",
+  "battlebuds-lite": "Lite",
+  "battlebuds-pro": "Pro",
+  "battlebuds-prime-anc": "Prime",
+  "battlebuds-neo-32-db-anc": "Neo",
+  "business-klip-on-v": "Klip",
+  "business-klip-on-7-dns": "Klip 7",
+  "business-klip-on-ii-pro-dns": "Klip II",
+  "jionee-2": "Jionee",
+  "jionee-type-c": "Type-C",
+  "iron-x-earphone": "Iron X",
+  "icon-earphone": "Icon",
+  "icon-2": "Icon 2",
+  "mag-2": "Mag 2",
+  "mag-3": "Mag 3",
+  "mark-1": "Mark 1",
+  "mark-ii": "Mark II",
+  "mark-3": "Mark 3",
+  "max-v": "Max V",
+  "max-pro-5": "Max 5",
+  "mn-250-music-note": "250",
+  "audionic-wireless-microphone": "Mic",
+  "audionic-portable-speaker": "808",
+  "audionic-bluetooth-speaker": "Masti",
+  "audionic-multimedia-speaker": "2.1",
+  "audionic-amplifier": "Amp",
+  "audionic-home-theater-system": "5.1",
+  "tp-link-network-switch": "24",
+  "tenda-network-switch": "8",
+  "ubiquiti-unifi-switch": "2.5G",
+  "dji-air-3": "Air 3",
+  "dji-air-3s": "Air 3S",
+  "dji-mavic-3-pro": "Mavic",
+  "dji-mini-5-pro": "Mini 5",
+  "dji-mini-4-pro": "Mini 4",
+  "dji-mini-3-pro": "Mini 3",
+  "dji-mini-3": "Mini 3",
+  "dji-mini-2": "Mini 2",
+  "dji-mini-4k": "4K",
+  "dji-neo": "Neo",
+  "dji-avata-2": "Avata",
+  "dji-agras-series": "T40",
+  "dji-matrice-30t": "M30T",
+  "imou-ranger-series": "2 eyes",
+  "ezviz-indoor-camera": "360",
+  "v380-e27": "E27",
+  "dahua-n22al12": "Dome"
+ },
+ "metric": {
+  "tenda-n300-wireless-router": 300,
+  "ubiquiti-unifi-access-point": 1501
+ },
+ "bands": {
+  "tp-link-wifi-access-point": [
+   867,
+   450
+  ]
+ },
+ "ports": {
+  "tp-link-network-switch": [
+   24,
+   "Gigabit ports",
+   "Every one of the 24 runs at up to 1000 Mbps."
+  ],
+  "tenda-network-switch": [
+   8,
+   "PoE+ ports",
+   "Eight ports that send power and data on one cable, with a 130 W budget."
+  ],
+  "ubiquiti-unifi-switch": [
+   8,
+   "ports at 2.5 gigabit",
+   "And a 10 Gbps uplink behind them."
+  ]
+ },
+ "scene": {
+  "dji-mini-5-pro": {
+   "d": "h/mini5.jpg",
+   "m": "h/mini5-m.jpg",
+   "pos": "50% 40%"
+  },
+  "dji-air-3s": {
+   "film": "air3s",
+   "d": "w/dji-air-3s-1.jpg"
+  },
+  "dji-mavic-3-pro": {
+   "film": "mavic3pro",
+   "d": "w/dji-mavic-3-pro-1.jpg"
+  },
+  "dji-mini-4-pro": {
+   "film": "mini4pro",
+   "d": "w/dji-mini-4-pro-1.jpg"
+  },
+  "dji-mini-3-pro": {
+   "film": "mini3pro",
+   "d": "w/dji-mini-3-pro-1.jpg"
+  },
+  "dji-avata-2": {
+   "d": "w/dji-avata-2-1.jpg",
+   "pos": "50% 50%"
+  },
+  "dji-matrice-30t": {
+   "d": "w/dji-matrice-30t-1.jpg",
+   "pos": "45% 30%",
+   "mpos": "42% 40%"
+  },
+  "dji-neo": {
+   "d": "w/dji-neo-2.jpg",
+   "pos": "60% 50%",
+   "m": "w/dji-neo-1.jpg",
+   "mpos": "46% 50%"
+  },
+  "dji-agras-series": {
+   "d": "w/dji-agras-series-1.jpg",
+   "pos": "88% 50%",
+   "mpos": "100% 50%"
+  },
+  "ezviz-outdoor-camera": {
+   "d": "h/ezviz.jpg",
+   "m": "h/ezviz-m.jpg",
+   "pos": "80% 40%"
+  },
+  "lg-55-inch-smart-led": {
+   "d": "h/lg.jpg",
+   "m": "h/lg-m.jpg",
+   "pos": "70% 50%"
+  },
+  "tp-link-wifi-access-point": {
+   "d": "h/eap.jpg",
+   "m": "h/eap-m.jpg",
+   "pos": "75% 50%",
+   "tone": "light"
+  }
+ },
+ "film": {
+  "dji-mini-4-pro": "nbXneZzFh8w",
+  "dji-mini-5-pro": "jRzpagPx6uY",
+  "dji-mini-3-pro": "aOwTUgqUfH8",
+  "dji-mini-2": "NMf4KI3kpZg",
+  "dji-air-3": "xi85DAbv5oU",
+  "dji-air-3s": "4fhl9F8DZDU",
+  "dji-mavic-3-pro": "r5kukRMmZNI",
+  "dji-neo": "7xHQIDYTHiw",
+  "dji-avata-2": "RNhmV4yCP6M",
+  "dji-matrice-30t": "1ucIm6g9llg",
+  "dji-agras-series": "qB0N4pwrjE8",
+  "dji-mini-3": "6VbOozPmbr4"
+ },
+ "front": {
+  "tenda-network-switch": [
+   1477,
+   304
+  ],
+  "tp-link-network-switch": [
+   1314,
+   352
+  ],
+  "ubiquiti-unifi-switch": [
+   1283,
+   304
+  ]
+ },
+ "say": {
+  "drones": "DJI drones, from the 135 g Neo to the Agras T40 for farm work.",
+  "cctv": "Security cameras and recorders for homes, shops and large sites.",
+  "displays": "Samsung, LG and Sony TVs, from 43 inch to a 75 inch Bravia.",
+  "networking": "Routers, access points and switches from Ruijie, TP-Link, Tenda and Ubiquiti.",
+  "audio": "Speakers, soundbars, home theatre, microphones and amplifiers from Audionic.",
+  "headphones": "Wireless earbuds, neckbands and wired earphones from Audionic and Dany.",
+  "brand-audionic": "Earbuds, Bluetooth speakers, soundbars, home theatre and party speakers.",
+  "brand-dahua": "Dome, bullet and eyeball cameras, recorders and video servers.",
+  "brand-dany": "Wireless earbuds, each with its own charging case.",
+  "brand-dji": "Camera drones from Neo to Mavic 3 Pro, plus Matrice and Agras for professional work.",
+  "brand-ezviz": "WiFi cameras for inside and outside. You watch them on your phone.",
+  "brand-hikvision": "Turret and bullet security cameras.",
+  "brand-icsee": "A WiFi camera you watch on your phone.",
+  "brand-imou": "Ranger cameras that turn and look around the whole room.",
+  "brand-lg": "UQ7500 4K Smart TVs in 43, 55 and 65 inch.",
+  "brand-ruijie": "WiFi routers and access points for home and small office.",
+  "brand-samsung": "DU7000 Crystal UHD 4K Smart TVs in 43, 55 and 65 inch.",
+  "brand-sony": "Bravia TVs in 43, 55, 65 and 75 inch.",
+  "brand-tenda": "WiFi routers, an access point and a network switch.",
+  "brand-tiandy": "Security cameras and network recorders.",
+  "brand-tp-link": "Routers, an access point and a switch for home and office.",
+  "brand-ubiquiti": "A UniFi access point and a 2.5 gigabit switch for business WiFi.",
+  "brand-v380": "WiFi cameras you watch on your phone. One screws into a bulb holder."
+ }
+}
