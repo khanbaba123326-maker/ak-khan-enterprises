@@ -110,7 +110,7 @@ async function go(fresh) {
 const live = () => ask('active').then(x => { const n = +x.visitors || 0; $('#live').hidden = false; $('#live').classList.toggle('on', n > 0); $('#live span').textContent = n ? `${nf(n)} here now` : 'Nobody right now'; }).catch(() => { });
 
 // ---------- the door ----------
-const read = x => { const m = String(x || '').trim().match(/(?:^#?|\/)(us|eu)\/(?:share\/)?([A-Za-z0-9_-]{8,40})/); return m && { region: m[1], code: m[2] }; };
+const read = x => { const t = String(x || '').trim(), m = t.match(/(?:^#?|\/)(us|eu)\/(?:share\/)?([A-Za-z0-9_-]{8,40})/) || t.match(/umami\.is()\/share\/([A-Za-z0-9_-]{8,40})/); return m && { region: m[1] || 'eu', code: m[2] }; }; // the shop's numbers are kept in the EU
 const store = { get: (k, s = localStorage) => { try { return s.getItem(k); } catch { return null; } }, set: (k, v, s = localStorage) => { try { if (v === null) s.removeItem(k); else s.setItem(k, v); } catch { /* private window: nothing is kept */ } } };
 const kept = () => { try { const o = JSON.parse(store.get(KEY)); return o && o.c ? o : null; } catch { return null; } }, TAB = 'akVisitorsTab', REST = 3e5;
 const b64 = u => btoa(String.fromCharCode(...new Uint8Array(u))), raw = s => Uint8Array.from(atob(s), c => c.charCodeAt(0)), bytes = s => new TextEncoder().encode(s);
