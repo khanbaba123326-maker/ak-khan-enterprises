@@ -1,0 +1,1418 @@
+{
+"airbud-430": {
+"v": "e53f33",
+"wall": "linear-gradient(180deg,#b5ddf0 4%,#b2daee 25%,#92b6cf 50%,#7e9fba 72%,#819eb8 97%)",
+"floor": "#87a2b9",
+"sky": "#afd7ec",
+"top": "#afd7ec",
+"tone": "light"
+},
+"airbud-435": {
+"v": "9ee55d",
+"wall": "linear-gradient(180deg,#86a5a8 4%,#b7dddc 25%,#a1c2c3 50%,#9fc0c0 72%,#829da1 97%)",
+"floor": "#8aa2a5",
+"sky": "#b3d7d7",
+"top": "#b3d7d7",
+"tone": "light"
+},
+"airbud-450": {
+"v": "0c80a1",
+"wall": "linear-gradient(180deg,#eecdb8 4%,#eccab6 25%,#c9a798 50%,#b19286 72%,#b09387 97%)",
+"floor": "#af978f",
+"sky": "#ebc7b3",
+"top": "#ebc7b3",
+"tone": "light"
+},
+"airbud-495": {
+"v": "4b4ee1",
+"wall": "linear-gradient(180deg,#9099b7 4%,#c5cdeb 25%,#adb5d3 50%,#abb3d0 72%,#9198b3 97%)",
+"floor": "#989fb6",
+"sky": "#c0c9e5",
+"top": "#c0c9e5",
+"tone": "light"
+},
+"airbud-5": {
+"v": "5da217",
+"wall": "linear-gradient(180deg,#e89cb7 4%,#e59ab5 25%,#c68ba1 50%,#bb8fa1 72%,#b78c9d 97%)",
+"floor": "#b893a3",
+"sky": "#e398b2",
+"top": "#e398b2",
+"tone": "light"
+},
+"airbud-5-max": {
+"v": "6c8dae",
+"wall": "linear-gradient(180deg,#a39f7e 4%,#dfd6a6 25%,#c3bc92 50%,#c1bb91 72%,#9c997c 97%)",
+"floor": "#a29f84",
+"sky": "#d8d1a2",
+"top": "#d8d1a2",
+"tone": "light"
+},
+"airbud-500-enc-quad-mic": {
+"v": "be68be",
+"wall": "linear-gradient(180deg,#8fa495 4%,#c3dcc4 25%,#abc2ad 50%,#a9bfab 72%,#899d91 97%)",
+"floor": "#92a296",
+"sky": "#bed6c0",
+"top": "#bed6c0",
+"tone": "light"
+},
+"airbud-585": {
+"v": "56252b",
+"wall": "linear-gradient(180deg,#819fb4 4%,#b1d5e9 25%,#9bbcd0 50%,#9abacd 72%,#849eb0 97%)",
+"floor": "#8da3b3",
+"sky": "#add0e3",
+"top": "#add0e3",
+"tone": "light"
+},
+"airbud-590": {
+"v": "6c0be2",
+"wall": "linear-gradient(180deg,#085161 4%,#095464 25%,#095667 50%,#095263 72%,#085161 97%)",
+"floor": "#053d4a",
+"sky": "#147f97",
+"top": "#147f97",
+"tone": "dark"
+},
+"airbud-595": {
+"v": "6c790d",
+"wall": "linear-gradient(180deg,#e1d8e9 4%,#ded5e7 25%,#b8b1c5 50%,#a09ab0 72%,#9b95aa 97%)",
+"floor": "#a29eb0",
+"sky": "#dcd2e5",
+"top": "#dcd2e5",
+"tone": "light"
+},
+"airbud-625-pro": {
+"v": "a414ba",
+"wall": "linear-gradient(180deg,#e1d8e9 4%,#ded5e7 25%,#b8b1c5 50%,#a09ab0 72%,#9b95aa 97%)",
+"floor": "#a29eb0",
+"sky": "#dcd2e5",
+"top": "#dcd2e5",
+"tone": "light"
+},
+"airbud-690-ion": {
+"v": "841fe2",
+"wall": "linear-gradient(180deg,#c28982 4%,#eb8b7d 25%,#d5877b 50%,#d2857a 72%,#be8f8a 97%)",
+"floor": "#bf928d",
+"sky": "#e48779",
+"top": "#e48779",
+"tone": "light"
+},
+"airbud-695-ion": {
+"v": "f3723d",
+"wall": "linear-gradient(180deg,#eed3ce 4%,#ecd0cb 25%,#c9acaa 50%,#b19696 72%,#ab9291 97%)",
+"floor": "#af9b9c",
+"sky": "#eacdc9",
+"top": "#eacdc9",
+"tone": "light"
+},
+"airbud-725-pro": {
+"v": "5f7138",
+"wall": "linear-gradient(180deg,#8fa495 4%,#c3dcc4 25%,#abc2ad 50%,#a9bfab 72%,#899d91 97%)",
+"floor": "#92a296",
+"sky": "#bed6c0",
+"top": "#bed6c0",
+"tone": "light"
+},
+"airbud-730-quad-mic-enc": {
+"v": "f78f83",
+"wall": "linear-gradient(180deg,#c5e0be 4%,#c2ddbb 25%,#9fb99d 50%,#89a28a 72%,#8ba18b 97%)",
+"floor": "#90a492",
+"sky": "#bfdbb9",
+"top": "#bfdbb9",
+"tone": "light"
+},
+"airbud-735-ion": {
+"v": "d3679b",
+"wall": "linear-gradient(180deg,#a39f7e 4%,#dfd6a6 25%,#c3bc92 50%,#c1bb91 72%,#9c997c 97%)",
+"floor": "#a29f84",
+"sky": "#d8d1a2",
+"top": "#d8d1a2",
+"tone": "light"
+},
+"airbud-740-ion-32-db-anc": {
+"v": "6c9688",
+"wall": "linear-gradient(180deg,#86a5a8 4%,#b7dddc 25%,#a1c2c3 50%,#9fc0c0 72%,#829da1 97%)",
+"floor": "#8ba2a5",
+"sky": "#b3d7d7",
+"top": "#b3d7d7",
+"tone": "light"
+},
+"airbud-745-ion-enc": {
+"v": "5d8aec",
+"wall": "linear-gradient(180deg,#b88e8d 4%,#f0c0ba 25%,#d7a9a4 50%,#d3a7a2 72%,#b2908f 97%)",
+"floor": "#b69796",
+"sky": "#e9bbb5",
+"top": "#e9bbb5",
+"tone": "light"
+},
+"airbud-a-20-wireless-earphone": {
+"v": "4ddd1d",
+"wall": "linear-gradient(180deg,#9b93b9 4%,#ac9cda 25%,#a194c6 50%,#9f93c4 72%,#9e97b8 97%)",
+"floor": "#a099b8",
+"sky": "#a898d4",
+"top": "#a898d4",
+"tone": "light"
+},
+"airbud-loop-plus-white": {
+"v": "c4d4b0",
+"wall": "linear-gradient(180deg,#73b6e5 4%,#71b3e2 25%,#6c9ec6 50%,#769ebe 72%,#7b9fbc 97%)",
+"floor": "#85a4bf",
+"sky": "#6fb0e0",
+"top": "#6fb0e0",
+"tone": "light"
+},
+"airbud-loop-pro": {
+"v": "338845",
+"wall": "linear-gradient(180deg,#9b93b9 4%,#ac9cda 25%,#a194c6 50%,#9f93c4 72%,#9e97b8 97%)",
+"floor": "#a099b8",
+"sky": "#a898d4",
+"top": "#a898d4",
+"tone": "light"
+},
+"airbud-maverick": {
+"v": "344406",
+"wall": "linear-gradient(180deg,#8ba2b3 4%,#bed9e8 25%,#a7bfcf 50%,#a5bdcb 72%,#869bab 97%)",
+"floor": "#8fa1ae",
+"sky": "#bad4e1",
+"top": "#bad4e1",
+"tone": "light"
+},
+"airbud-pro": {
+"v": "3f3a27",
+"wall": "linear-gradient(180deg,#e89cb7 4%,#e59ab5 25%,#c68ba1 50%,#bb8fa1 72%,#b78c9d 97%)",
+"floor": "#b893a3",
+"sky": "#e398b2",
+"top": "#e398b2",
+"tone": "light"
+},
+"airbud-pro-3rd-gen": {
+"v": "6d8cc2",
+"wall": "linear-gradient(180deg,#c28982 4%,#eb8b7d 25%,#d5877b 50%,#d2857a 72%,#be8f8a 97%)",
+"floor": "#bf928d",
+"sky": "#e48779",
+"top": "#e48779",
+"tone": "light"
+},
+"airbud-signature-s600": {
+"v": "4c229f",
+"wall": "linear-gradient(180deg,#86a5a8 4%,#b7dddc 25%,#a1c2c3 50%,#9fc0c0 72%,#829da1 97%)",
+"floor": "#8ba2a5",
+"sky": "#b3d7d7",
+"top": "#b3d7d7",
+"tone": "light"
+},
+"airbud-two": {
+"v": "be28ba",
+"wall": "linear-gradient(180deg,#6ba5a9 4%,#65c2c4 25%,#58aaad 50%,#57a9ab 72%,#6da1a5 97%)",
+"floor": "#7aa7aa",
+"sky": "#63bdc0",
+"top": "#63bdc0",
+"tone": "light"
+},
+"airbud-two-max": {
+"v": "1af577",
+"wall": "linear-gradient(180deg,#f0d3ba 4%,#eed0b7 25%,#ccac9a 50%,#b49687 72%,#af9282 97%)",
+"floor": "#b29b90",
+"sky": "#eccdb5",
+"top": "#eccdb5",
+"tone": "light"
+},
+"aircuffs": {
+"v": "6dd0bc",
+"wall": "linear-gradient(180deg,#e89cb7 4%,#e59ab5 25%,#c68ba1 50%,#bb8fa1 72%,#b78c9d 97%)",
+"floor": "#b893a3",
+"sky": "#e398b2",
+"top": "#e398b2",
+"tone": "light"
+},
+"airdot-101": {
+"v": "310447",
+"wall": "linear-gradient(180deg,#819ebc 4%,#b0d4ef 25%,#9abbd7 50%,#99b9d3 72%,#839db7 97%)",
+"floor": "#8da2b9",
+"sky": "#accfe8",
+"top": "#accfe8",
+"tone": "light"
+},
+"airdots-100": {
+"v": "d2d234",
+"wall": "linear-gradient(180deg,#8ba2b3 4%,#bed9e8 25%,#a7bfcf 50%,#a5bdcb 72%,#869bab 97%)",
+"floor": "#8fa1ae",
+"sky": "#bad4e1",
+"top": "#bad4e1",
+"tone": "light"
+},
+"airdots-102": {
+"v": "476091",
+"wall": "linear-gradient(180deg,#04201f 4%,#042120 25%,#052221 50%,#04201f 72%,#04201f 97%)",
+"floor": "#021615",
+"sky": "#0c3635",
+"top": "#0c3635",
+"tone": "dark"
+},
+"airdots-105-black": {
+"v": "b8984f",
+"wall": "linear-gradient(180deg,#e7dbc0 4%,#e4d8bd 25%,#bfb39f 50%,#a69c8c 72%,#a19787 97%)",
+"floor": "#a7a094",
+"sky": "#e2d5bb",
+"top": "#e2d5bb",
+"tone": "light"
+},
+"airdots-110": {
+"v": "d3f31a",
+"wall": "linear-gradient(180deg,#c9d8ee 4%,#c6d5ec 25%,#a3b1cc 50%,#8c9ab7 72%,#8e9ab5 97%)",
+"floor": "#929eb6",
+"sky": "#c3d2eb",
+"top": "#c3d2eb",
+"tone": "light"
+},
+"airdots-215": {
+"v": "957a66",
+"wall": "linear-gradient(180deg,#eed3ce 4%,#ecd0cb 25%,#c9acaa 50%,#b19696 72%,#ab9291 97%)",
+"floor": "#af9b9c",
+"sky": "#eacdc9",
+"top": "#eacdc9",
+"tone": "light"
+},
+"airdots-220-pro-plus": {
+"v": "351128",
+"wall": "linear-gradient(180deg,#131b2b 4%,#141c2d 25%,#151d2e 50%,#141c2c 72%,#131b2b 97%)",
+"floor": "#0c131f",
+"sky": "#243047",
+"top": "#243047",
+"tone": "dark"
+},
+"audionic-amplifier": {
+"v": "fb061b",
+"wall": "linear-gradient(180deg,#909fb1 4%,#c5d6e6 25%,#adbccc 50%,#abbbc9 72%,#8b99aa 97%)",
+"floor": "#939fad",
+"sky": "#c0d1df",
+"top": "#c0d1df",
+"tone": "light"
+},
+"audionic-bluetooth-speaker": {
+"v": "f4f107",
+"wall": "linear-gradient(180deg,#0a1e29 4%,#0a1f2a 25%,#0b202c 50%,#0a1e2a 72%,#0a1e29 97%)",
+"floor": "#06141d",
+"sky": "#163344",
+"top": "#163344",
+"tone": "dark"
+},
+"audionic-conference-speaker": {
+"v": "4512ec",
+"wall": "linear-gradient(180deg,#112012 4%,#122113 25%,#122214 50%,#112013 72%,#112012 97%)",
+"floor": "#0a160b",
+"sky": "#203622",
+"top": "#203622",
+"tone": "dark"
+},
+"audionic-earbuds": {
+"v": "9ca307",
+"wall": "linear-gradient(180deg,#f0d3ba 4%,#eed0b7 25%,#ccac9a 50%,#b49687 72%,#af9282 97%)",
+"floor": "#b29b90",
+"sky": "#eccdb5",
+"top": "#eccdb5",
+"tone": "light"
+},
+"audionic-home-theater-system": {
+"v": "6858cb",
+"wall": "linear-gradient(180deg,#909fb1 4%,#c5d6e6 25%,#adbccc 50%,#abbbc9 72%,#8b99aa 97%)",
+"floor": "#939fad",
+"sky": "#c0d1df",
+"top": "#c0d1df",
+"tone": "light"
+},
+"audionic-multimedia-speaker": {
+"v": "8d8b59",
+"wall": "linear-gradient(180deg,#081f28 4%,#092029 25%,#09212a 50%,#091f29 72%,#081f28 97%)",
+"floor": "#05151d",
+"sky": "#143542",
+"top": "#143542",
+"tone": "dark"
+},
+"audionic-party-speaker": {
+"v": "a23f9d",
+"wall": "linear-gradient(180deg,#b09987 4%,#ebcdb3 25%,#d0b59e 50%,#cdb39c 72%,#ab988b 97%)",
+"floor": "#ac9a8c",
+"sky": "#e4c9af",
+"top": "#e4c9af",
+"tone": "light"
+},
+"audionic-portable-speaker": {
+"v": "20ba4b",
+"wall": "linear-gradient(180deg,#191e0b 4%,#1a1f0c 25%,#1b200c 50%,#191e0b 72%,#191e0b 97%)",
+"floor": "#111406",
+"sky": "#2c3318",
+"top": "#2c3318",
+"tone": "dark"
+},
+"audionic-soundbar": {
+"v": "684507",
+"wall": "linear-gradient(180deg,#b49691 4%,#eecabf 25%,#d4b1a9 50%,#d1afa7 72%,#af9693 97%)",
+"floor": "#af9794",
+"sky": "#e7c5bb",
+"top": "#e7c5bb",
+"tone": "light"
+},
+"audionic-subwoofer": {
+"v": "437982",
+"wall": "linear-gradient(180deg,#909fb1 4%,#c5d6e6 25%,#adbccc 50%,#abbbc9 72%,#8b99aa 97%)",
+"floor": "#939fac",
+"sky": "#c0d1df",
+"top": "#c0d1df",
+"tone": "light"
+},
+"audionic-wireless-microphone": {
+"v": "df923e",
+"wall": "linear-gradient(180deg,#b19385 4%,#ebc6b0 25%,#d1ae9b 50%,#cdac99 72%,#ac9489 97%)",
+"floor": "#b09a90",
+"sky": "#e4c1ac",
+"top": "#e4c1ac",
+"tone": "light"
+},
+"battlebuds": {
+"v": "e10dda",
+"wall": "linear-gradient(180deg,#1c1c0a 4%,#1d1d0a 25%,#1e1e0b 50%,#1d1d0a 72%,#1c1c0a 97%)",
+"floor": "#131306",
+"sky": "#313116",
+"top": "#313116",
+"tone": "dark"
+},
+"battlebuds-lite": {
+"v": "0f5785",
+"wall": "linear-gradient(180deg,#0b1e29 4%,#0c1f2a 25%,#0c202c 50%,#0b1e2a 72%,#0b1e29 97%)",
+"floor": "#06141d",
+"sky": "#183344",
+"top": "#183344",
+"tone": "dark"
+},
+"battlebuds-neo-32-db-anc": {
+"v": "fb31a4",
+"wall": "linear-gradient(180deg,#122011 4%,#132112 25%,#142212 50%,#122011 72%,#122011 97%)",
+"floor": "#0b160b",
+"sky": "#223620",
+"top": "#223620",
+"tone": "dark"
+},
+"battlebuds-prime-anc": {
+"v": "3aa2c2",
+"wall": "linear-gradient(180deg,#0f2013 4%,#0f2114 25%,#102215 50%,#0f2014 72%,#0f2013 97%)",
+"floor": "#09160c",
+"sky": "#1d3624",
+"top": "#1d3624",
+"tone": "dark"
+},
+"battlebuds-pro": {
+"v": "941ffd",
+"wall": "linear-gradient(180deg,#221624 4%,#231626 25%,#241727 50%,#231625 72%,#221625 97%)",
+"floor": "#180e1a",
+"sky": "#3a273d",
+"top": "#3a273d",
+"tone": "dark"
+},
+"battlebuds-white": {
+"v": "4d825a",
+"wall": "linear-gradient(180deg,#1c1c08 4%,#1d1d09 25%,#1e1e09 50%,#1d1d09 72%,#1c1c08 97%)",
+"floor": "#131305",
+"sky": "#313114",
+"top": "#313114",
+"tone": "dark"
+},
+"business-klip-on-7-dns": {
+"v": "a5989f",
+"wall": "linear-gradient(180deg,#f0d3ba 4%,#eed0b7 25%,#ccac9a 50%,#b49687 72%,#af9282 97%)",
+"floor": "#b29b90",
+"sky": "#eccdb5",
+"top": "#eccdb5",
+"tone": "light"
+},
+"business-klip-on-ii-pro-dns": {
+"v": "964fc1",
+"wall": "linear-gradient(180deg,#9b93b9 4%,#ac9cda 25%,#a194c6 50%,#9f93c4 72%,#9e97b8 97%)",
+"floor": "#a099b8",
+"sky": "#a898d4",
+"top": "#a898d4",
+"tone": "light"
+},
+"business-klip-on-v": {
+"v": "e0d8fd",
+"wall": "linear-gradient(180deg,#c0906f 4%,#eca169 25%,#d28e5c 50%,#cf8c5b 72%,#b98f72 97%)",
+"floor": "#bd977e",
+"sky": "#e59e67",
+"top": "#e59e67",
+"tone": "light"
+},
+"dahua-2mp-dome-camera": {
+"v": "208797",
+"wall": "linear-gradient(180deg,#1d6063 4%,#1c5c60 25%,#1a585b 50%,#185356 72%,#0d3a3f 97%)",
+"floor": "#154c50",
+"sky": "#1a595c",
+"top": "#1a595c",
+"tone": "dark"
+},
+"dahua-4k-ir-epoe-mini-dome": {
+"v": "7d94bd",
+"wall": "linear-gradient(180deg,#665642 4%,#685743 25%,#63533f 50%,#5d4f3c 72%,#3f372b 97%)",
+"floor": "#554837",
+"sky": "#645440",
+"top": "#645440",
+"tone": "dark"
+},
+"dahua-5mp-bullet-camera": {
+"v": "d39f78",
+"wall": "linear-gradient(180deg,#2b4767 4%,#294564 25%,#27415f 50%,#253e5a 72%,#162a42 97%)",
+"floor": "#213853",
+"sky": "#284260",
+"top": "#284260",
+"tone": "dark"
+},
+"dahua-dh-epc230u": {
+"v": "2f949c",
+"wall": "linear-gradient(180deg,#665642 4%,#685743 25%,#63533f 50%,#5d4f3c 72%,#3f372b 97%)",
+"floor": "#554837",
+"sky": "#645440",
+"top": "#645440",
+"tone": "dark"
+},
+"dahua-dh-hac-hdw1209tlqp-led": {
+"v": "20ecf4",
+"wall": "linear-gradient(180deg,#53497a 4%,#504776 25%,#4c4370 50%,#483f6b 72%,#302c4f 97%)",
+"floor": "#413a63",
+"sky": "#4d4472",
+"top": "#4d4472",
+"tone": "dark"
+},
+"dahua-dh-hac-t1a41p-4mp-ir-eyeball": {
+"v": "fe2afa",
+"wall": "linear-gradient(180deg,#8a4733 4%,#864531 25%,#7f412e 50%,#793e2c 72%,#532a1f 97%)",
+"floor": "#6f3828",
+"sky": "#81422f",
+"top": "#81422f",
+"tone": "dark"
+},
+"dahua-dh-hac-t5e20p-2mp-economy-hd-indoor-eyeball": {
+"v": "ee0a0b",
+"wall": "linear-gradient(180deg,#35583f 4%,#33553d 25%,#305039 50%,#2d4c36 72%,#1d3527 97%)",
+"floor": "#294632",
+"sky": "#31513a",
+"top": "#31513a",
+"tone": "dark"
+},
+"dahua-dh-ipc-b1e49-a-il-smart-dual-light-camera": {
+"v": "378565",
+"wall": "linear-gradient(180deg,#286086 4%,#296188 25%,#275d82 50%,#286189 72%,#194567 97%)",
+"floor": "#24597f",
+"sky": "#2b6891",
+"top": "#2b6891",
+"tone": "dark"
+},
+"dahua-dh-ipc-hdbw4231fn-e2-m": {
+"v": "f12100",
+"wall": "linear-gradient(180deg,#8a4733 4%,#864531 25%,#7f412e 50%,#793e2c 72%,#532a1f 97%)",
+"floor": "#6f3828",
+"sky": "#81422f",
+"top": "#81422f",
+"tone": "dark"
+},
+"dahua-dh-ipc-hdbw4239rn-ase": {
+"v": "5ccce6",
+"wall": "linear-gradient(180deg,#286086 4%,#296188 25%,#275d82 50%,#286189 72%,#194567 97%)",
+"floor": "#24597f",
+"sky": "#2b6891",
+"top": "#2b6891",
+"tone": "dark"
+},
+"dahua-dh-ipc-hdbw5231en-ze-hdmi": {
+"v": "4b8d05",
+"wall": "linear-gradient(180deg,#35583f 4%,#33553d 25%,#305039 50%,#2d4c36 72%,#1d3527 97%)",
+"floor": "#294632",
+"sky": "#31513a",
+"top": "#31513a",
+"tone": "dark"
+},
+"dahua-dh-ipc-hdbw8232en-z-sl": {
+"v": "350b77",
+"wall": "linear-gradient(180deg,#286086 4%,#296188 25%,#275d82 50%,#286189 72%,#194567 97%)",
+"floor": "#24597f",
+"sky": "#2b6891",
+"top": "#2b6891",
+"tone": "dark"
+},
+"dahua-dh-ipc-hfw4239tn-ase": {
+"v": "8bd7ae",
+"wall": "linear-gradient(180deg,#2b4767 4%,#294564 25%,#27415f 50%,#253e5a 72%,#162a42 97%)",
+"floor": "#213853",
+"sky": "#284260",
+"top": "#284260",
+"tone": "dark"
+},
+"dahua-dh-ipc-t1e29-a-il-2mp-dome": {
+"v": "6c4ffe",
+"wall": "linear-gradient(180deg,#665642 4%,#685743 25%,#63533f 50%,#5d4f3c 72%,#3f372b 97%)",
+"floor": "#554837",
+"sky": "#645440",
+"top": "#645440",
+"tone": "dark"
+},
+"dahua-dhi-dss4004-s2": {
+"v": "9b08f6",
+"wall": "linear-gradient(180deg,#e4d6ea 4%,#dacae0 25%,#bbabbd 50%,#a39896 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#b1a7bd",
+"top": "#b1a7bd",
+"tone": "light"
+},
+"dahua-dhi-dss7016dr-s2": {
+"v": "d753c6",
+"wall": "linear-gradient(180deg,#efd3b2 4%,#e7c8a8 25%,#caaa8d 50%,#a7988d 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#bea58d",
+"top": "#bea58d",
+"tone": "light"
+},
+"dahua-dhi-ivss7008-1t": {
+"v": "d50a93",
+"wall": "linear-gradient(180deg,#cae3cb 4%,#c0d8c0 25%,#a4b7a1 50%,#9f9a91 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#9bb2a1",
+"top": "#9bb2a1",
+"tone": "light"
+},
+"dahua-dhi-ivss7016dr-4t": {
+"v": "e846c0",
+"wall": "linear-gradient(180deg,#c6dae8 4%,#bdcede 25%,#a2afbc 50%,#9e9896 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#99aabb",
+"top": "#99aabb",
+"tone": "light"
+},
+"dahua-dhi-nvr1108hs-s3-h": {
+"v": "e42cc7",
+"wall": "linear-gradient(180deg,#e4d6ea 4%,#dacae0 25%,#bbabbd 50%,#a39896 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#b1a7bd",
+"top": "#b1a7bd",
+"tone": "light"
+},
+"dahua-dhi-nvr2104hs-1": {
+"v": "69b90a",
+"wall": "linear-gradient(180deg,#cae3cb 4%,#c0d8c0 25%,#a4b7a1 50%,#9f9a91 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#9bb2a1",
+"top": "#9bb2a1",
+"tone": "light"
+},
+"dahua-dhi-nvr2108hs-4ks3": {
+"v": "e9f313",
+"wall": "linear-gradient(180deg,#c6dae8 4%,#bdcede 25%,#a2afbc 50%,#9e9896 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#99aabb",
+"top": "#99aabb",
+"tone": "light"
+},
+"dahua-dhi-nvr4116hs-4ks3": {
+"v": "78df07",
+"wall": "linear-gradient(180deg,#efd3b2 4%,#e7c8a8 25%,#caaa8d 50%,#a7988d 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#bea58d",
+"top": "#bea58d",
+"tone": "light"
+},
+"dahua-dhi-nvr4216-16p-i": {
+"v": "f43252",
+"wall": "linear-gradient(180deg,#c6dae8 4%,#bdcede 25%,#a2afbc 50%,#9e9896 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#99aabb",
+"top": "#99aabb",
+"tone": "light"
+},
+"dahua-dhi-nvr5216-16p-i": {
+"v": "74dd20",
+"wall": "linear-gradient(180deg,#eddea3 4%,#e5d29a 25%,#c8b281 50%,#a6998a 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#bcad81",
+"top": "#bcad81",
+"tone": "light"
+},
+"dahua-dhi-nvr6a08-128-4ks2": {
+"v": "15e2d5",
+"wall": "linear-gradient(180deg,#c6dae8 4%,#bdcede 25%,#a2afbc 50%,#9e9896 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#99aabb",
+"top": "#99aabb",
+"tone": "light"
+},
+"dahua-dhi-nvr6a08-32-4ks2": {
+"v": "b9074a",
+"wall": "linear-gradient(180deg,#cae3cb 4%,#c0d8c0 25%,#a4b7a1 50%,#9f9a91 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#9bb2a1",
+"top": "#9bb2a1",
+"tone": "light"
+},
+"dahua-dhi-nvr6a08-64-4ks2": {
+"v": "7a007b",
+"wall": "linear-gradient(180deg,#efd3b2 4%,#e7c8a8 25%,#caaa8d 50%,#a7988d 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#bea58d",
+"top": "#bea58d",
+"tone": "light"
+},
+"dahua-n22al12": {
+"v": "bb1e00",
+"wall": "linear-gradient(180deg,#53497a 4%,#504776 25%,#4c4370 50%,#483f6b 72%,#302c4f 97%)",
+"floor": "#413a63",
+"sky": "#4d4472",
+"top": "#4d4472",
+"tone": "dark"
+},
+"dahua-n24cb33": {
+"v": "4b74b0",
+"wall": "linear-gradient(180deg,#1d6063 4%,#1c5c60 25%,#1a585b 50%,#185356 72%,#0d3a3f 97%)",
+"floor": "#154c50",
+"sky": "#1a595c",
+"top": "#1a595c",
+"tone": "dark"
+},
+"dahua-n24cg52": {
+"v": "6c891a",
+"wall": "linear-gradient(180deg,#8a4733 4%,#864531 25%,#7f412e 50%,#793e2c 72%,#532a1f 97%)",
+"floor": "#6e3828",
+"sky": "#81422f",
+"top": "#81422f",
+"tone": "dark"
+},
+"dahua-n24cl52": {
+"v": "d3f2d9",
+"wall": "linear-gradient(180deg,#35583f 4%,#33553d 25%,#305039 50%,#2d4c36 72%,#1d3527 97%)",
+"floor": "#294632",
+"sky": "#31513a",
+"top": "#31513a",
+"tone": "dark"
+},
+"dahua-n25cb5z": {
+"v": "2f29ef",
+"wall": "linear-gradient(180deg,#1d6063 4%,#1c5c60 25%,#1a585b 50%,#185356 72%,#0d3a3f 97%)",
+"floor": "#154c50",
+"sky": "#1a595c",
+"top": "#1a595c",
+"tone": "dark"
+},
+"dahua-n25cl5z": {
+"v": "f933f8",
+"wall": "linear-gradient(180deg,#2b4767 4%,#294564 25%,#27415f 50%,#253e5a 72%,#162a42 97%)",
+"floor": "#213853",
+"sky": "#284260",
+"top": "#284260",
+"tone": "dark"
+},
+"dahua-n42b2p": {
+"v": "3940a7",
+"wall": "linear-gradient(180deg,#eddea3 4%,#e5d29a 25%,#c8b281 50%,#a6998a 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#bcad81",
+"top": "#bcad81",
+"tone": "light"
+},
+"dahua-n42b3p": {
+"v": "a865cc",
+"wall": "linear-gradient(180deg,#f3cec0 4%,#ecc3b5 25%,#d1a598 50%,#a8968f 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#c3a198",
+"top": "#c3a198",
+"tone": "light"
+},
+"dahua-n52a4p": {
+"v": "8b06f4",
+"wall": "linear-gradient(180deg,#f3cec0 4%,#ecc3b5 25%,#d1a598 50%,#a8968f 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#c3a198",
+"top": "#c3a198",
+"tone": "light"
+},
+"dahua-n52b2p": {
+"v": "4027b0",
+"wall": "linear-gradient(180deg,#d7dedf 4%,#cdd2d3 25%,#b0b2b2 50%,#a19994 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#a6adb2",
+"top": "#a6adb2",
+"tone": "light"
+},
+"dahua-n52b3p": {
+"v": "e26230",
+"wall": "linear-gradient(180deg,#e4d6ea 4%,#dacae0 25%,#bbabbd 50%,#a39896 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#b1a7bd",
+"top": "#b1a7bd",
+"tone": "light"
+},
+"dahua-n52b5p": {
+"v": "9266f4",
+"wall": "linear-gradient(180deg,#d7dedf 4%,#cdd2d3 25%,#b0b2b2 50%,#a19994 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#a6adb2",
+"top": "#a6adb2",
+"tone": "light"
+},
+"dahua-n54a4p": {
+"v": "b4b4d8",
+"wall": "linear-gradient(180deg,#cae3cb 4%,#c0d8c0 25%,#a4b7a1 50%,#9f9a91 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#9bb2a1",
+"top": "#9bb2a1",
+"tone": "light"
+},
+"dahua-n54b3p": {
+"v": "18b63f",
+"wall": "linear-gradient(180deg,#efd3b2 4%,#e7c8a8 25%,#caaa8d 50%,#a7988d 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#bea58d",
+"top": "#bea58d",
+"tone": "light"
+},
+"dahua-n54b5n": {
+"v": "31fe32",
+"wall": "linear-gradient(180deg,#e4d6ea 4%,#dacae0 25%,#bbabbd 50%,#a39896 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#b1a7bd",
+"top": "#b1a7bd",
+"tone": "light"
+},
+"dahua-n84cg52": {
+"v": "3dec8c",
+"wall": "linear-gradient(180deg,#53497a 4%,#504776 25%,#4c4370 50%,#483f6b 72%,#302c4f 97%)",
+"floor": "#413a63",
+"sky": "#4d4472",
+"top": "#4d4472",
+"tone": "dark"
+},
+"dji-agras-series": {
+"v": "3adbdc",
+"wall": "linear-gradient(180deg,#b4dcf0 0%,#d3e9f2 38%,#ece4cf 68%,#ddd2b8 100%)",
+"floor": "#e6dcc4",
+"sky": "#9fc7e9",
+"top": "#9fc7e9",
+"tone": "light"
+},
+"dji-air-3": {
+"v": "e68c57",
+"wall": "linear-gradient(180deg,#b4dcf0 0%,#d3e9f2 38%,#ece4cf 68%,#ddd2b8 100%)",
+"floor": "#e6dcc4",
+"sky": "#9fc7e9",
+"top": "#9fc7e9",
+"tone": "light"
+},
+"dji-air-3s": {
+"v": "239ead",
+"wall": "linear-gradient(180deg,#b4dcf0 0%,#d3e9f2 38%,#ece4cf 68%,#ddd2b8 100%)",
+"floor": "#e6dcc4",
+"sky": "#9fc7e9",
+"top": "#9fc7e9",
+"tone": "light"
+},
+"dji-avata-2": {
+"v": "43e6fe",
+"wall": "linear-gradient(180deg,#b4dcf0 0%,#d3e9f2 38%,#ece4cf 68%,#ddd2b8 100%)",
+"floor": "#e6dcc4",
+"sky": "#9fc7e9",
+"top": "#9fc7e9",
+"tone": "light"
+},
+"dji-matrice-30t": {
+"v": "3aeed4",
+"wall": "linear-gradient(180deg,#b4dcf0 0%,#d3e9f2 38%,#ece4cf 68%,#ddd2b8 100%)",
+"floor": "#e6dcc4",
+"sky": "#9fc7e9",
+"top": "#9fc7e9",
+"tone": "light"
+},
+"dji-mavic-3-pro": {
+"v": "28b85f",
+"wall": "linear-gradient(180deg,#b4dcf0 0%,#d3e9f2 38%,#ece4cf 68%,#ddd2b8 100%)",
+"floor": "#e6dcc4",
+"sky": "#9fc7e9",
+"top": "#9fc7e9",
+"tone": "light"
+},
+"dji-mini-2": {
+"v": "985336",
+"wall": "linear-gradient(180deg,#b4dcf0 0%,#d3e9f2 38%,#ece4cf 68%,#ddd2b8 100%)",
+"floor": "#e6dcc4",
+"sky": "#9fc7e9",
+"top": "#9fc7e9",
+"tone": "light"
+},
+"dji-mini-3": {
+"v": "3bb530",
+"wall": "linear-gradient(180deg,#b4dcf0 0%,#d3e9f2 38%,#ece4cf 68%,#ddd2b8 100%)",
+"floor": "#e6dcc4",
+"sky": "#9fc7e9",
+"top": "#9fc7e9",
+"tone": "light"
+},
+"dji-mini-3-pro": {
+"v": "9f0662",
+"wall": "linear-gradient(180deg,#b4dcf0 0%,#d3e9f2 38%,#ece4cf 68%,#ddd2b8 100%)",
+"floor": "#e6dcc4",
+"sky": "#9fc7e9",
+"top": "#9fc7e9",
+"tone": "light"
+},
+"dji-mini-4-pro": {
+"v": "db3ec6",
+"wall": "linear-gradient(180deg,#b4dcf0 0%,#d3e9f2 38%,#ece4cf 68%,#ddd2b8 100%)",
+"floor": "#e6dcc4",
+"sky": "#9fc7e9",
+"top": "#9fc7e9",
+"tone": "light"
+},
+"dji-mini-4k": {
+"v": "9316f7",
+"wall": "linear-gradient(180deg,#b4dcf0 0%,#d3e9f2 38%,#ece4cf 68%,#ddd2b8 100%)",
+"floor": "#e6dcc4",
+"sky": "#9fc7e9",
+"top": "#9fc7e9",
+"tone": "light"
+},
+"dji-mini-5-pro": {
+"v": "04cd64",
+"wall": "linear-gradient(180deg,#b4dcf0 0%,#d3e9f2 38%,#ece4cf 68%,#ddd2b8 100%)",
+"floor": "#e6dcc4",
+"sky": "#9fc7e9",
+"top": "#9fc7e9",
+"tone": "light"
+},
+"dji-neo": {
+"v": "e0d046",
+"wall": "linear-gradient(180deg,#b4dcf0 0%,#d3e9f2 38%,#ece4cf 68%,#ddd2b8 100%)",
+"floor": "#e6dcc4",
+"sky": "#9fc7e9",
+"top": "#9fc7e9",
+"tone": "light"
+},
+"ezviz-indoor-camera": {
+"v": "4e6959",
+"wall": "linear-gradient(180deg,#35583f 4%,#33553d 25%,#305039 50%,#2d4c36 72%,#1d3527 97%)",
+"floor": "#294632",
+"sky": "#31513a",
+"top": "#31513a",
+"tone": "dark"
+},
+"ezviz-outdoor-camera": {
+"v": "6fdacd",
+"wall": "linear-gradient(180deg,#8a4733 4%,#864531 25%,#7f412e 50%,#793e2c 72%,#532a1f 97%)",
+"floor": "#6f3828",
+"sky": "#81422f",
+"top": "#81422f",
+"tone": "dark"
+},
+"hikvision-2mp-dome-camera": {
+"v": "64e64d",
+"wall": "linear-gradient(180deg,#1d6063 4%,#1c5c60 25%,#1a585b 50%,#185356 72%,#0d3a3f 97%)",
+"floor": "#154c50",
+"sky": "#1a595c",
+"top": "#1a595c",
+"tone": "dark"
+},
+"hikvision-5mp-bullet-camera": {
+"v": "1b4b64",
+"wall": "linear-gradient(180deg,#2b4767 4%,#294564 25%,#27415f 50%,#253e5a 72%,#162a42 97%)",
+"floor": "#213853",
+"sky": "#284260",
+"top": "#284260",
+"tone": "dark"
+},
+"icon-2": {
+"v": "5b6198",
+"wall": "linear-gradient(180deg,#e2dcac 4%,#dbd5a7 25%,#d1cb9f 50%,#c7c197 72%,#9c9c85 97%)",
+"floor": "#a4a183",
+"sky": "#d3cea0",
+"top": "#d3cea0",
+"tone": "light"
+},
+"icon-earphone": {
+"v": "8c2d87",
+"wall": "linear-gradient(180deg,#e2dcac 4%,#dbd5a7 25%,#d1cb9f 50%,#c7c197 72%,#9c9c85 97%)",
+"floor": "#b7b38c",
+"sky": "#d3cea0",
+"top": "#d3cea0",
+"tone": "light"
+},
+"icsee-v1-single-lens": {
+"v": "3ddbbf",
+"wall": "linear-gradient(180deg,#286086 4%,#296188 25%,#275d82 50%,#286189 72%,#194567 97%)",
+"floor": "#24597f",
+"sky": "#2b6891",
+"top": "#2b6891",
+"tone": "dark"
+},
+"imou-ranger-2-2k-3mp": {
+"v": "a9a486",
+"wall": "linear-gradient(180deg,#1d6063 4%,#1c5c60 25%,#1a585b 50%,#185356 72%,#0d3a3f 97%)",
+"floor": "#154c50",
+"sky": "#1a595c",
+"top": "#1a595c",
+"tone": "dark"
+},
+"imou-ranger-2-pro-2k": {
+"v": "da6a8a",
+"wall": "linear-gradient(180deg,#2b4767 4%,#294564 25%,#27415f 50%,#253e5a 72%,#162a42 97%)",
+"floor": "#213853",
+"sky": "#284260",
+"top": "#284260",
+"tone": "dark"
+},
+"imou-ranger-series": {
+"v": "5aff97",
+"wall": "linear-gradient(180deg,#286086 4%,#296188 25%,#275d82 50%,#286189 72%,#194567 97%)",
+"floor": "#24597f",
+"sky": "#2b6891",
+"top": "#2b6891",
+"tone": "dark"
+},
+"iron-x-earphone": {
+"v": "0a00e6",
+"wall": "linear-gradient(180deg,#c6e1cb 4%,#c0dbc5 25%,#b7d1bb 50%,#aec7b2 72%,#8ca098 97%)",
+"floor": "#8fa496",
+"sky": "#b9d3bd",
+"top": "#b9d3bd",
+"tone": "light"
+},
+"jionee-2": {
+"v": "f5e7c5",
+"wall": "linear-gradient(180deg,#7bc595 4%,#77bf90 25%,#71b689 50%,#6cad83 72%,#80a491 97%)",
+"floor": "#77a88a",
+"sky": "#73b88b",
+"top": "#73b88b",
+"tone": "light"
+},
+"jionee-type-c": {
+"v": "a52070",
+"wall": "linear-gradient(180deg,#6fb3e7 4%,#6cade1 25%,#66a5d7 50%,#619dcd 72%,#7b9cb9 97%)",
+"floor": "#78a2c5",
+"sky": "#67a7d9",
+"top": "#67a7d9",
+"tone": "light"
+},
+"lg-43-inch-smart-led": {
+"v": "2b5639",
+"wall": "linear-gradient(180deg,#594134 4%,#4b3528 25%,#553624 50%,#332218 72%,#473328 97%)",
+"floor": "#433026",
+"sky": "#5c4132",
+"top": "#5c4132",
+"tone": "dark"
+},
+"lg-55-inch-smart-led": {
+"v": "d6a496",
+"wall": "linear-gradient(180deg,#594134 4%,#4b3528 25%,#523523 50%,#312118 72%,#473328 97%)",
+"floor": "#433026",
+"sky": "#5c4132",
+"top": "#5c4132",
+"tone": "dark"
+},
+"lg-65-inch-smart-led": {
+"v": "2b5639",
+"wall": "linear-gradient(180deg,#594134 4%,#4b3528 25%,#553624 50%,#332218 72%,#473328 97%)",
+"floor": "#433026",
+"sky": "#5c4132",
+"top": "#5c4132",
+"tone": "dark"
+},
+"mag-2": {
+"v": "8e04d5",
+"wall": "linear-gradient(180deg,#f2c5bd 4%,#eebfb7 25%,#e8b6ae 50%,#dfada6 72%,#af9595 97%)",
+"floor": "#b89795",
+"sky": "#e9b8b0",
+"top": "#e9b8b0",
+"tone": "light"
+},
+"mag-3": {
+"v": "00c2ae",
+"wall": "linear-gradient(180deg,#f2c5bc 4%,#eebfb6 25%,#e8b6ad 50%,#dfada5 72%,#af9594 97%)",
+"floor": "#b89895",
+"sky": "#e9b8af",
+"top": "#e9b8af",
+"tone": "light"
+},
+"mark-1": {
+"v": "e795dd",
+"wall": "linear-gradient(180deg,#e5d8c0 4%,#dfd1ba 25%,#d5c8b1 50%,#cabea9 72%,#9d9b91 97%)",
+"floor": "#a49c8c",
+"sky": "#d7cab3",
+"top": "#d7cab3",
+"tone": "light"
+},
+"mark-3": {
+"v": "af0df9",
+"wall": "linear-gradient(180deg,#ddd5eb 4%,#d6cee6 25%,#cdc5de 50%,#c2bbd3 72%,#9999ae 97%)",
+"floor": "#a39fb4",
+"sky": "#cfc7df",
+"top": "#cfc7df",
+"tone": "light"
+},
+"mark-ii": {
+"v": "01be3e",
+"wall": "linear-gradient(180deg,#c1dfed 4%,#bbd8e8 25%,#b3cee0 50%,#aac4d6 72%,#8a9eaf 97%)",
+"floor": "#90a0af",
+"sky": "#b5d1e1",
+"top": "#b5d1e1",
+"tone": "light"
+},
+"max-pro-5": {
+"v": "498b11",
+"wall": "linear-gradient(180deg,#67c7cb 4%,#64c1c5 25%,#5fb8bb 50%,#5aafb2 72%,#70a0a7 97%)",
+"floor": "#67a8ac",
+"sky": "#60babd",
+"top": "#60babd",
+"tone": "light"
+},
+"max-v": {
+"v": "4e0310",
+"wall": "linear-gradient(180deg,#e69ab7 4%,#e095b1 25%,#d68ea9 50%,#cb87a1 72%,#b091a1 97%)",
+"floor": "#bf92a5",
+"sky": "#d88fab",
+"top": "#d88fab",
+"tone": "light"
+},
+"mn-250-music-note": {
+"v": "bc190e",
+"wall": "linear-gradient(180deg,#f2c89e 4%,#eec299 25%,#e8b992 50%,#dfb08a 72%,#af9784 97%)",
+"floor": "#cca281",
+"sky": "#e9bb93",
+"top": "#e9bb93",
+"tone": "light"
+},
+"ruijie-access-point": {
+"v": "e56b71",
+"wall": "linear-gradient(180deg,#79b9e9 4%,#75b3e4 25%,#70abdb 50%,#6aa2d0 72%,#7f9fbb 97%)",
+"floor": "#77a5cb",
+"sky": "#71addd",
+"top": "#71addd",
+"tone": "light"
+},
+"ruijie-rg-ew300-pro": {
+"v": "cdf550",
+"wall": "linear-gradient(180deg,#82c2ec 4%,#7bb7e3 25%,#70a0c5 50%,#989a9c 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#6397c0",
+"top": "#6397c0",
+"tone": "light"
+},
+"ruijie-rg-ew300n-n300-wireless-smart-router": {
+"v": "76fd66",
+"wall": "linear-gradient(180deg,#82c2ec 4%,#7bb7e3 25%,#70a0c5 50%,#989a9c 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#6397c0",
+"top": "#6397c0",
+"tone": "light"
+},
+"ruijie-wifi-router": {
+"v": "d715e1",
+"wall": "linear-gradient(180deg,#c7e2f0 4%,#bed7e8 25%,#a3b6c7 50%,#9f9a98 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#9ab2c5",
+"top": "#9ab2c5",
+"tone": "light"
+},
+"samsung-43-inch-led": {
+"v": "d185cd",
+"wall": "linear-gradient(180deg,#594134 4%,#4b3528 25%,#553624 50%,#332218 72%,#473328 97%)",
+"floor": "#433026",
+"sky": "#5c4132",
+"top": "#5c4132",
+"tone": "dark"
+},
+"samsung-55-inch-led": {
+"v": "405d98",
+"wall": "linear-gradient(180deg,#594134 4%,#4b3528 25%,#553624 50%,#332218 72%,#473328 97%)",
+"floor": "#433026",
+"sky": "#5c4132",
+"top": "#5c4132",
+"tone": "dark"
+},
+"samsung-65-inch-led": {
+"v": "1feede",
+"wall": "linear-gradient(180deg,#594134 4%,#4b3528 25%,#553624 50%,#332218 72%,#473328 97%)",
+"floor": "#433026",
+"sky": "#5c4132",
+"top": "#5c4132",
+"tone": "dark"
+},
+"signature-n-210": {
+"v": "fe5263",
+"wall": "linear-gradient(180deg,#eed3ce 4%,#ecd0cb 25%,#c9acaa 50%,#b19696 72%,#ab9291 97%)",
+"floor": "#af9b9c",
+"sky": "#eacdc9",
+"top": "#eacdc9",
+"tone": "light"
+},
+"signature-n-220": {
+"v": "bbf99c",
+"wall": "linear-gradient(180deg,#a39f7e 4%,#dfd6a6 25%,#c3bc92 50%,#c1bb91 72%,#9c997c 97%)",
+"floor": "#a29f84",
+"sky": "#d8d1a2",
+"top": "#d8d1a2",
+"tone": "light"
+},
+"signature-n-25": {
+"v": "7ab192",
+"wall": "linear-gradient(180deg,#eed3ce 4%,#ecd0cb 25%,#c9acaa 50%,#b19696 72%,#ab9291 97%)",
+"floor": "#af9b9c",
+"sky": "#eacdc9",
+"top": "#eacdc9",
+"tone": "light"
+},
+"signature-s-300": {
+"v": "97133a",
+"wall": "linear-gradient(180deg,#81a394 4%,#b1dbc3 25%,#9bc1ac 50%,#9abfaa 72%,#84a195 97%)",
+"floor": "#88a296",
+"sky": "#add6bf",
+"top": "#add6bf",
+"tone": "light"
+},
+"signature-s-35-earphone-tws": {
+"v": "c3e882",
+"wall": "linear-gradient(180deg,#e7dbc0 4%,#e4d8bd 25%,#bfb39f 50%,#a69c8c 72%,#a19787 97%)",
+"floor": "#a7a094",
+"sky": "#e2d5bb",
+"top": "#e2d5bb",
+"tone": "light"
+},
+"signature-s-75": {
+"v": "fa0072",
+"wall": "linear-gradient(180deg,#f0d3ba 4%,#eed0b7 25%,#ccac9a 50%,#b49687 72%,#af9282 97%)",
+"floor": "#b29b90",
+"sky": "#eccdb5",
+"top": "#eccdb5",
+"tone": "light"
+},
+"signature-s650-airbud": {
+"v": "db4553",
+"wall": "linear-gradient(180deg,#e1d8e9 4%,#ded5e7 25%,#b8b1c5 50%,#a09ab0 72%,#9b95aa 97%)",
+"floor": "#a29eb0",
+"sky": "#dcd2e5",
+"top": "#dcd2e5",
+"tone": "light"
+},
+"signature-s680-airbud": {
+"v": "4ced81",
+"wall": "linear-gradient(180deg,#a39f7e 4%,#dfd6a6 25%,#c3bc92 50%,#c1bb91 72%,#9c997c 97%)",
+"floor": "#a29f84",
+"sky": "#d8d1a2",
+"top": "#d8d1a2",
+"tone": "light"
+},
+"sony-43-inch-bravia": {
+"v": "ad636f",
+"wall": "linear-gradient(180deg,#594134 4%,#4b3528 25%,#553624 50%,#332218 72%,#473328 97%)",
+"floor": "#433026",
+"sky": "#5c4132",
+"top": "#5c4132",
+"tone": "dark"
+},
+"sony-55-inch-bravia": {
+"v": "8d5d35",
+"wall": "linear-gradient(180deg,#594134 4%,#4b3528 25%,#553624 50%,#332218 72%,#473328 97%)",
+"floor": "#433026",
+"sky": "#5c4132",
+"top": "#5c4132",
+"tone": "dark"
+},
+"sony-65-inch-bravia": {
+"v": "6b56c9",
+"wall": "linear-gradient(180deg,#594134 4%,#4b3528 25%,#553624 50%,#332218 72%,#473328 97%)",
+"floor": "#433026",
+"sky": "#5c4132",
+"top": "#5c4132",
+"tone": "dark"
+},
+"sony-75-inch-bravia": {
+"v": "431186",
+"wall": "linear-gradient(180deg,#594134 4%,#4b3528 25%,#553624 50%,#332218 72%,#473328 97%)",
+"floor": "#433026",
+"sky": "#5c4132",
+"top": "#5c4132",
+"tone": "dark"
+},
+"tenda-access-point": {
+"v": "aaaf02",
+"wall": "linear-gradient(180deg,#e49f77 4%,#de9a73 25%,#d4926d 50%,#ca8b68 72%,#af9383 97%)",
+"floor": "#c39277",
+"sky": "#d6946f",
+"top": "#d6946f",
+"tone": "light"
+},
+"tenda-n300-wireless-router": {
+"v": "fe45a1",
+"wall": "linear-gradient(180deg,#eea67a 4%,#e69d73 25%,#cc8b68 50%,#ab968a 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#bc8160",
+"top": "#bc8160",
+"tone": "light"
+},
+"tenda-network-switch": {
+"v": "592ef0",
+"wall": "linear-gradient(180deg,#eea67a 4%,#e69d73 25%,#cc8b68 50%,#ab968a 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#bc8160",
+"top": "#bc8160",
+"tone": "light"
+},
+"tenda-wifi-router": {
+"v": "0546ff",
+"wall": "linear-gradient(180deg,#eea67a 4%,#e69d73 25%,#cc8b68 50%,#ab968a 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#bc8160",
+"top": "#bc8160",
+"tone": "light"
+},
+"tiandy-5mp-camera": {
+"v": "a0f084",
+"wall": "linear-gradient(180deg,#8a4733 4%,#864531 25%,#7f412e 50%,#793e2c 72%,#532a1f 97%)",
+"floor": "#6f3828",
+"sky": "#81422f",
+"top": "#81422f",
+"tone": "dark"
+},
+"tiandy-ip-camera": {
+"v": "0b8abb",
+"wall": "linear-gradient(180deg,#53497a 4%,#504776 25%,#4c4370 50%,#483f6b 72%,#302c4f 97%)",
+"floor": "#413a63",
+"sky": "#4d4472",
+"top": "#4d4472",
+"tone": "dark"
+},
+"tiandy-nvr-tc-r3120": {
+"v": "295682",
+"wall": "linear-gradient(180deg,#f3cec0 4%,#ecc3b5 25%,#d1a598 50%,#a8968f 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#c3a198",
+"top": "#c3a198",
+"tone": "light"
+},
+"tiandy-tc-321-2mp": {
+"v": "77fa92",
+"wall": "linear-gradient(180deg,#665642 4%,#685743 25%,#63533f 50%,#5d4f3c 72%,#3f372b 97%)",
+"floor": "#554837",
+"sky": "#645440",
+"top": "#645440",
+"tone": "dark"
+},
+"tiandy-tc-c331": {
+"v": "03fc31",
+"wall": "linear-gradient(180deg,#35583f 4%,#33553d 25%,#305039 50%,#2d4c36 72%,#1d3527 97%)",
+"floor": "#294632",
+"sky": "#31513a",
+"top": "#31513a",
+"tone": "dark"
+},
+"tiandy-tc-r3104": {
+"v": "e08ade",
+"wall": "linear-gradient(180deg,#eddea3 4%,#e5d29a 25%,#c8b281 50%,#a6998a 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#bcad81",
+"top": "#bcad81",
+"tone": "light"
+},
+"tiandy-tc-r3108": {
+"v": "4e2f14",
+"wall": "linear-gradient(180deg,#d7dedf 4%,#cdd2d3 25%,#b0b2b2 50%,#a19994 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#a6adb2",
+"top": "#a6adb2",
+"tone": "light"
+},
+"tp-link-archer-router": {
+"v": "bbee8a",
+"wall": "linear-gradient(180deg,#bce7e0 4%,#b2ddd4 25%,#99bcb3 50%,#9d9b94 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#90b7b2",
+"top": "#90b7b2",
+"tone": "light"
+},
+"tp-link-network-switch": {
+"v": "5b3e1e",
+"wall": "linear-gradient(180deg,#60cfc4 4%,#5bc4b9 25%,#4da69c 50%,#939c95 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#48a29b",
+"top": "#48a29b",
+"tone": "light"
+},
+"tp-link-tl-wr840n": {
+"v": "1cb413",
+"wall": "linear-gradient(180deg,#60cfc4 4%,#5bc4b9 25%,#4da69c 50%,#939c95 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#48a29b",
+"top": "#48a29b",
+"tone": "light"
+},
+"tp-link-wifi-access-point": {
+"v": "05fdcb",
+"wall": "linear-gradient(180deg,#59c6bf 4%,#56c0b9 25%,#52b7b0 50%,#4daea8 72%,#71a5a5 97%)",
+"floor": "#58aaa6",
+"sky": "#53b9b2",
+"top": "#53b9b2",
+"tone": "light"
+},
+"trance-820-quad-mic-anc": {
+"v": "138559",
+"wall": "linear-gradient(180deg,#e1d8e9 4%,#ded5e7 25%,#b8b1c5 50%,#a09ab0 72%,#9b95aa 97%)",
+"floor": "#a29eb0",
+"sky": "#dcd2e5",
+"top": "#dcd2e5",
+"tone": "light"
+},
+"trance-airbud-810": {
+"v": "11df66",
+"wall": "linear-gradient(180deg,#e1d8e9 4%,#ded5e7 25%,#b8b1c5 50%,#a09ab0 72%,#9b95aa 97%)",
+"floor": "#a29eb0",
+"sky": "#dcd2e5",
+"top": "#dcd2e5",
+"tone": "light"
+},
+"trance-airbud-815": {
+"v": "7d55d3",
+"wall": "linear-gradient(180deg,#005069 4%,#00526c 25%,#00546f 50%,#00516b 72%,#00506a 97%)",
+"floor": "#003c50",
+"sky": "#027ea3",
+"top": "#027ea3",
+"tone": "dark"
+},
+"trance-airbud-850": {
+"v": "3fd56e",
+"wall": "linear-gradient(180deg,#eed3ce 4%,#ecd0cb 25%,#c9acaa 50%,#b19696 72%,#ab9291 97%)",
+"floor": "#af9b9c",
+"sky": "#eacdc9",
+"top": "#eacdc9",
+"tone": "light"
+},
+"ubiquiti-unifi-access-point": {
+"v": "f7c5fc",
+"wall": "linear-gradient(180deg,#82b6ea 4%,#7eb0e5 25%,#78a8dd 50%,#72a0d2 72%,#839dbc 97%)",
+"floor": "#7ea2cc",
+"sky": "#79aade",
+"top": "#79aade",
+"tone": "light"
+},
+"ubiquiti-unifi-switch": {
+"v": "7a235a",
+"wall": "linear-gradient(180deg,#8cbeee 4%,#85b4e5 25%,#789dc6 50%,#9a9a9d 72%,#a3968d 97%)",
+"floor": "#a89b93",
+"sky": "#6b94c2",
+"top": "#6b94c2",
+"tone": "light"
+},
+"v380-e27": {
+"v": "a8b8c4",
+"wall": "linear-gradient(180deg,#665642 4%,#685743 25%,#63533f 50%,#5d4f3c 72%,#3f372b 97%)",
+"floor": "#554837",
+"sky": "#645440",
+"top": "#645440",
+"tone": "dark"
+},
+"v380-pro-wifi-camera": {
+"v": "44724c",
+"wall": "linear-gradient(180deg,#53497a 4%,#504776 25%,#4c4370 50%,#483f6b 72%,#302c4f 97%)",
+"floor": "#413a63",
+"sky": "#4d4472",
+"top": "#4d4472",
+"tone": "dark"
+}
+}

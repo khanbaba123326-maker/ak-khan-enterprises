@@ -5,7 +5,7 @@ document.documentElement.className = 'js';
   const d = document, h = d.documentElement, P = /products\/([\w-]+)\.html/, slug = u => (P.exec(u) || [])[1], own = slug(location.pathname); let press;
   const box = i => i.closest('.card-pic,.again-p,.shelf-r a,.colour-g a'), seen = i => { const r = (box(i) || i).getBoundingClientRect(); return r.width > 20 && r.bottom > 70 && r.top < innerHeight - 20 && r.right > 20 && r.left < innerWidth - 20; };
   const tile = i => { const t = box(i); return t ? [t, i.getBoundingClientRect().width > 9 && i] : /cut\//.test(i.src) ? [0, i] : [i]; }; // a photo that has not come yet has no size
-  const page = () => { const s = d.querySelector('.ph'); return s && s.getBoundingClientRect().bottom > innerHeight * .4 && [s, d.querySelector('.ph.stage .ph-pic img')]; };
+  const page = () => { const s = d.querySelector('.ph'); return s && s.getBoundingClientRect().bottom > innerHeight * .4 && [s, d.querySelector('.ph.room .ph-room img')]; };
   const join = (v, x) => { if (!x) return; const n = f => x.forEach((e, k) => { if (e) e.style.viewTransitionName = f ? k ? 'ak-pic' : 'ak-tile' : ''; }), off = () => { n(0); h.classList.remove('went'); }; n(1); v.finished.then(off, off); };
   d.addEventListener('click', e => { const a = e.target.closest && e.target.closest('a[href*="products/"]'), i = a && a.querySelector('img'); press = i && [slug(a.href), i]; }, true);
   addEventListener('pageswap', e => {
@@ -15,7 +15,7 @@ document.documentElement.className = 'js';
   });
   addEventListener('pagereveal', e => {
     const v = e.viewTransition; let s = '', x, at = ''; try { s = sessionStorage.getItem('akFly'); at = sessionStorage.getItem('akAt') || ''; sessionStorage.removeItem('akFly'); } catch (_) { /* private window */ } if (!v || !s) return;
-    if (own === s) { x = page(); const i = x && x[1]; if (i && !i.complete) { i.style.background = `url(${i.src.replace('/cut/', '/cut/s/')}) center/contain no-repeat`; i.addEventListener('load', () => { i.style.background = ''; }, { once: true }); } h.classList.add('came'); }
+    if (own === s) { x = page(); const i = x && x[1]; if (i && !i.complete) {  } h.classList.add('came'); }
     else {
       // a list the browser had to load again starts at its top: go to where the visitor was, a moment before the browser does it itself
       const [f, y] = at.split(' '), t = (performance.getEntriesByType('navigation')[0] || {}).type; if (t === 'back_forward' && !scrollY && f === location.pathname) scrollTo({ top: +y, behavior: 'instant' });

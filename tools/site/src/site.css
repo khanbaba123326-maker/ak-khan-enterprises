@@ -48,7 +48,7 @@ body[data-tone=dark] .top:not(.solid):not(.open){color:#fff}
 .mega{position:absolute;inset:100% 0 auto;background:#fff;color:var(--ink);border-top:1px solid rgba(12,13,16,.08);box-shadow:0 34px 60px -30px rgba(8,12,24,.35);clip-path:inset(0 0 100% 0);visibility:hidden;transition:clip-path .5s var(--ease),visibility 0s .5s}
 .mega.on{clip-path:inset(0 0 -80px 0);visibility:visible;transition:clip-path .55s var(--ease),visibility 0s}
 .mg{display:none;grid-template-columns:minmax(0,1fr) 250px;gap:clamp(24px,4vw,64px);padding:30px var(--gut) 38px;max-width:1640px;margin:auto}.mg.on{display:grid}
-.mg-p{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}.mg-p a{display:grid;gap:12px;font-size:14.5px;font-weight:600;line-height:1.3}.mg-p a>span:first-child{aspect-ratio:1;border-radius:16px;background:var(--tile);display:grid;place-items:center;overflow:hidden}.mg-p img{width:74%;height:74%;object-fit:contain;transition:transform .6s var(--ease)}.mg-p a:hover img{transform:scale(1.09)}
+.mg-p{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}.mg-p a{display:grid;gap:12px;font-size:14.5px;font-weight:600;line-height:1.3}.mg-p a>span:first-child{aspect-ratio:1;border-radius:16px;background:var(--tile);display:grid;place-items:center;overflow:hidden}.mg-p img{width:100%;height:100%;object-fit:cover;object-position:50% 70%;transition:transform .6s var(--ease)}.mg-p a:hover img{transform:scale(1.09)}
 .mg-l{display:grid;align-content:start;gap:2px}.mg-l b{font-size:13px;color:var(--soft);font-weight:550;margin:0 0 6px}.mg-l b:not(:first-child){margin-top:18px}.mg-l a{padding:5px 0;font-size:15.5px;font-weight:550}.mg-l a:hover{text-decoration:underline;text-underline-offset:4px}
 .menu{position:fixed;inset:0;z-index:49;background:#fff;color:var(--ink);padding:calc(var(--top) + 10px) var(--gut) 28px;overflow:auto;overscroll-behavior:contain}
 .menu nav{display:flex;flex-direction:column;min-height:100%}.menu-big a{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);font-size:clamp(27px,8.2vw,40px);font-weight:700;font-stretch:114%;letter-spacing:-.03em;height:clamp(62px,9.6vh,84px)}.menu-big img{height:84%;width:104px;object-fit:contain}
@@ -176,10 +176,10 @@ html.lock{overflow:hidden}
 /* cards */
 .more{padding:clamp(80px,9vw,150px) 0}.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(26px,2.8vw,46px) clamp(12px,1.3vw,22px);padding-inline:var(--gut);max-width:1640px;margin:auto}
 .card[data-t]{color:var(--ink)}.card{display:flex;flex-direction:column;min-width:0}.card-a{display:block;flex:1}.card-pic{display:grid;place-items:center;aspect-ratio:1/1.04;border-radius:var(--r);background:var(--tile);overflow:hidden;margin-bottom:17px;position:relative}
-.card-pic img{width:auto;height:auto;max-width:76%;max-height:76%;object-fit:contain;transition:transform .7s var(--ease)}.card-a:hover .card-pic img{transform:scale(1.07) translateY(-1.5%)}
+.card-pic img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}.card-a:hover .card-pic img{transform:scale(1.045)}
 .card-by{font-size:14px;color:var(--soft);font-weight:550}.card h3{font-size:clamp(17px,1.4vw,22px);line-height:1.18;font-stretch:108%;letter-spacing:-.018em;margin-top:3px;overflow-wrap:anywhere}.card-a p{font-size:15px;line-height:1.42;color:var(--soft);margin-top:6px}
 .card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px}.price{font-weight:650}.add{width:44px;height:44px;border-radius:50%;background:var(--mist);display:grid;place-items:center;flex:none;transition:background .25s,color .25s}.add:hover,.add.on{background:var(--ink);color:#fff}
-.card.big{grid-column:span 2}.card.big .card-pic{aspect-ratio:2.09/1.04}.card.big .card-pic img{max-width:58%;max-height:84%}.card.big h3{font-size:clamp(21px,2vw,32px)}
+.card.big{grid-column:span 2}.card.big .card-pic{aspect-ratio:2.09/1.04}.card.big h3{font-size:clamp(21px,2vw,32px)}
 .cards.row{display:flex;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;gap:clamp(12px,1.3vw,20px)}.cards.row::-webkit-scrollbar{display:none}.cards.row .card{flex:0 0 clamp(210px,21vw,330px);scroll-snap-align:start;scroll-margin-left:var(--gut)}
 
 /* footer */
@@ -201,7 +201,7 @@ html.lock{overflow:hidden}
 /* the pressed photo flies into its page (src/first.js names the two parts) */
 .top{view-transition-name:ak-top}::view-transition-group(ak-top){z-index:9}
 ::view-transition-group(ak-tile),::view-transition-group(ak-pic){animation-duration:.56s;animation-timing-function:cubic-bezier(.3,.05,.1,1)}
-::view-transition-old(ak-tile),::view-transition-new(ak-tile),::view-transition-old(ak-pic),::view-transition-new(ak-pic){height:100%;width:100%;object-fit:contain;animation-duration:.26s}::view-transition-old(ak-tile),::view-transition-new(ak-tile){object-fit:cover}
+::view-transition-old(ak-tile),::view-transition-new(ak-tile),::view-transition-old(ak-pic),::view-transition-new(ak-pic){height:100%;width:100%;object-fit:cover;animation-duration:.26s}::view-transition-old(ak-tile),::view-transition-new(ak-tile){object-fit:cover}
 ::view-transition-image-pair(ak-tile){overflow:clip;border-radius:0}.came::view-transition-image-pair(ak-tile){animation:tile-in .56s cubic-bezier(.3,.05,.1,1) both}.went::view-transition-image-pair(ak-tile){animation:tile-out .56s cubic-bezier(.3,.05,.1,1) both}@keyframes tile-in{from{border-radius:22px}}@keyframes tile-out{to{border-radius:22px}}
 .js.came .ph-pic img{animation:none}
 
@@ -244,3 +244,16 @@ body .pswp{--pswp-bg:#f5f5f7;--pswp-placeholder-bg:#f5f5f7;--pswp-icon-color:#0c
 /* what is far below the screen is laid out only when the visitor comes near it */
 .more,.colour,.names,.steps,.ask,.foot{content-visibility:auto}.more{contain-intrinsic-size:auto 634px}.colour{contain-intrinsic-size:auto 1103px}.names{contain-intrinsic-size:auto 674px}.steps{contain-intrinsic-size:auto 441px}.ask{contain-intrinsic-size:auto 237px}.foot{contain-intrinsic-size:auto 1115px}@media (max-width:760px){.more{contain-intrinsic-size:auto 520px}.colour{contain-intrinsic-size:auto 1681px}.names{contain-intrinsic-size:auto 634px}.steps{contain-intrinsic-size:auto 750px}.ask{contain-intrinsic-size:auto 250px}.foot{contain-intrinsic-size:auto 1265px}}
 @media (min-width:1081px){.ph-name.f{font-size:min(clamp(40px,6.1vw,96px),calc(min(1000px,62vw,100vw - 2*var(--gut) - 345px)/var(--w)));line-height:.96}}
+
+/* the product in the shop's own studio: the picture fills the right side and its wall runs on under the words */
+.ph.room{background:var(--wall);grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto auto minmax(0,.62fr);gap:0}
+.ph-room{position:absolute;inset:0;z-index:-1;overflow:hidden}.ph-room picture{position:absolute;top:0;height:100%;aspect-ratio:16/9;left:69%;transform:translateX(-50%);-webkit-mask-image:linear-gradient(90deg,transparent,#000 24%);mask-image:linear-gradient(90deg,transparent,#000 24%)}
+.ph-room img{width:100%;height:100%;object-fit:cover;transform:scale(calc(1 + var(--p,0)*.08));transform-origin:50% 80%}
+.room .ph-copy{grid-row:2;max-width:min(40vw,640px)}.room .ph-buy{grid-row:3;justify-items:start;margin-top:clamp(22px,3.4vh,36px)}
+.room .ph-name,.room .ph-name.f{font-size:clamp(38px,4.7vw,78px);line-height:.98}.room .ph-name.l{font-size:clamp(32px,3.5vw,58px);line-height:1.02}.room .ph-name.xl{font-size:clamp(26px,2.6vw,42px);line-height:1.06}
+.js .ph-room img{animation:room-in 1.3s var(--ease) both}.js.came .ph-room img{animation:none}@keyframes room-in{from{opacity:0;scale:1.05}}
+@media (max-width:900px),(max-aspect-ratio:5/4){
+.ph.room{min-height:0;max-height:none;display:block;padding:var(--top) 0 26px;background:linear-gradient(180deg,var(--sky) 0,var(--sky) var(--top),var(--floor) calc(var(--top) + 60vw))}
+.ph-room{position:relative;inset:auto;z-index:0;aspect-ratio:1200/1248;max-height:78svh;width:100%}.ph-room picture{position:static;width:100%;transform:none;aspect-ratio:auto;-webkit-mask-image:linear-gradient(#000 86%,transparent);mask-image:linear-gradient(#000 86%,transparent)}
+.ph-room img{object-position:50% 60%}.room .ph-copy,.room .ph-buy{padding-inline:var(--gut);max-width:none}.room .ph-copy{padding-top:14px}.room .ph-buy{justify-items:stretch}
+.room .ph-name,.room .ph-name.f{font-size:clamp(36px,10.4vw,72px)}.room .ph-name.l{font-size:clamp(29px,8vw,60px)}.room .ph-name.xl{font-size:clamp(24px,6.4vw,46px)}}

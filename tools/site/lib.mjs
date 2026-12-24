@@ -2,7 +2,7 @@
 import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url'; import { theme, css } from './theme.mjs';
 export const HERE = path.dirname(fileURLToPath(import.meta.url)), ROOT = path.resolve(HERE, '../..'), SITE = 'https://akkhanenterprises.store/';
 const load = n => JSON.parse(fs.readFileSync(path.join(HERE, 'data', n + '.json'), 'utf8'));
-export const P = load('products'), L = load('lists'), T = load('pages'), C = load('colours'), COPY = load('copy'), SHOP = load('shop');
+export const P = load('products'), L = load('lists'), T = load('pages'), C = load('colours'), COPY = load('copy'), SHOP = load('shop'), STUDIO = load('studio'); // STUDIO: colours read from each product's studio picture (tools/site/studio)
 export const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 export const num = s => parseFloat(String(s).replace(/,/g, '').replace(/^[^\d.]*/, '')) || 0;
 export const tidy = s => esc(s).replace(/(\d) (g|km|m|mm|min|W|GB|TB|hours|inch|MP|dB|ms|Hz|channels)\b/g, '$1&nbsp;$2').replace(/&lt;(\d)/g, '&lt;$1');

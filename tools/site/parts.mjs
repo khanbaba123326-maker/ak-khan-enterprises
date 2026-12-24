@@ -1,11 +1,14 @@
 // The pieces every page shares: head, header, footer, cards, product line-ups.
-import { P, L, C, TH, I, CATS, BRANDS, SITE, SHOP, METRIC, LADDER, GROUP, esc, tidy, codes, num, kind, ghost, nameOf, cutS, cut, stage, tone, brandSlug, waAsk, fact } from './lib.mjs';
+import { P, L, C, STUDIO, TH, I, CATS, BRANDS, SITE, SHOP, METRIC, LADDER, GROUP, esc, tidy, codes, num, kind, ghost, nameOf, cutS, cut, stage, tone, brandSlug, waAsk, fact } from './lib.mjs';
 export const V = process.env.AK_V || '1';
 const LOGO = '<svg class="ak" viewBox="0 0 244 200" fill="currentColor" aria-hidden="true"><path d="M122 2l3 3 32 52 4 7-.5 1.5L83 65l38.500-62.500zM169 80l3 2 12 20-8 11-16 27 34 54 1.500 4.500h-26l-23-37-3.500 3.500-20.500 33.500-74.500-.5 57-92-.5-2.500h-44l-.5-1.500L73.500 81.500 147 82l-58 93 .5 1.500h20l59-96zM193 118h1l7 11 41.500 69.500h-26L214 196l-34-56 7-13 6-8zM49 120l26.500-.5.5 1.500-37 59-10 18-26.500.5L2 197l47-76z"/></svg>';
 export const logo = LOGO;
 export const words = s => esc(s).split(' ').map((w, i) => `<span style="--i:${i}">${w}</span>`).join(' ');
 export const img = (R, src, w, h, alt = '', x = 'loading="lazy" decoding="async"') => `<img src="${R}${src}" width="${w}" height="${h}" alt="${esc(alt)}" ${x}>`;
-export const cutImg = (R, s, alt = '', x, small = true) => { const c = C[s] || { w: 900, h: 900 }, k = small ? Math.min(1, 460 / Math.max(c.w, c.h)) : 1; return img(R, small ? cutS(s) : cut(s), Math.round(c.w * k), Math.round(c.h * k), alt, x); };
+export const cutImg = (R, s, alt = '', x, small = true) => { const c = C[s] || { w: 900, h: 900 }, k = small ? Math.min(1, 640 / Math.max(c.w, c.h)) : 1; return img(R, small ? cutS(s) : cut(s), Math.round(c.w * k), Math.round(c.h * k), alt, x); };
+
+// the product in AK Khan's own studio. sq: upright tile (1200x1248), w: wide (2400x1350); each with a lighter copy
+export const studio = (R, s, wide, sizes, alt = '', x = 'loading="lazy" decoding="async"') => { const d = `${R}assets/studio/`, v = '?v=' + STUDIO[s].v; return `<img src="${d}${wide ? 'w/' : ''}${s}.webp${v}" srcset="${wide ? `${d}wm/${s}.webp${v} 1200w, ${d}w/${s}.webp${v} 2400w` : `${d}s/${s}.webp${v} 640w, ${d}${s}.webp${v} 1200w`}" sizes="${sizes}" width="${wide ? 2400 : 1200}" height="${wide ? 1350 : 1248}" alt="${esc(alt)}" ${x}>`; };
 
 export function head(o) {
   const R = o.R, u = SITE + (o.path === 'index.html' ? '' : o.path);
@@ -70,7 +73,7 @@ ${plain ? '' : `<div class="foot-cta"><h2>See it in the shop.</h2><p>Faiz Muhamm
 
 export function card(R, s, x = '') {
   const p = P[s], n = nameOf(p);
-  return `<article class="card${x}" data-t="${tone(s)}" style="--tile:${TH[s].tile};--ac:${TH[s].ac}" data-slug="${s}" data-brand="${esc(p.brand)}" data-price="${num(p.price)}" data-name="${esc(p.name.toLowerCase())}" data-tags="${tags(p).join(' ')}"><a class="card-a" href="${R}products/${s}.html"><span class="card-pic">${cutImg(R, s)}</span><span class="card-by">${esc(p.brand)}</span><h3>${codes(n)}</h3><p>${tidy(p.tag)}</p></a><div class="card-foot"><p class="price">${esc(p.price)}</p><button type="button" class="add" data-add="${s}" aria-label="Add ${esc(p.short)} to your order">${I.plus}</button></div></article>`;
+  return `<article class="card${x}" data-t="${tone(s)}" style="--tile:${TH[s].tile};--ac:${TH[s].ac}" data-slug="${s}" data-brand="${esc(p.brand)}" data-price="${num(p.price)}" data-name="${esc(p.name.toLowerCase())}" data-tags="${tags(p).join(' ')}"><a class="card-a" href="${R}products/${s}.html"><span class="card-pic">${/ big/.test(x) ? `<img src="${R}assets/studio/b/${s}.webp?v=${STUDIO[s].v}" width="1480" height="708" alt="" loading="lazy" decoding="async">` : studio(R, s, 0, '(max-width:760px) 46vw, (max-width:1080px) 31vw, 24vw')}</span><span class="card-by">${esc(p.brand)}</span><h3>${codes(n)}</h3><p>${tidy(p.tag)}</p></a><div class="card-foot"><p class="price">${esc(p.price)}</p><button type="button" class="add" data-add="${s}" aria-label="Add ${esc(p.short)} to your order">${I.plus}</button></div></article>`;
 }
 
 // real products standing on bars whose height is the real number
