@@ -14,8 +14,7 @@ export const visitors = () => `<!DOCTYPE html>
 <meta name="description" content="The owner’s own page of AK Khan Enterprises.">
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme:light)">
-<meta name="theme-color" content="#0b0b0b" media="(prefers-color-scheme:dark)">
+<meta name="theme-color" content="#0d1520">
 <link rel="preload" href="assets/fonts/poppins-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">

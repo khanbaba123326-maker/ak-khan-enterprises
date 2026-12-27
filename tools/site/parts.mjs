@@ -22,7 +22,7 @@ export const MAP = 'https://www.google.com/maps/search/?api=1&query=' + encodeUR
 export const ADDR = 'Faiz Muhammad Street, Liaqat Bazar, Quetta';
 
 const FLY = `(()=>{const S=u=>(/products\\/([a-z0-9-]+)\\.html/.exec(u||'')||[])[1],D=document,pic=s=>{if(D.body&&D.body.dataset.s===s)return scrollY<innerHeight*.7&&D.querySelector('.s1-p img');for(const i of D.querySelectorAll('img[src$="/t/'+s+'.webp"]')){const r=i.getBoundingClientRect();if(r.width>70&&r.bottom>40&&r.top<innerHeight-40&&r.right>20&&r.left<innerWidth-20)return i}},go=(e,s)=>{const t=e.viewTransition,i=t&&s&&pic(s);if(i){const o=i.style.cssText,w=i.offsetWidth,h=i.offsetHeight,q=i.naturalWidth/i.naturalHeight;if(q&&!i.closest('.s1-p')){const W=Math.min(w,h*q),H=W/q;i.style.cssText='left:'+(i.offsetLeft+(w-W)/2)+'px;top:'+(i.offsetTop+h-H)+'px;width:'+W+'px;height:'+H+'px;animation:none'}i.style.viewTransitionName='ak-p';t.finished.finally(()=>{i.style.cssText=o})}};addEventListener('pageswap',e=>{const a=e.activation;go(e,S(a&&a.entry&&a.entry.url)||S(location.href))});addEventListener('pagereveal',e=>{const a=self.navigation&&navigation.activation,h=S(location.href);if(e.viewTransition&&h)D.documentElement.classList.add('vt');go(e,h||S(a&&a.from&&a.from.url))})})()`;
-export const head = ({ r = '', title, desc, url, img, ld = [], css = [], pre = '', robots = '', tc = '#140f28' }) => `<!DOCTYPE html>
+export const head = ({ r = '', title, desc, url, img, ld = [], css = [], pre = '', robots = '', tc = '#0a1119' }) => `<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -50,16 +50,17 @@ export const top = (r = '', cur = '') => `<a class="skip" href="#main">Skip to t
 <div class="shade" id="shade"></div>`;
 
 export const foot = (r = '') => `<footer class="ft on-dark">
-<div class="fs" aria-hidden="true"><picture><source media="(max-width:760px)" srcset="${r}img/h/pg-foot-m.webp"><img src="${r}img/h/pg-foot.webp" width="2400" height="1040" alt="" loading="lazy" decoding="async"></picture>${logo('f1')}${logo('f2')}</div>
-<div class="w ft-t"><div><h2>Visit the shop</h2><p>Liaqat Bazar, Quetta. Send a message first and we check the price and the stock for you.</p><div class="bt"><a class="b v" href="${MAP}" target="_blank" rel="noopener">${I.pin}Open the map</a><a class="b g" href="${wa(HELLO)}" target="_blank" rel="noopener">${I.wa}WhatsApp</a></div></div>
+<div class="fs" aria-hidden="true"></div>
+<div class="fb"><div class="w ft-t"><div><h2>Visit the shop</h2><p>Liaqat Bazar, Quetta. Send a message first and we check the price and the stock for you.</p><div class="bt"><a class="b v" href="${MAP}" target="_blank" rel="noopener">${I.pin}Open the map</a><a class="b g" href="${wa(HELLO)}" target="_blank" rel="noopener">${I.wa}WhatsApp</a></div></div>
 <dl><div><dt>Address</dt><dd>${ADDR}</dd></div><div><dt>WhatsApp</dt><dd><a href="${wa(HELLO)}" target="_blank" rel="noopener">0306-7000682</a></dd></div><div><dt>Phone</dt><dd><a href="tel:+92812502777">081-2502777</a></dd></div><div><dt>Email</dt><dd><a href="mailto:akkhanenterprises682@gmail.com">akkhanenterprises682<wbr>@gmail.com</a></dd></div></dl></div>
 <div class="w ft-l"><div><h3>Shop</h3>${CATS.slice(0, 6).map(c => `<a href="${r}categories/${c.k}.html">${c.n}</a>`).join('')}</div><div><h3>More</h3>${CATS.slice(6).map(c => `<a href="${r}categories/${c.k}.html">${c.n}</a>`).join('')}<a href="${r}brands/">All brands</a></div><div><h3>Help</h3><a href="${r}order.html">Your order</a><a href="${r}support.html">How to order</a><a href="${r}faq.html">Questions</a><a href="${r}compare.html">Compare</a></div><div><h3>About</h3><a href="${r}about.html">The shop</a><a href="${r}contact.html">Contact</a><a href="${r}terms.html">Terms</a><a href="${r}privacy.html">Privacy</a></div></div>
-<div class="w ft-b"><span>© 2026 AK Khan Enterprises, Quetta</span><span class="soc">${SOC.map(([n, u, i]) => `<a href="${u}" target="_blank" rel="noopener" aria-label="${n}">${I[i]}</a>`).join('')}</span></div>
+<div class="w ft-b"><span>© 2026 AK Khan Enterprises, Quetta</span><span class="soc">${SOC.map(([n, u, i]) => `<a href="${u}" target="_blank" rel="noopener" aria-label="${n}">${I[i]}</a>`).join('')}</span></div></div>
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"><span></span><a href="${r}order.html">See order</a></div>`;
 
 export const page = (o, body) => `${head(o)}
 <body data-r="${o.r || ''}"${o.cls ? ` class="${o.cls}"` : ''}${o.data || ''}>
+<div class="vl" aria-hidden="true"><i></i><b>${logo('f1')}${logo('f2')}</b></div>
 ${top(o.r, o.cur)}
 <main id="main">
 ${body}
