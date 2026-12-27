@@ -83,50 +83,39 @@
  ],
  "sky": [
   {
-   "s": "dji-inspire-3",
+   "s": "dji-mavic-4-pro",
    "b": "DJI",
-   "n": "Inspire 3",
+   "n": "Mavic 4 Pro",
    "h": 0,
-   "g": 0,
    "z": 1,
-   "r": 2.407
-  },
-  {
-   "s": "dji-ronin-4d",
-   "b": "DJI",
-   "n": "Ronin 4D",
-   "h": 0,
-   "g": 0,
-   "z": 1,
-   "r": 1.173
-  },
-  {
-   "s": "dji-matrice-400",
-   "b": "DJI",
-   "n": "Matrice 400",
-   "h": 0,
-   "g": 0,
-   "z": 1,
-   "r": 1.953
+   "r": 2.198,
+   "w": [
+    [
+     "dji-avata-360",
+     2.486,
+     -1.35,
+     0.8,
+     4.4,
+     0.86
+    ],
+    [
+     "dji-mini-5-pro",
+     1.799,
+     1.55,
+     0.92,
+     5.6,
+     0.86
+    ]
+   ]
   },
   {
    "s": "samsung-neo-qled-qn900f",
    "b": "Samsung",
    "n": "Neo QLED 8K",
    "h": 1,
-   "g": 1,
    "z": 1,
    "r": 1.626,
-   "e": 1
-  },
-  {
-   "s": "samsung-oled-s90f",
-   "b": "Samsung",
-   "n": "OLED S90F",
-   "h": 1,
    "g": 1,
-   "z": 1,
-   "r": 1.564,
    "e": 1
   },
   {
@@ -134,81 +123,67 @@
    "b": "Audionic",
    "n": "Trance T400",
    "h": 1,
-   "g": 1.3,
    "z": 1.1,
-   "r": 0.545
+   "r": 0.545,
+   "g": 1.3
   },
   {
    "s": "trance-move-speaker",
    "b": "Audionic",
    "n": "Trance Move",
    "h": 1,
-   "g": 1.5,
    "z": 0.94,
-   "r": 1.74
+   "r": 1.74,
+   "g": 1.5
   },
   {
    "s": "trance-infinity-headphones",
    "b": "Audionic",
    "n": "Trance Infinity",
    "h": 1,
-   "g": 1.5,
    "z": 0.94,
-   "r": 0.649
+   "r": 0.649,
+   "g": 1.5
   },
   {
-   "s": "dji-rs-5",
+   "s": "osmo-pocket-4",
    "b": "DJI",
-   "n": "RS 5",
+   "n": "Osmo Pocket 4",
    "h": 2,
-   "g": 0,
    "z": 1.12,
-   "r": 0.563
+   "r": 0.27
   },
   {
-   "s": "osmo-360",
-   "b": "DJI",
-   "n": "Osmo 360",
+   "s": "dany-boss-pro",
+   "b": "Dany",
+   "n": "Boss Pro",
    "h": 2,
-   "g": 0,
-   "z": 0.9,
-   "r": 0.752
+   "z": 1,
+   "r": 0.866
+  },
+  {
+   "s": "dji-avata-360",
+   "b": "DJI",
+   "n": "Avata 360",
+   "h": 3,
+   "z": 1,
+   "r": 2.486
   },
   {
    "s": "ezviz-hb8-pro-kit",
    "b": "EZVIZ",
    "n": "HB8 Pro Solar",
    "h": 3,
-   "g": 0,
    "z": 0.8,
    "r": 1.362
-  },
-  {
-   "s": "dji-mavic-4-pro",
-   "b": "DJI",
-   "n": "Mavic 4 Pro",
-   "h": 3,
-   "g": 0,
-   "z": 1,
-   "r": 2.198
   },
   {
    "s": "dji-air-3s",
    "b": "DJI",
    "n": "Air 3S",
    "h": 3,
-   "g": 0,
    "z": 1,
    "r": 2.299
-  },
-  {
-   "s": "dji-mini-5-pro",
-   "b": "DJI",
-   "n": "Mini 5 Pro",
-   "h": 3,
-   "g": 0,
-   "z": 0.94,
-   "r": 1.799
   }
  ],
  "film": [

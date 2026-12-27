@@ -7,7 +7,7 @@ D.addEventListener('click', e => { const b = e.target.closest('.add'); if (!b) r
 
 // ---------- top line and wide menu ----------
 const hd = $('#hd'), mega = $('#mega'), shade = $('#shade'), links = $$('.nav [data-m]'); let mt, ready;
-const hx = $('.hx'), lift = () => { hd.classList.toggle('on', scrollY > 40); if (hx) hd.classList.toggle('sea', hx.getBoundingClientRect().bottom > 66); }; addEventListener('scroll', lift, { passive: true }); lift();
+const home = B.classList.contains('hm'); let y0 = 0; const lift = () => { const y = scrollY; hd.classList.toggle('on', y > 40); if (!home && Math.abs(y - y0) > 6) { B.classList.toggle('free', hd.classList.toggle('up', y > y0 && y > 160 && !hd.classList.contains('open'))); y0 = y; } }; addEventListener('scroll', lift, { passive: true }); lift();
 const load = () => ready ||= fetch(`${R}assets/menu.html?v=${B.dataset.v || ''}`).then(r => r.text()).then(t => { mega.innerHTML = t.replaceAll('{r}', R); });
 const shut = () => { clearTimeout(mt); hd.classList.remove('open'); shade.classList.remove('on'); links.forEach(a => a.removeAttribute('aria-expanded')); };
 function show(k) { clearTimeout(mt); mt = setTimeout(() => load().then(() => { const m = $(`[data-k="${k}"]`, mega); if (!m) return shut(); $$('.m', mega).forEach(x => x.classList.toggle('on', x === m)); links.forEach(a => a.setAttribute('aria-expanded', a.dataset.m === k)); hd.classList.add('open'); shade.classList.add('on'); }).catch(() => { /* the links still work */ }), hd.classList.contains('open') ? 60 : 130); }

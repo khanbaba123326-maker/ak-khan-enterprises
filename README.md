@@ -15,7 +15,11 @@ Every page is written by a small builder. Do not edit the `.html` files by hand:
 | Old addresses that must keep working | `tools/site/data/moved.json` |
 | How pages look | `tools/site/src/*.css`, `tools/site/pages.mjs`, `tools/site/product.mjs`, `tools/site/parts.mjs` |
 
-Pictures: `img/s` cards, `img/p` product pages, `img/t` small choosers, `img/h` big photos. Every picture carries the complete AK Khan logo in the top left corner. `python tools/pictures/add.py` makes them for a new product.
+The look: every page opens over a mirror lake under a real sky (four hours of the day; the sky photographs are CC0, from Poly Haven). `tools/site/src/lake.js` draws it, `sky.js` is the flight on the home page, `one.js` the top of a product page. `data/look.json` says how each product stands there, `data/spec.json` holds the makers' long tables in groups. Visitors who save data, ask for less movement or have an old browser get still pictures instead.
+
+A new product: put it in `catalog.json`, make its pictures with `tools/pictures/add.py`, then its cut-out with `python tools/pictures/sky.py <slug> <photo>`, and build.
+
+Pictures: `img/o` cut-outs for the lake, `img/k` the flight on the home page, `img/s` cards, `img/p` product pages, `img/h` big photos. Every picture carries the complete AK Khan logo in the top left corner. `python tools/pictures/add.py` makes them for a new product.
 
 Rules of the shop: real products and the makers' own photos only, no invented reviews, stock or warranty; prices are the official rate in Pakistan plus the shop's share; orders go through WhatsApp only.
 

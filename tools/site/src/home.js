@@ -12,7 +12,7 @@ D.addEventListener('click', e => { const a = e.target.closest('a[href^="#"]'), t
 const root = $('#sky'), big = $('.sk-h svg'), flight = sky(root, { small, fine }), logo = $('.hd .logo svg'), top = $('.gl');
 Promise.race([flight.ready || 0, new Promise(r => setTimeout(r, 4000))]).then(() => flight.go());
 let from, to; const spots = () => { big.style.transform = ''; const a = big.getBoundingClientRect(), b = logo.getBoundingClientRect(), y = calm ? 0 : scrollY; from = { x: a.left, y: a.top + (root.getBoundingClientRect().top < 0 ? 0 : y), w: a.width }; to = { x: b.left, y: b.top, w: b.width }; };
-const shift = () => { const k = Math.min(1, Math.max(0, scrollY / (innerHeight * .42))), e = k * k * (3 - 2 * k), s = 1 + (to.w / from.w - 1) * e; big.style.transform = `translate(${(to.x - from.x) * e}px,${(to.y - from.y) * e}px) scale(${s})`; const end = k >= 1; hd.classList.toggle('bare', !end); big.style.visibility = end ? 'hidden' : ''; hd.classList.toggle('sea', top.getBoundingClientRect().bottom > 64); root.classList.toggle('off', scrollY > 30); };
+const shift = () => { const k = Math.min(1, Math.max(0, scrollY / (innerHeight * .42))), e = k * k * (3 - 2 * k), s = 1 + (to.w / from.w - 1) * e; big.style.transform = `translate(${(to.x - from.x) * e}px,${(to.y - from.y) * e}px) scale(${s})`; const end = k >= 1; hd.classList.toggle('bare', !end); big.style.visibility = end ? 'hidden' : ''; { const g = top.getBoundingClientRect(); hd.classList.toggle('sea', g.bottom > 64); hd.classList.toggle('ink', g.top < 60); } root.classList.toggle('off', scrollY > 30); };
 spots(); shift(); addEventListener('scroll', shift, { passive: true }); addEventListener('resize', () => { spots(); shift(); }); D.fonts?.ready.then(() => { spots(); shift(); });
 
 // ---------- the film, with the name of what is seen ----------
@@ -20,6 +20,8 @@ const film = $('.rl video'), tag = $('.rl-n'), cuts = JSON.parse(tag.dataset.t |
 if (!thrift) { new IntersectionObserver(([e], o) => { if (!e.isIntersecting) return; o.disconnect(); film.src = small ? film.dataset.m : film.dataset.src; film.load(); }, { rootMargin: '1800px' }).observe(film); film.addEventListener('playing', () => film.classList.add('on'), { once: true }); new IntersectionObserver(([e]) => { if (e.isIntersecting) film.play().catch(() => {}); else film.pause(); }, { threshold: .2 }).observe(film);
   const name = () => { const t = film.currentTime; let k = 0; while (k + 1 < cuts.length && cuts[k + 1][0] <= t + .04) k++; if (k !== cur && cuts[k]) { const same = cuts[k][2] === cuts[cur]?.[2]; cur = k; tag.href = `products/${cuts[k][1]}.html`; if (!same) { const i = $('i', tag); i.textContent = cuts[k][2]; if (!calm) gsap.fromTo(i, { yPercent: 112 }, { yPercent: 0, duration: .55, ease: 'expo.out' }); } } if (!film.paused) requestAnimationFrame(name); }; film.addEventListener('play', () => requestAnimationFrame(name)); }
 if (!calm) gsap.fromTo('.rl-s', { clipPath: small ? 'inset(0% 5% 0% 5% round 34px)' : 'inset(0% 9% 0% 9% round 44px)' }, { clipPath: 'inset(0% 0% 0% 0% round 0px)', ease: 'none', scrollTrigger: { trigger: '.rl', start: 'top 85%', end: 'top top', scrub: true } });
+
+if (!calm) gsap.to('.rl .w', { autoAlpha: 0, ease: 'none', scrollTrigger: { trigger: '.rl', start: 'bottom 62%', end: 'bottom 30%', scrub: true } });
 
 // ---------- big words rise ----------
 const words = e => { const t = e.textContent; e.setAttribute('aria-label', t); e.innerHTML = t.split(' ').map(w => `<span class="wm0" aria-hidden="true"><i>${w}</i></span>`).join(' '); return $$('.wm0>i', e); };
@@ -31,5 +33,4 @@ const row = $('.gl-r'); if (fine && !calm && innerWidth > 1000) { row.style.over
 // ---------- kinds of products ----------
 const tb = $$('.tabs button'), pn = $$('.pn'); const show = i => { tb.forEach((b, k) => { b.setAttribute('aria-selected', k === i); b.tabIndex = k === i ? 0 : -1; }); pn.forEach((p, k) => { p.hidden = k !== i; }); if (!calm) gsap.fromTo($$('.c', pn[i]).slice(0, 6), { autoAlpha: 0, y: 34 }, { autoAlpha: 1, y: 0, duration: .75, ease: 'power3.out', stagger: .055, clearProps: 'all' }); ScrollTrigger.refresh(); };
 tb.forEach((b, i) => { b.onclick = () => show(i); b.onkeydown = e => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (d) { const k = (i + d + tb.length) % tb.length; show(k); tb[k].focus(); } }; });
-if (!calm) $$('.nm b').forEach(b => { const to = +b.dataset.n, o = { v: 0 }; gsap.to(o, { v: to, duration: 1.7, ease: 'power3.out', scrollTrigger: { trigger: b, start: 'top 88%', once: true }, onUpdate: () => { b.textContent = Math.round(o.v).toLocaleString('en-US'); } }); });
 rails(); addEventListener('load', () => ScrollTrigger.refresh()); D.fonts?.ready.then(() => ScrollTrigger.refresh());

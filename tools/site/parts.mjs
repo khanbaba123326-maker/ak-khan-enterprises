@@ -1,5 +1,6 @@
 // The pieces every page shares: head, top, menu, card, foot.
 import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
+import { called } from './src/name.js'; export { called };
 const HERE = path.dirname(fileURLToPath(import.meta.url)), J = f => JSON.parse(fs.readFileSync(path.join(HERE, 'data', f), 'utf8'));
 export const SITE = 'https://akkhanenterprises.store/', V = process.env.AK_V || '1', SHOP = J('shop.json'), SI = J('icons.json');
 export const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -20,7 +21,7 @@ export const SOC = [['Instagram', 'https://www.instagram.com/akkhanenterprises',
 export const MAP = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('AK Khan Enterprises, Faiz Muhammad Street, Liaqat Bazar, Quetta');
 export const ADDR = 'Faiz Muhammad Street, Liaqat Bazar, Quetta';
 
-export const head = ({ r = '', title, desc, url, img, ld = [], css = [], pre = '', robots = '' }) => `<!DOCTYPE html>
+export const head = ({ r = '', title, desc, url, img, ld = [], css = [], pre = '', robots = '', tc = '#ffffff' }) => `<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -30,7 +31,7 @@ export const head = ({ r = '', title, desc, url, img, ld = [], css = [], pre = '
 ${robots ? `<meta name="robots" content="${robots}">\n` : ''}<link rel="canonical" href="${SITE + url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="AK Khan Enterprises"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${SITE + url}"><meta property="og:image" content="${SITE + (img || 'img/share.jpg')}"><meta name="twitter:card" content="summary_large_image">
 <meta name="google-site-verification" content="yx3JWJilZ__oYQ__L0v5CNOgbSPTKCCUnkHxTWdK4MA">
-<meta name="theme-color" content="#0b0b0c">
+<meta name="theme-color" content="${tc}">
 <link rel="icon" href="${r}assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="${r}apple-touch-icon.png">
 <link rel="preload" href="${r}assets/fonts/poppins-500.woff2" as="font" type="font/woff2" crossorigin>
 ${pre}<link rel="stylesheet" href="${r}assets/ak.css?v=${V}">${css.map(c => `<link rel="stylesheet" href="${r}assets/${c}?v=${V}">`).join('')}
@@ -39,7 +40,6 @@ ${ld.map(o => `<script type="application/ld+json">${JSON.stringify(o).replace(/<
 </head>`;
 
 export const top = (r = '', cur = '') => `<a class="skip" href="#main">Skip to the content</a>
-<div class="bar on-dark"><div class="w"><span class="a1"><a href="${MAP}" target="_blank" rel="noopener">${ADDR}</a></span><span><a href="${wa(HELLO)}" target="_blank" rel="noopener">Order on WhatsApp 0306-7000682</a><a class="a1" href="tel:+92812502777">081-2502777</a></span></div></div>
 <header class="hd" id="hd"><div class="w">
 <a class="logo" href="${r || './'}" aria-label="AK Khan Enterprises, home">${logo()}</a>
 <nav class="nav" aria-label="Main">${CATS.filter(c => c.nav).map(c => `<a href="${r}categories/${c.k}.html" data-m="${c.k}"${cur === c.k ? ' aria-current="page"' : ''}>${c.nav}</a>`).join('')}<a href="${r}brands/" data-m="brands"${cur === 'brands' ? ' aria-current="page"' : ''}>Brands</a></nav>
@@ -50,9 +50,9 @@ export const top = (r = '', cur = '') => `<a class="skip" href="#main">Skip to t
 export const foot = (r = '') => `<footer class="ft on-dark">
 <div class="fs" aria-hidden="true"><picture><source media="(max-width:760px)" srcset="${r}img/h/pg-foot-m.webp"><img src="${r}img/h/pg-foot.webp" width="2400" height="1040" alt="" loading="lazy" decoding="async"></picture>${logo('f1')}${logo('f2')}</div>
 <div class="w ft-t"><div><h2>Visit the shop</h2><p>Liaqat Bazar, Quetta. Send a message first and we check the price and the stock for you.</p><div class="bt"><a class="b v" href="${MAP}" target="_blank" rel="noopener">${I.pin}Open the map</a><a class="b g" href="${wa(HELLO)}" target="_blank" rel="noopener">${I.wa}WhatsApp</a></div></div>
-<dl><div><dt>Address</dt><dd>${ADDR}</dd></div><div><dt>WhatsApp</dt><dd><a href="${wa(HELLO)}" target="_blank" rel="noopener">0306-7000682</a></dd></div><div><dt>Phone</dt><dd><a href="tel:+92812502777">081-2502777</a></dd></div><div><dt>Email</dt><dd><a href="mailto:akkhanenterprises682@gmail.com">akkhanenterprises682@gmail.com</a></dd></div></dl></div>
+<dl><div><dt>Address</dt><dd>${ADDR}</dd></div><div><dt>WhatsApp</dt><dd><a href="${wa(HELLO)}" target="_blank" rel="noopener">0306-7000682</a></dd></div><div><dt>Phone</dt><dd><a href="tel:+92812502777">081-2502777</a></dd></div><div><dt>Email</dt><dd><a href="mailto:akkhanenterprises682@gmail.com">akkhanenterprises682<wbr>@gmail.com</a></dd></div></dl></div>
 <div class="w ft-l"><div><h3>Shop</h3>${CATS.slice(0, 6).map(c => `<a href="${r}categories/${c.k}.html">${c.n}</a>`).join('')}</div><div><h3>More</h3>${CATS.slice(6).map(c => `<a href="${r}categories/${c.k}.html">${c.n}</a>`).join('')}<a href="${r}brands/">All brands</a></div><div><h3>Help</h3><a href="${r}order.html">Your order</a><a href="${r}support.html">How to order</a><a href="${r}faq.html">Questions</a><a href="${r}compare.html">Compare</a></div><div><h3>About</h3><a href="${r}about.html">The shop</a><a href="${r}contact.html">Contact</a><a href="${r}terms.html">Terms</a><a href="${r}privacy.html">Privacy</a></div></div>
-<div class="w ft-b">${logo()}<span>© 2026 AK Khan Enterprises, Quetta</span><span class="soc">${SOC.map(([n, u, i]) => `<a href="${u}" target="_blank" rel="noopener" aria-label="${n}">${I[i]}</a>`).join('')}</span></div>
+<div class="w ft-b"><span>© 2026 AK Khan Enterprises, Quetta</span><span class="soc">${SOC.map(([n, u, i]) => `<a href="${u}" target="_blank" rel="noopener" aria-label="${n}">${I[i]}</a>`).join('')}</span></div>
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"><span></span><a href="${r}order.html">See order</a></div>`;
 
@@ -68,7 +68,7 @@ ${foot(o.r)}
 `;
 
 export const price = p => p.p ? `<span class="c-p">${p.v ? '<small>From</small> ' : ''}${rs(p.p)}</span>` : `<span class="c-p ask">${I.wa}Ask for the price</span>`;
-export const card = (p, r = '', eager = false) => `<article class="c c-w"><a class="c-i" href="${r}products/${p.s}.html" tabindex="-1" aria-hidden="true"><img src="${r}img/s/${p.s}.webp" width="480" height="480" alt=""${eager ? '' : ' loading="lazy"'} decoding="async"></a><button class="add" type="button" data-add="${p.s}" aria-label="Add ${esc(p.n)} to your order"><span class="pl2">${I.plus}</span><span class="ok">${I.ok}</span></button><span class="c-b">${brand(p.b).n}</span><h3 class="c-n"><a href="${r}products/${p.s}.html">${esc(p.sn)}</a></h3><span class="c-t">${esc(p.t)}</span>${price(p)}</article>`;
+export const card = (p, r = '', eager = false) => `<article class="c c-w"><a class="c-i" href="${r}products/${p.s}.html" tabindex="-1" aria-hidden="true"><img src="${r}img/s/${p.s}.webp" width="480" height="480" alt=""${eager ? '' : ' loading="lazy"'} decoding="async"></a><button class="add" type="button" data-add="${p.s}" aria-label="Add ${esc(p.n)} to your order"><span class="pl2">${I.plus}</span><span class="ok">${I.ok}</span></button><span class="c-b">${brand(p.b).n}</span><h3 class="c-n"><a href="${r}products/${p.s}.html">${esc(called(p.sn, p.t).h)}</a></h3><span class="c-t">${esc(called(p.sn, p.t).c || p.t)}</span>${price(p)}</article>`;
 export const rail = (id, title, sub, list, r = '', url = '') => `<section class="sec" aria-labelledby="${id}"><div class="w sh"><h2 id="${id}">${title}${sub ? ` <span>${sub}</span>` : ''}</h2>${url ? `<a class="lk" href="${r + url}">See all</a>` : ''}<div class="ar" data-ar="${id}-r"><button type="button" aria-label="Back">${I.l}</button><button type="button" aria-label="Next">${I.r}</button></div></div><div class="rail" id="${id}-r" tabindex="0" role="group" aria-label="${esc(title)}">${list.map(p => card(p, r)).join('')}</div></section>`;
 export const crumbs = (r, L) => `<nav class="cr" aria-label="You are here"><ol>${L.map(([n, u], i) => `<li>${u ? `<a href="${r}${u}">${n}</a>` : `<span aria-current="page">${n}</span>`}</li>`).join('')}</ol></nav>`;
 export const ldCrumbs = L => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: L.map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n.replace(/&amp;/g, '&'), item: SITE + (u ?? '') })) });

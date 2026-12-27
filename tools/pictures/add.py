@@ -11,6 +11,6 @@ ROOT=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..
 slug,files=sys.argv[1],sys.argv[2:]; kinds=[]
 for i,f in enumerate(files,1):
     p=f.startswith('*'); im=Image.open(f.lstrip('*')); im.load(); im=im if im.mode in('RGB','RGBA') else im.convert('RGBA'); make=scene if p else product; kinds.append('p' if p else 'w')
-    big=make(im,1100,.23); big.save(f'{ROOT}/p/{slug}-{i}.webp','WEBP',quality=80,method=4); big.resize((140,140),Image.LANCZOS).save(f'{ROOT}/t/{slug}-{i}.webp','WEBP',quality=72)
+    big=make(im,1100,.23); big.save(f'{ROOT}/p/{slug}-{i}.webp','WEBP',quality=80,method=4)
     if i==1: make(im,480,.34).save(f'{ROOT}/s/{slug}.webp','WEBP',quality=82)
 print(slug,'"im":',len(files),'"k":',kinds)
