@@ -1,0 +1,194 @@
+[
+ {
+  "k": "drones",
+  "n": "Drones",
+  "nav": "Drones",
+  "p": "From one that fits in your palm to one that sprays a field.",
+  "d": "DJI camera drones, FPV drones and farm drones.",
+  "g": [
+   "Camera drones",
+   "FPV and fun",
+   "Remotes and goggles",
+   "Professional",
+   "Farming",
+   "Payloads"
+  ],
+  "m": [
+   "dji-mini-5-pro",
+   "dji-mavic-4-pro",
+   "dji-air-3s",
+   "dji-neo-2",
+   "dji-avata-2"
+  ]
+ },
+ {
+  "k": "cameras",
+  "n": "Cameras and gimbals",
+  "nav": "Cameras",
+  "p": "Pocket cameras, action cameras, gimbals and microphones for people who film.",
+  "d": "DJI Osmo cameras, gimbals and wireless microphones.",
+  "g": [
+   "Pocket cameras",
+   "Action cameras",
+   "360 cameras",
+   "Phone gimbals",
+   "Camera gimbals",
+   "Microphones",
+   "Cinema"
+  ],
+  "m": [
+   "osmo-pocket-4",
+   "osmo-action-6",
+   "dji-mic-3",
+   "osmo-mobile-8p",
+   "dji-rs-5"
+  ]
+ },
+ {
+  "k": "cctv",
+  "n": "Security",
+  "nav": "Security",
+  "p": "See your home, shop or farm from your phone, day and night.",
+  "d": "WiFi cameras, solar and 4G cameras, CCTV cameras, recorders and video doorbells.",
+  "g": [
+   "Indoor WiFi cameras",
+   "Outdoor WiFi cameras",
+   "Battery and solar cameras",
+   "4G cameras",
+   "CCTV cameras",
+   "Recorders",
+   "Camera kits",
+   "Doorbells",
+   "Extras"
+  ],
+  "m": [
+   "ezviz-outdoor-camera",
+   "imou-ranger-2-pro-2k",
+   "dahua-5mp-bullet-camera",
+   "dahua-dhi-nvr2108hs-4ks3",
+   "ezviz-hb8-pro-kit"
+  ]
+ },
+ {
+  "k": "displays",
+  "n": "TVs and monitors",
+  "nav": "TVs",
+  "p": "Clear pictures from 24 to 98 inches.",
+  "d": "Samsung, LG and Sony smart TVs, monitors and TV boxes.",
+  "g": [
+   "TVs",
+   "Monitors",
+   "TV boxes"
+  ],
+  "m": [
+   "samsung-crystal-uhd-u8000f",
+   "samsung-qled-q7f",
+   "samsung-oled-s90f",
+   "sony-55-inch-bravia",
+   "samsung-odyssey-g5-g55c"
+  ]
+ },
+ {
+  "k": "networking",
+  "n": "WiFi and networking",
+  "nav": "WiFi",
+  "p": "A strong signal in every room, every floor and across the valley.",
+  "d": "WiFi routers, mesh WiFi, access points, switches and long-range links.",
+  "g": [
+   "WiFi routers",
+   "Mesh WiFi",
+   "WiFi extenders",
+   "4G and 5G routers",
+   "Access points",
+   "Long-range links",
+   "Switches",
+   "Gateways",
+   "Modems and fibre",
+   "Adapters"
+  ],
+  "m": [
+   "tp-link-archer-router",
+   "ruijie-wifi-router",
+   "tp-link-deco-x50",
+   "ubiquiti-u7-pro",
+   "ubiquiti-airmax-litebeam-5ac"
+  ]
+ },
+ {
+  "k": "audio",
+  "n": "Speakers",
+  "nav": "Speakers",
+  "p": "Soundbars, home sets and trolley speakers from Audionic.",
+  "d": "Audionic soundbars, 2.1 speakers, trolley and party speakers.",
+  "g": [
+   "Soundbars",
+   "Home speakers",
+   "Party speakers",
+   "Portable speakers",
+   "Computer speakers",
+   "Microphones and amplifiers"
+  ],
+  "m": [
+   "trance-move-speaker",
+   "orchestra-pro-soundbar",
+   "elite-2000-soundbar",
+   "trance-t400-trolley-speaker",
+   "mega-100-advance"
+  ]
+ },
+ {
+  "k": "headphones",
+  "n": "Headphones",
+  "nav": "Headphones",
+  "p": "Earbuds, headphones and neckbands from Audionic and Dany.",
+  "d": "Audionic and Dany earbuds, gaming earbuds, headphones, neckbands and earphones.",
+  "g": [
+   "Earbuds",
+   "Gaming earbuds",
+   "Headphones",
+   "Neckbands",
+   "Wired earphones",
+   "Clip-on headsets"
+  ],
+  "m": [
+   "trance-airbud-850",
+   "trance-infinity-headphones",
+   "battlebuds-pro",
+   "trance-airbud-830",
+   "airbud-595"
+  ]
+ },
+ {
+  "k": "watches",
+  "n": "Watches and tablets",
+  "p": "Smartwatches and tablets from Dany.",
+  "d": "Dany smartwatches and tablets.",
+  "g": [
+   "Smartwatches",
+   "Tablets"
+  ]
+ },
+ {
+  "k": "power",
+  "n": "Power",
+  "p": "Power banks, chargers and stations for load-shedding, travel and work.",
+  "d": "Power banks, car chargers and portable power stations.",
+  "g": [
+   "Power banks",
+   "Power stations",
+   "Car chargers",
+   "Chargers and cables"
+  ]
+ },
+ {
+  "k": "smart-home",
+  "n": "Smart home",
+  "p": "Locks, robot vacuums, plugs and lights that listen to your phone.",
+  "d": "Smart locks, robot vacuums, smart plugs and lights.",
+  "g": [
+   "Smart locks",
+   "Robot vacuums",
+   "Plugs and lights"
+  ]
+ }
+]

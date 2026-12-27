@@ -1,100 +1,74 @@
-// The pieces every page shares: head, header, footer, cards, product line-ups.
-import { P, L, C, STUDIO, TH, I, CATS, BRANDS, SITE, SHOP, METRIC, LADDER, GROUP, esc, tidy, codes, num, kind, ghost, nameOf, cutS, cut, stage, tone, brandSlug, waAsk, fact } from './lib.mjs';
-export const V = process.env.AK_V || '1';
-const LOGO = '<svg class="ak" viewBox="0 0 244 200" fill="currentColor" aria-hidden="true"><path d="M122 2l3 3 32 52 4 7-.5 1.5L83 65l38.500-62.500zM169 80l3 2 12 20-8 11-16 27 34 54 1.500 4.500h-26l-23-37-3.500 3.500-20.500 33.500-74.500-.5 57-92-.5-2.500h-44l-.5-1.500L73.500 81.500 147 82l-58 93 .5 1.500h20l59-96zM193 118h1l7 11 41.500 69.500h-26L214 196l-34-56 7-13 6-8zM49 120l26.500-.5.5 1.500-37 59-10 18-26.500.5L2 197l47-76z"/></svg>';
-export const logo = LOGO;
-export const words = s => esc(s).split(' ').map((w, i) => `<span style="--i:${i}">${w}</span>`).join(' ');
-export const img = (R, src, w, h, alt = '', x = 'loading="lazy" decoding="async"') => `<img src="${R}${src}" width="${w}" height="${h}" alt="${esc(alt)}" ${x}>`;
-export const cutImg = (R, s, alt = '', x, small = true) => { const c = C[s] || { w: 900, h: 900 }, k = small ? Math.min(1, 640 / Math.max(c.w, c.h)) : 1; return img(R, small ? cutS(s) : cut(s), Math.round(c.w * k), Math.round(c.h * k), alt, x); };
+// The pieces every page shares: head, top, menu, card, foot.
+import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
+const HERE = path.dirname(fileURLToPath(import.meta.url)), J = f => JSON.parse(fs.readFileSync(path.join(HERE, 'data', f), 'utf8'));
+export const SITE = 'https://akkhanenterprises.store/', V = process.env.AK_V || '1', SHOP = J('shop.json'), SI = J('icons.json');
+export const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+export const rs = n => 'Rs ' + n.toLocaleString('en-US');
+export const ALL = J('catalog.json'), CATS = J('cats.json'), BRANDS = J('brands.json');
+export const P = Object.fromEntries(ALL.map(p => [p.s, p])), cat = k => CATS.find(c => c.k === k), brand = k => BRANDS.find(b => b.k === k);
+const s = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`, f = d => `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="${d}"/></svg>`;
+export const I = {
+  search: s('<circle cx="10.8" cy="10.8" r="6.6"/><path d="m15.8 15.8 5 5"/>'), bag: s('<path d="M5.4 8.2h13.2l1 12.3H4.4z"/><path d="M8.6 10.6V7.2a3.4 3.4 0 0 1 6.8 0v3.4"/>'), menu: s('<path d="M3.5 8h17M3.5 16h17"/>'), x: s('<path d="m5.5 5.5 13 13m0-13-13 13"/>'),
+  plus: s('<path d="M12 5v14M5 12h14"/>'), minus: s('<path d="M5 12h14"/>'), ok: s('<path d="m5 12.6 4.6 4.6L19.4 7"/>'), l: s('<path d="M14.5 5.5 8 12l6.5 6.5"/>'), r: s('<path d="M9.5 5.5 16 12l-6.5 6.5"/>'), pin: s('<path d="M12 21.2s7-6.3 7-11.4a7 7 0 1 0-14 0c0 5.100 7 11.400 7 11.400z"/><circle cx="12" cy="9.700" r="2.500"/>'),
+  tel: s('<path d="M6.500 3.800h3l1.500 4-2 1.500a12 12 0 0 0 5.700 5.700l1.500-2 4 1.500v3a1.900 1.900 0 0 1-2 1.900A16.500 16.500 0 0 1 4.600 5.800a1.900 1.900 0 0 1 1.900-2z"/>'), shop: s('<path d="M4 10v10.200h16V10"/><path d="M3 9.500 4.800 3.800h14.400L21 9.500a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0z"/><path d="M9.500 20v-5.500h5V20"/>'), chat: s('<path d="M4 5h16v11.500h-8.500L7 20.500v-4H4z"/><path d="M8 9h8M8 12.300h5"/>'), shield: s('<path d="M12 3 5 5.800v5.700c0 4.500 3 7.900 7 9.500 4-1.600 7-5 7-9.500V5.800z"/><path d="m8.800 12 2.300 2.300 4.200-4.500"/>'), cash: s('<rect x="3" y="6.500" width="18" height="11" rx="1.500"/><circle cx="12" cy="12" r="2.500"/>'),
+  cmp: s('<rect x="4" y="5" width="6.500" height="14" rx="1.200"/><rect x="13.500" y="5" width="6.500" height="14" rx="1.200"/>'), share: s('<path d="M12 15V4m0 0L8 8m4-4 4 4"/><path d="M5 13v6.500h14V13"/>'), wa: f(SI.whatsapp), ig: f(SI.instagram), fb: f(SI.facebook), yt: f(SI.youtube), tt: f(SI.tiktok)
+};
+const LOGO = fs.readFileSync(path.join(HERE, 'data/logo.svg'), 'utf8').replace(/<svg[^>]*>/, '<svg class="lg" viewBox="0 0 968.1 200" fill="currentColor" role="img" aria-label="AK Khan Enterprises">').replace(/(\d+\.\d)\d+/g, '$1').trim();
+export const logo = (c = 'lg') => `<svg class="${c}" viewBox="0 0 968 200" aria-hidden="true"><use href="#lg"/></svg>`, logoShape = LOGO.replace(/^<svg[^>]*>|<\/svg>$/g, '');
+export const NUM = '923067000682', wa = t => `https://wa.me/${NUM}?text=${encodeURIComponent(t)}`, HELLO = 'Assalam-o-Alaikum, I have a question.';
+export const SOC = [['Instagram', 'https://www.instagram.com/akkhanenterprises', 'ig'], ['Facebook', 'https://www.facebook.com/profile.php?id=61595712927205', 'fb'], ['YouTube', 'https://www.youtube.com/@AkKhanEnterprisesQuetta', 'yt'], ['TikTok', 'https://www.tiktok.com/@akkhanenterprises5', 'tt']];
+export const MAP = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('AK Khan Enterprises, Faiz Muhammad Street, Liaqat Bazar, Quetta');
+export const ADDR = 'Faiz Muhammad Street, Liaqat Bazar, Quetta';
 
-// the product in AK Khan's own studio. sq: upright tile (1200x1248), w: wide (2400x1350); each with a lighter copy
-export const studio = (R, s, wide, sizes, alt = '', x = 'loading="lazy" decoding="async"') => { const d = `${R}assets/studio/`, v = '?v=' + STUDIO[s].v; return `<img src="${d}${wide ? 'w/' : ''}${s}.webp${v}" srcset="${wide ? `${d}wm/${s}.webp${v} 1200w, ${d}w/${s}.webp${v} 2400w` : `${d}s/${s}.webp${v} 640w, ${d}${s}.webp${v} 1200w`}" sizes="${sizes}" width="${wide ? 2400 : 1200}" height="${wide ? 1350 : 1248}" alt="${esc(alt)}" ${x}>`; };
-
-export function head(o) {
-  const R = o.R, u = SITE + (o.path === 'index.html' ? '' : o.path);
-  return `<!DOCTYPE html>
+export const head = ({ r = '', title, desc, url, img, ld = [], css = [], pre = '', robots = '' }) => `<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>${esc(o.title)}</title>
-<meta name="description" content="${esc(o.desc)}">
-${o.verify ? '<meta name="google-site-verification" content="yx3JWJilZ__oYQ__L0v5CNOgbSPTKCCUnkHxTWdK4MA">\n' : ''}${o.noindex ? '<meta name="robots" content="noindex">\n' : ''}<link rel="canonical" href="${u}">
-<meta property="og:type" content="${o.og || 'website'}">
-<meta property="og:site_name" content="AK Khan Enterprises">
-<meta property="og:url" content="${u}">
-<meta property="og:title" content="${esc(o.title)}">
-<meta property="og:description" content="${esc(o.desc)}">
-<meta property="og:image" content="${SITE}${o.img || 'assets/share.jpg'}">${o.img ? '' : '\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">'}
-<meta property="og:image:alt" content="${esc(o.imgAlt || 'AK Khan Enterprises')}">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="${o.colour || '#ffffff'}">
-<link rel="preload" href="${R}assets/fonts/ak-sans.woff2" as="font" type="font/woff2" crossorigin>
-${o.preload || ''}<link rel="stylesheet" href="${R}assets/ak.css?v=${V}">
-<link rel="icon" href="${R}assets/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="${R}favicon.ico" sizes="32x32">
-<link rel="apple-touch-icon" href="${R}apple-touch-icon.png">
-<script>${process.env.AK_FIRST}</script>
-<script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
-<script type="module" src="${R}assets/js/site.js?v=${V}"></script>
-${SHOP.umami ? `<script defer src="https://cloud.umami.is/script.js" data-website-id="${esc(SHOP.umami)}" data-domains="akkhanenterprises.store,www.akkhanenterprises.store"></script>\n` : ''}${(o.ld || []).map(x => `<script type="application/ld+json"${x['@type'] === 'Product' ? ' id="product-data"' : ''}>${JSON.stringify(x).replace(/</g, '\\u003c')}</script>\n`).join('')}</head>
-<body class="${o.cls || ''}" data-tone="${o.tone || 'light'}" data-root="${R}"${o.style ? ` style="${o.style}"` : ''}>
-`;
-}
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(desc)}">
+${robots ? `<meta name="robots" content="${robots}">\n` : ''}<link rel="canonical" href="${SITE + url}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AK Khan Enterprises"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${SITE + url}"><meta property="og:image" content="${SITE + (img || 'img/share.jpg')}"><meta name="twitter:card" content="summary_large_image">
+<meta name="google-site-verification" content="yx3JWJilZ__oYQ__L0v5CNOgbSPTKCCUnkHxTWdK4MA">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="icon" href="${r}assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="${r}apple-touch-icon.png">
+<link rel="preload" href="${r}assets/fonts/ak-sans.woff2" as="font" type="font/woff2" crossorigin>
+${pre}<link rel="stylesheet" href="${r}assets/ak.css?v=${V}">${css.map(c => `<link rel="stylesheet" href="${r}assets/${c}?v=${V}">`).join('')}
+<script type="module" src="${r}assets/js/app.js?v=${V}"></script>${SHOP.umami ? `\n<script defer src="https://cloud.umami.is/script.js" data-website-id="${SHOP.umami}" data-domains="akkhanenterprises.store" data-do-not-track="true"></script>` : ''}
+${ld.map(o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`).join('\n')}
+</head>`;
 
-export const header = (R, cur = '') => `<header class="top" id="top">
-<a class="skip" href="#main">Skip to content</a>
-<div class="top-in">
-<a class="mark" href="${R}index.html">${LOGO}<span><b>AK KHAN</b> <i>ENTERPRISES</i></span></a>
-<nav class="nav" aria-label="Main">${CATS.map(([k, n]) => `<a href="${R}categories/${k}.html" data-mega="${k}"${cur === k ? ' aria-current="page"' : ''}>${n}</a>`).join('')}</nav>
-<div class="top-act"><a class="t-sup" href="${R}support.html"${cur === 'support' ? ' aria-current="page"' : ''}>Support</a><a class="t-i" href="${R}search.html" data-search aria-label="Search">${I.search}</a><a class="t-i bag" href="${R}order.html" aria-label="Your order">${I.bag}<span class="bag-n"></span></a><button class="t-i t-menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">${I.menu}${I.x}</button></div>
-</div>
-</header>
-<div class="menu" id="menu" hidden><nav aria-label="Menu"><ul class="menu-big">${CATS.map(([k, n]) => `<li><a href="${R}categories/${k}.html"><span>${n}</span>${cutImg(R, LEAD[k])}</a></li>`).join('')}</ul><ul class="menu-small"><li><a href="${R}explore.html">Films</a></li><li><a href="${R}compare.html">Compare</a></li><li><a href="${R}support.html">Support</a></li><li><a href="${R}about.html">About the shop</a></li><li><a href="${R}contact.html">Contact</a></li></ul><a class="b b1" href="${waAsk}" target="_blank" rel="noopener">${I.wa}<span>0306-7000682</span></a></nav></div>
-`;
-export const LEAD = { drones: 'dji-air-3s', cctv: 'ezviz-outdoor-camera', displays: 'sony-65-inch-bravia', networking: 'ruijie-wifi-router', audio: 'audionic-party-speaker', headphones: 'trance-airbud-815' };
+export const top = (r = '', cur = '') => `<a class="skip" href="#main">Skip to the content</a>
+<div class="bar on-dark"><div class="w"><span class="a1"><a href="${MAP}" target="_blank" rel="noopener">${ADDR}</a></span><span><a href="${wa(HELLO)}" target="_blank" rel="noopener">Order on WhatsApp 0306-7000682</a><a class="a1" href="tel:+92812502777">081-2502777</a></span></div></div>
+<header class="hd" id="hd"><div class="w">
+<a class="logo" href="${r || './'}" aria-label="AK Khan Enterprises, home">${logo()}</a>
+<nav class="nav" aria-label="Main">${CATS.filter(c => c.nav).map(c => `<a href="${r}categories/${c.k}.html" data-m="${c.k}"${cur === c.k ? ' aria-current="page"' : ''}>${c.nav}</a>`).join('')}<a href="${r}brands/" data-m="brands"${cur === 'brands' ? ' aria-current="page"' : ''}>Brands</a></nav>
+<div class="ic"><button type="button" data-open="find" aria-label="Search">${I.search}</button><a class="bag" href="${r}order.html" aria-label="Your order">${I.bag}<span class="bag-n"></span></a><button class="mb" type="button" data-open="menu" aria-label="Menu">${I.menu}</button></div>
+</div><div class="mega" id="mega"></div></header>
+<div class="shade" id="shade"></div>`;
 
-const SOC = [['Instagram', 'https://www.instagram.com/akkhanenterprises'], ['Facebook', 'https://www.facebook.com/profile.php?id=61595712927205'], ['YouTube', 'https://www.youtube.com/@AkKhanEnterprisesQuetta'], ['TikTok', 'https://www.tiktok.com/@akkhanenterprises5']];
-export const social = SOC;
-export const footer = (R, plain) => `<footer class="foot">
-${plain ? '' : `<div class="foot-cta"><h2>See it in the shop.</h2><p>Faiz Muhammad Street, Liaqat Bazar, Quetta. Message us before you come and we tell you if the product is there.</p><div class="acts"><a class="b b1" href="${waAsk}" target="_blank" rel="noopener">${I.wa}<span>Message us</span></a><a class="b b2" href="${R}contact.html">All contacts</a></div></div>`}
-<div class="foot-in">
-<div><h3>Shop</h3>${CATS.map(([k, n]) => `<a href="${R}categories/${k}.html">${n}</a>`).join('')}</div>
-<div><h3>Brands</h3>${['DJI', 'Audionic', 'Dahua', 'Samsung', 'Sony', 'LG', 'Ubiquiti'].map(b => `<a href="${R}brands/${brandSlug(b)}.html">${b}</a>`).join('')}<a href="${R}about.html#brands">All brands</a></div>
-<div><h3>Help</h3><a href="${R}support.html">Support</a><a href="${R}faq.html">Questions</a><a href="${R}compare.html">Compare</a><a href="${R}order.html">Your order</a><a href="${R}explore.html">Films</a><a href="${R}about.html">About the shop</a></div>
-<div><h3>Contact</h3><a href="${waAsk}" target="_blank" rel="noopener">WhatsApp <span class="nb">0306-7000682</span></a><a href="tel:+92812502777">081-2502777</a><a href="mailto:akkhanenterprises682@gmail.com">Email</a>${SOC.map(([n, u]) => `<a href="${u}" target="_blank" rel="noopener">${n}</a>`).join('')}</div>
-</div>
-<div class="foot-end"><p>&copy; 2026 AK Khan Enterprises, Quetta. Orders are taken on WhatsApp and in the shop. Nothing is paid on this website.</p><p><a href="${R}privacy.html">Privacy</a><a href="${R}terms.html">Terms</a></p></div>
-<div class="foot-word" aria-hidden="true"></div>
+export const foot = (r = '') => `<footer class="ft on-dark">
+<div class="w ft-t"><div><h2>See it. Hold it. Then buy it.</h2><p>Come to the shop in Liaqat Bazar, or send a message first and we will check price and stock for you.</p><div class="bt"><a class="b v" href="${MAP}" target="_blank" rel="noopener">${I.pin}Open the map</a><a class="b g" href="${wa(HELLO)}" target="_blank" rel="noopener">${I.wa}WhatsApp</a></div></div>
+<dl><div><dt>Address</dt><dd>${ADDR}</dd></div><div><dt>WhatsApp</dt><dd><a href="${wa(HELLO)}" target="_blank" rel="noopener">0306-7000682</a></dd></div><div><dt>Phone</dt><dd><a href="tel:+92812502777">081-2502777</a></dd></div><div><dt>Email</dt><dd><a href="mailto:akkhanenterprises682@gmail.com">akkhanenterprises682@gmail.com</a></dd></div></dl></div>
+<div class="w ft-l"><div><h3>Shop</h3>${CATS.slice(0, 6).map(c => `<a href="${r}categories/${c.k}.html">${c.n}</a>`).join('')}</div><div><h3>More</h3>${CATS.slice(6).map(c => `<a href="${r}categories/${c.k}.html">${c.n}</a>`).join('')}<a href="${r}brands/">All brands</a></div><div><h3>Help</h3><a href="${r}order.html">Your order</a><a href="${r}support.html">How to order</a><a href="${r}faq.html">Questions</a><a href="${r}compare.html">Compare</a></div><div><h3>About</h3><a href="${r}about.html">The shop</a><a href="${r}contact.html">Contact</a><a href="${r}terms.html">Terms</a><a href="${r}privacy.html">Privacy</a></div></div>
+<div class="w ft-b">${logo()}<span>© 2026 AK Khan Enterprises, Quetta</span><span class="soc">${SOC.map(([n, u, i]) => `<a href="${u}" target="_blank" rel="noopener" aria-label="${n}">${I[i]}</a>`).join('')}</span></div>
 </footer>
+<div class="toast" id="toast" role="status" aria-live="polite"><span></span><a href="${r}order.html">See order</a></div>`;
+
+export const page = (o, body) => `${head(o)}
+<body data-r="${o.r || ''}"${o.cls ? ` class="${o.cls}"` : ''}${o.data || ''}>
+${top(o.r, o.cur)}
+<main id="main">
+${body}
+</main>
+${foot(o.r)}
 </body>
 </html>
 `;
 
-export function card(R, s, x = '') {
-  const p = P[s], n = nameOf(p);
-  return `<article class="card${x}" data-t="${tone(s)}" style="--tile:${TH[s].tile};--ac:${TH[s].ac}" data-slug="${s}" data-brand="${esc(p.brand)}" data-price="${num(p.price)}" data-name="${esc(p.name.toLowerCase())}" data-tags="${tags(p).join(' ')}"><a class="card-a" href="${R}products/${s}.html"><span class="card-pic">${/ big/.test(x) ? `<img src="${R}assets/studio/b/${s}.webp?v=${STUDIO[s].v}" width="1480" height="708" alt="" loading="lazy" decoding="async">` : studio(R, s, 0, '(max-width:760px) 46vw, (max-width:1080px) 31vw, 24vw')}</span><span class="card-by">${esc(p.brand)}</span><h3>${codes(n)}</h3><p>${tidy(p.tag)}</p></a><div class="card-foot"><p class="price">${esc(p.price)}</p><button type="button" class="add" data-add="${s}" aria-label="Add ${esc(p.short)} to your order">${I.plus}</button></div></article>`;
-}
-
-// real products standing on bars whose height is the real number
-export function podium(R, list, me, o = {}) {
-  const max = Math.max(...list.map(s => METRIC[s].v)), k = METRIC[list[0]].k, [h, t] = o.head || LADDER[k];
-  return `<section class="pod" aria-label="${esc(h)}"><div class="wrap sec-h"><h2>${esc(h)}</h2><p>${esc(t)}</p></div><ol class="pod-row" style="--n:${list.length}">${list.map(s => { const m = METRIC[s], v = Math.max(.07, m.v / max); return `<li${s === me ? ' class="me"' : ''} style="--v:${v.toFixed(3)};--bar:${TH[s].bar};--ac:${TH[s].ac}"><a href="${R}products/${s}.html"${s === me ? ' aria-current="page"' : ''}><span class="pod-pic">${cutImg(R, s)}</span><span class="pod-bar"><b>${tidy(m.t)}</b></span><span class="pod-name">${codes(nameOf(P[s]))}</span><span class="pod-price">${esc(P[s].price)}</span></a></li>`; }).join('')}</ol></section>`;
-}
-
-const all = p => [p.name, p.tag, p.lead, p.rest, ...p.ticks, ...p.spec.map(s => s.join(' ')), ...p.facts.map(f => f.join(' '))].join(' | ');
-export function tags(p) {
-  const a = all(p), k = kind(p), m = METRIC[p.slug], r = [], pr = num(p.price), on = (t, c) => c && r.push(t);
-  if (p.cat === 'drones') { on('light', /24[6-9](\.\d)? ?g|135 ?g|under 250/i.test(a)); on('far', m && m.v >= 40); on('film', /1-inch|1 inch|4\/3/.test(a)); on('work', /business/.test(GROUP[p.slug])); on('low', pr < 100000); }
-  if (p.cat === 'cctv') { on('wifi', /^(IMOU|EZVIZ|V380|iCSee)$/.test(p.brand)); on('out', k === 'cam' && /IP6[5-8]|outdoor/i.test(a)); on('night', k === 'cam' && m && m.v >= 30); on('colour', k === 'cam' && /starlight|night colo|full-?colo|warm light|dual.light/i.test(a)); on('sharp', k === 'cam' && /\b(4K|8 ?MP|5 ?MP|4 ?MP)\b/.test(a)); on('rec', k === 'rec' || k === 'server'); }
-  if (p.cat === 'displays') { on('s' + m.v, 1); on('gtv', /Google TV/.test(a)); on('low', pr < 160000); }
-  if (p.cat === 'networking') { on(k, 1); on('w6', /Wi-?Fi 6|AX\d/i.test(a)); on('low', pr < 6000); }
-  if (p.cat === 'audio') { on('bat', /battery|playtime|rechargeable/i.test(a)); on('tv', /soundbar|home theat|cinema|2\.1|5\.1/i.test(a)); on('mic', /mic/i.test(a)); on('loud', m && m.v >= 100); }
-  if (p.cat === 'headphones') { on('anc', /\bANC\b|noise cancell/i.test(a) && k !== 'wired' && !/ENC/.test(fact(p, /noise/i) || '')); on('long', m && m.v >= 40); on('game', k === 'game'); on('sweat', /IPX?5/.test(a)); on('qi', /wireless charging|charged? without a cable|Charges without/i.test(a)); on('neck', k === 'neck'); on('wired', k === 'wired'); on('low', pr < 3500); }
-  return r;
-}
-export const FACETS = {
-  drones: [['light', 'Under 250 g'], ['far', '40+ minutes'], ['film', 'Big sensor'], ['low', 'Under Rs 100,000'], ['work', 'For work']], cctv: [['wifi', 'WiFi, for the home'], ['out', 'For outside'], ['night', 'Sees 30 m at night'], ['colour', 'Colour in the dark'], ['sharp', '4MP and more'], ['rec', 'Recorders']],
-  displays: [['s43', '43 inch'], ['s55', '55 inch'], ['s65', '65 inch'], ['s75', '75 inch'], ['gtv', 'Google TV']], networking: [['router', 'Routers'], ['ap', 'For the ceiling'], ['switch', 'Switches'], ['w6', 'WiFi 6'], ['low', 'Under Rs 6,000']],
-  audio: [['bat', 'Runs on battery'], ['tv', 'For the TV'], ['mic', 'With a mic'], ['loud', '100 W and up']], headphones: [['anc', 'Noise cancelling'], ['long', '40+ hours'], ['game', 'Gaming'], ['sweat', 'Sweat-ready'], ['qi', 'Wireless charging'], ['neck', 'Neckbands'], ['wired', 'Wired'], ['low', 'Under Rs 3,500']]
-};
+export const price = p => p.p ? `<span class="c-p">${p.v ? '<small>From</small> ' : ''}${rs(p.p)}</span>` : `<span class="c-p ask">${I.wa}Ask for the price</span>`;
+export const card = (p, r = '', eager = false) => `<article class="c c-w"><a class="c-i" href="${r}products/${p.s}.html" tabindex="-1" aria-hidden="true"><img src="${r}img/s/${p.s}.webp" width="480" height="480" alt=""${eager ? '' : ' loading="lazy"'} decoding="async"></a><button class="add" type="button" data-add="${p.s}" aria-label="Add ${esc(p.n)} to your order"><span class="pl2">${I.plus}</span><span class="ok">${I.ok}</span></button><span class="c-b">${brand(p.b).n}</span><h3 class="c-n"><a href="${r}products/${p.s}.html">${esc(p.sn)}</a></h3><span class="c-t">${esc(p.t)}</span>${price(p)}</article>`;
+export const rail = (id, title, sub, list, r = '', more = '') => `<section class="sec" aria-labelledby="${id}"><div class="w sh"><div><h2 id="${id}">${title}</h2>${sub ? `<p>${sub}</p>` : ''}${more}</div><div class="ar" data-ar="${id}-r"><button type="button" aria-label="Back">${I.l}</button><button type="button" aria-label="Next">${I.r}</button></div></div><div class="rail" id="${id}-r" tabindex="0" role="group" aria-label="${esc(title)}">${list.map(p => card(p, r)).join('')}</div></section>`;
+export const crumbs = (r, L) => `<nav class="cr" aria-label="You are here"><ol>${L.map(([n, u], i) => `<li>${u ? `<a href="${r}${u}">${n}</a>` : `<span aria-current="page">${n}</span>`}</li>`).join('')}</ol></nav>`;
+export const ldCrumbs = L => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: L.map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n.replace(/&amp;/g, '&'), item: SITE + (u ?? '') })) });
+export const ldShop = { '@context': 'https://schema.org', '@type': 'ElectronicsStore', '@id': SITE + '#shop', name: 'AK Khan Enterprises', url: SITE, telephone: '+92-306-7000682', email: 'akkhanenterprises682@gmail.com', image: SITE + 'img/share.jpg', address: { '@type': 'PostalAddress', streetAddress: 'Faiz Muhammad Street, Liaqat Bazar', addressLocality: 'Quetta', addressRegion: 'Balochistan', addressCountry: 'PK' }, sameAs: SOC.map(x => x[1]) };

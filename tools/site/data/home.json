@@ -1,0 +1,188 @@
+{
+ "slides": [
+  {
+   "i": "flip",
+   "h": "Your trips, from above",
+   "p": "DJI Flip folds into a small bag, takes off from your palm and films in 4K.",
+   "a": "See DJI Flip",
+   "u": "products/dji-flip.html"
+  },
+  {
+   "i": "guard",
+   "h": "Know what happens at home",
+   "p": "See your door, your shop or your field on your phone, day and night.",
+   "a": "See security cameras",
+   "u": "categories/cctv.html"
+  },
+  {
+   "i": "frame",
+   "lt": 1,
+   "h": "A TV that hangs like a picture",
+   "p": "Samsung The Frame shows art when nobody is watching.",
+   "a": "See The Frame",
+   "u": "products/samsung-the-frame.html"
+  },
+  {
+   "i": "dive",
+   "h": "Take it under water",
+   "p": "Osmo Action 5 Pro goes 20 metres deep without a case.",
+   "a": "See Osmo Action 5 Pro",
+   "u": "products/osmo-action-5-pro.html"
+  }
+ ],
+ "new": {
+  "h": "Fly and film with DJI",
+  "p": "Drones, pocket cameras, gimbals and microphones.",
+  "l": [
+   "dji-mini-5-pro",
+   "osmo-pocket-4",
+   "dji-air-3s",
+   "dji-neo",
+   "dji-mic-3",
+   "osmo-action-6",
+   "dji-mini-4k",
+   "dji-mavic-4-pro",
+   "dji-avata-2",
+   "osmo-mobile-8p",
+   "dji-neo-2",
+   "dji-rs-5"
+  ]
+ },
+ "fly": [
+  {
+   "i": "run",
+   "h": "It follows you by itself",
+   "p": "DJI Neo weighs 135 grams and needs no controller.",
+   "a": "See DJI Neo",
+   "u": "products/dji-neo.html"
+  },
+  {
+   "i": "car",
+   "h": "Steady shots, by hand",
+   "p": "DJI RS 5 carries your camera and takes the shake away.",
+   "a": "See DJI RS 5",
+   "u": "products/dji-rs-5.html"
+  }
+ ],
+ "loud": {
+  "h": "Audionic, loud and clear",
+  "p": "Pakistan’s own sound, for the living room and the street.",
+  "l": [
+   "trance-move-speaker",
+   "orchestra-pro-soundbar",
+   "audionic-party-speaker",
+   "elite-2000-soundbar",
+   "trance-t400-trolley-speaker",
+   "mega-100-advance",
+   "prism-600-soundbar",
+   "mehfil-mh-40s-advance",
+   "boom-box-102",
+   "vision-55"
+  ]
+ },
+ "guard": {
+  "top": {
+   "i": "solar",
+   "h": "The sun keeps it awake",
+   "p": "A camera with its own battery and solar panel. Put it where no cable reaches.",
+   "a": "See solar cameras",
+   "u": "categories/cctv.html?g=Battery%20and%20solar%20cameras"
+  },
+  "q": [
+   {
+    "c": "cctv",
+    "g": "Indoor WiFi cameras",
+    "s": "imou-ranger-2-pro-2k"
+   },
+   {
+    "c": "cctv",
+    "g": "Outdoor WiFi cameras",
+    "s": "ezviz-h9c-dual-3k"
+   },
+   {
+    "c": "cctv",
+    "g": "Recorders",
+    "s": "dahua-dhi-nvr2108hs-4ks3"
+   },
+   {
+    "c": "cctv",
+    "g": "Doorbells",
+    "s": "ezviz-db2-b"
+   }
+  ]
+ },
+ "tv": {
+  "h": "Screens for every wall",
+  "p": "From a 24-inch monitor to a 98-inch television.",
+  "l": [
+   "samsung-crystal-uhd-u8000f",
+   "samsung-qled-q7f",
+   "samsung-oled-s90f",
+   "samsung-the-frame",
+   "samsung-neo-qled-qn70f",
+   "sony-55-inch-bravia",
+   "samsung-odyssey-g5-g55c",
+   "lg-55-inch-smart-led",
+   "samsung-43-inch-led",
+   "samsung-oled-s85f"
+  ]
+ },
+ "wifi": {
+  "top": [
+   {
+    "i": "mesh",
+    "lt": 1,
+    "h": "One WiFi for the whole house",
+    "p": "Mesh units work together, so the signal follows you upstairs.",
+    "a": "See mesh WiFi",
+    "u": "categories/networking.html?g=Mesh%20WiFi"
+   },
+   {
+    "i": "router",
+    "lt": 1,
+    "h": "A router that keeps up",
+    "p": "TP-Link, Tenda and Ruijie, from a first router to WiFi 7.",
+    "a": "See routers",
+    "u": "categories/networking.html?g=WiFi%20routers"
+   }
+  ],
+  "q": [
+   {
+    "c": "networking",
+    "g": "Long-range links",
+    "s": "ubiquiti-airmax-litebeam-5ac"
+   },
+   {
+    "c": "networking",
+    "g": "Access points",
+    "s": "ubiquiti-u7-pro"
+   },
+   {
+    "c": "networking",
+    "g": "4G and 5G routers",
+    "s": "tp-link-tl-mr100"
+   },
+   {
+    "c": "networking",
+    "g": "WiFi extenders",
+    "s": "tp-link-re705x"
+   }
+  ]
+ },
+ "ears": {
+  "h": "Earbuds and headphones",
+  "p": "For calls, for the gym, for the game.",
+  "l": [
+   "trance-airbud-850",
+   "trance-infinity-headphones",
+   "battlebuds-pro",
+   "airbud-550-slide",
+   "trance-airbud-830",
+   "dany-alpha-airdots-500",
+   "airbud-595",
+   "hammer-headphones",
+   "battlebuds-neo-32-db-anc",
+   "airbud-5"
+  ]
+ }
+}

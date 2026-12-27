@@ -1,51 +1,20 @@
 // Order page: lists the bag, takes a name and a place, and writes the whole order into one WhatsApp message.
 // The name, the city and the address go only into the message the customer sends. They are not stored or counted.
-import { $, D, el, read, write } from './core.js';
-import { data } from './search.js';
-import { hit } from './count.js';
-
-const by = {}, id = n => D.getElementById(n), NUM = '923067000682', rs = n => 'Rs ' + n.toLocaleString('en-US'), price = p => parseInt(String(p.price).replace(/[^\d]/g, ''), 10) || 0;
-const list = id('ordList'), full = id('ordFull'), empty = id('ordEmpty'), done = id('ordDone'), form = id('ordForm');
-const items = () => read().filter(x => by[x.s]).map(x => ({ p: by[x.s], q: x.q, s: x.s }));
-function setQ(s, q) { let a = read(); if (q < 1) a = a.filter(x => x.s !== s); else a.forEach(x => { if (x.s === s) x.q = Math.min(99, q); }); write(a); draw(); }
-const btn = (c, t, l, f) => { const b = el('button', c, t); b.type = 'button'; b.setAttribute('aria-label', l); b.onclick = f; return b; };
+import { $, $$, B, D, data, esc, hit, read, rs, write } from './core.js';
+const id = n => D.getElementById(n), list = id('oi'), form = id('of'), NUM = '923067000682'; let by = {}, sizes = {};
+const items = () => read().filter(x => by[x.s]).map(x => ({ ...x, p: by[x.s], pr: x.z ? (sizes[x.s]?.find(v => v[0] === x.z)?.[1] ?? 0) : by[x.s].p, nm: by[x.s].bn + ' ' + by[x.s].n + (x.z ? ` ${x.z}"` : '') }));
+const same = (a, s, z) => a.s === s && (a.z || 0) === (z || 0);
+function setQ(s, z, q) { let a = read(); a = q < 1 ? a.filter(x => !same(x, s, z)) : a.map(x => same(x, s, z) ? { ...x, q: Math.min(99, q) } : x); write(a); draw(); }
 function draw() {
-  const a = items(); let n = 0, sum = 0, ask = false; list.textContent = '';
-  a.forEach(x => {
-    const pr = price(x.p); n += x.q; sum += pr * x.q; if (!pr) ask = true;
-    const li = el('li', 'ord-item'), href = 'products/' + x.s + '.html', pic = el('a', 'ord-pic'), im = el('img'); pic.href = href; pic.tabIndex = -1; pic.setAttribute('aria-hidden', 'true'); pic.style.setProperty('--tile', x.p.tile || '#f4f4f7'); im.src = x.p.cut || x.p.thumb; im.alt = ''; pic.append(im);
-    const mid = el('div', 'ord-mid'), nm = el('a', 'ord-name', x.p.name), st = el('div', 'ord-step'), v = el('span', '', x.q); nm.href = href; st.setAttribute('role', 'group'); st.setAttribute('aria-label', 'Quantity of ' + x.p.name); v.setAttribute('aria-live', 'polite');
-    st.append(btn('', '−', x.q === 1 ? 'Remove ' + x.p.name : 'One less', () => setQ(x.s, x.q - 1)), v, btn('', '+', 'One more', () => setQ(x.s, x.q + 1))); mid.append(nm, el('p', 'ord-each', pr ? rs(pr) + ' each' : 'Price on WhatsApp'), st);
-    const end = el('div', 'ord-end'); end.append(el('strong', '', pr ? rs(pr * x.q) : '—'), btn('ord-rm', 'Remove', 'Remove ' + x.p.name, () => setQ(x.s, 0))); li.append(pic, mid, end); list.append(li);
-  });
-  const on = a.length > 0; full.hidden = !on || !done.hidden; empty.hidden = on || !done.hidden; id('ordCount').textContent = n + (n === 1 ? ' product' : ' products');
-  ['ordSum', 'ordTotal', 'ordBarTotal'].forEach(i => { id(i).textContent = rs(sum) + (ask ? ' +' : ''); }); D.body.classList.toggle('ord-on', on && done.hidden); preview();
+  const a = items(), sum = a.reduce((t, x) => t + x.pr * x.q, 0), ask = a.some(x => !x.pr), sent = !id('done').hidden; id('full').hidden = !a.length || sent; id('empty').hidden = !!a.length || sent;
+  list.innerHTML = a.map(x => `<li class="oi" data-s="${x.s}" data-z="${x.z || ''}"><a href="products/${x.s}.html" tabindex="-1" aria-hidden="true"><img src="img/s/${x.s}.webp" width="116" height="116" alt=""></a><div><a class="n" href="products/${x.s}.html">${esc(x.nm)}</a><small>${x.pr ? rs(x.pr) + ' each' : 'Price on WhatsApp'}</small><div class="qy" role="group" aria-label="Number of ${esc(x.nm)}"><button type="button" data-d="-1" aria-label="One less"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"><path d="M5 12h14"/></svg></button><output>${x.q}</output><button type="button" data-d="1" aria-label="One more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button></div></div><div><strong>${x.pr ? rs(x.pr * x.q) : 'Ask'}</strong><button class="rm" type="button">Remove</button></div></li>`).join('');
+  id('sum').textContent = sum ? rs(sum) + (ask ? ' + items to ask' : '') : 'We will tell you';
 }
+list.addEventListener('click', e => { const li = e.target.closest('.oi'); if (!li) return; const z = +li.dataset.z || 0, x = read().find(a => same(a, li.dataset.s, z)); if (e.target.closest('.rm')) setQ(li.dataset.s, z, 0); const d = e.target.closest('[data-d]'); if (d && x) setQ(li.dataset.s, z, x.q + +d.dataset.d); });
 const val = k => { const f = form.elements[k]; return f ? String(f.value || '').replace(/\s+/g, ' ').trim() : ''; };
-function message() {
-  let sum = 0, t = 'Assalam-o-Alaikum, I would like to order:\n\n';
-  items().forEach((x, i) => { const pr = price(x.p); sum += pr * x.q; t += (i + 1) + '. ' + x.p.name + '\n    ' + x.q + ' × ' + (pr ? rs(pr) + (x.q > 1 ? ' = ' + rs(pr * x.q) : '') : 'price?') + '\n'; });
-  t += '\nTotal: ' + rs(sum) + '\n'; const way = val('way');
-  if (val('name')) t += '\nName: ' + val('name');
-  t += '\n' + (way === 'shop' ? 'I will collect it from the shop.' : 'Please deliver it to me.');
-  if (way !== 'shop') { if (val('city')) t += '\nCity: ' + val('city'); if (val('address')) t += '\nAddress: ' + val('address'); }
-  if (val('note')) t += '\nNote: ' + val('note');
-  return t + '\n\nPlease confirm the price, stock' + (way === 'shop' ? '.' : ' and delivery.');
-}
-function preview() { id('ordMsg').textContent = message(); }
-function ways() { id('ordPlace').hidden = val('way') === 'shop'; preview(); }
-function send(e) {
-  if (e) e.preventDefault(); const need = val('way') === 'shop' ? ['name'] : ['name', 'city', 'address']; let first = null;
-  need.forEach(k => { const f = form.elements[k], bad = !val(k); f.closest('.ord-field').classList.toggle('bad', bad); f.setAttribute('aria-invalid', bad ? 'true' : 'false'); if (bad && !first) first = f; });
-  if (first) { first.focus({ preventScroll: true }); first.closest('.ord-field').scrollIntoView({ block: 'center', behavior: 'smooth' }); return; }
-  const url = 'https://wa.me/' + NUM + '?text=' + encodeURIComponent(message()); id('ordAgain').href = url; window.open(url, '_blank', 'noopener');
-  const a = items(); hit('order', { n: a.reduce((t, x) => t + x.q, 0), rs: a.reduce((t, x) => t + price(x.p) * x.q, 0), p: a.map(x => x.s).join(' ').slice(0, 400) }); // products only, never the name or the address
-  done.hidden = false; draw(); scrollTo({ top: 0 }); id('ordDoneTitle').focus({ preventScroll: true });
-}
-data('').then(d => {
-  d.forEach(p => { by[p.slug] = p; });
-  form.addEventListener('input', e => { if (e.target.name === 'way') ways(); else preview(); const w = e.target.closest('.ord-field'); if (w && String(e.target.value).trim()) { w.classList.remove('bad'); e.target.setAttribute('aria-invalid', 'false'); } });
-  form.addEventListener('submit', send); id('ordBarSend').addEventListener('click', () => send());
-  id('ordClear').addEventListener('click', () => { write([]); done.hidden = true; form.reset(); ways(); draw(); }); id('ordBack').addEventListener('click', () => { done.hidden = true; draw(); });
-  addEventListener('storage', draw); addEventListener('pageshow', draw); ways(); draw();
-}).catch(() => { const p = el('p', 'fn', 'The order list could not load. Please send the product name to 0306-7000682 on WhatsApp.'); $('#order').prepend(p); });
+function message() { const a = items(), sum = a.reduce((t, x) => t + x.pr * x.q, 0), shop = val('way') === 'shop'; let t = 'Assalam-o-Alaikum, I would like to order:\n\n' + a.map((x, i) => `${i + 1}. ${x.nm}\n    ${x.q} × ${x.pr ? rs(x.pr) + (x.q > 1 ? ' = ' + rs(x.pr * x.q) : '') : 'price?'}`).join('\n') + (sum ? `\n\nTotal: ${rs(sum)}` : ''); t += `\n\nName: ${val('name')}\n${shop ? 'I will collect it from the shop.' : 'Please deliver it to me.'}`; if (!shop) t += `\nCity: ${val('city')}\nAddress: ${val('address')}`; if (val('note')) t += `\nNote: ${val('note')}`; return t + `\n\nPlease confirm the price, stock${shop ? '.' : ' and delivery.'}`; }
+const ways = () => { id('place').hidden = val('way') === 'shop'; };
+form.addEventListener('input', e => { if (e.target.name === 'way') ways(); const w = e.target.closest('.fd'); if (w && e.target.value.trim()) { w.classList.remove('bad'); e.target.removeAttribute('aria-invalid'); } });
+form.addEventListener('submit', e => { e.preventDefault(); let first; (val('way') === 'shop' ? ['name'] : ['name', 'city', 'address']).forEach(k => { const f = form.elements[k], bad = !val(k); f.closest('.fd').classList.toggle('bad', bad); if (bad) { f.setAttribute('aria-invalid', 'true'); first ||= f; } }); if (first) return first.focus(); const u = `https://wa.me/${NUM}?text=${encodeURIComponent(message())}`, a = items(); id('again').href = u; window.open(u, '_blank', 'noopener'); hit('order', { n: a.reduce((t, x) => t + x.q, 0), rs: a.reduce((t, x) => t + x.pr * x.q, 0), p: a.map(x => x.s).join(' ').slice(0, 400) }); id('done').hidden = false; draw(); scrollTo(0, 0); id('dh').focus(); });
+id('clear').onclick = () => { write([]); id('done').hidden = true; draw(); }; id('back').onclick = () => { id('done').hidden = true; draw(); };
+data().then(L => { by = L.by; sizes = L.meta.z; ways(); draw(); addEventListener('storage', draw); addEventListener('pageshow', draw); }).catch(() => { list.innerHTML = '<li>The list could not load. Please send the product name to 0306-7000682 on WhatsApp.</li>'; });

@@ -1,0 +1,118 @@
+[
+ {
+  "k": "dji",
+  "n": "DJI",
+  "p": "Drones, pocket cameras, gimbals and microphones.",
+  "logo": 1,
+  "w": 262,
+  "h0": 160
+ },
+ {
+  "k": "samsung",
+  "n": "Samsung",
+  "p": "Smart TVs from Crystal UHD to OLED, and monitors.",
+  "logo": 1,
+  "w": 682,
+  "h0": 116
+ },
+ {
+  "k": "audionic",
+  "n": "Audionic",
+  "p": "Pakistan’s own sound: earbuds, soundbars and trolley speakers.",
+  "logo": 1,
+  "w": 573,
+  "h0": 139
+ },
+ {
+  "k": "dahua",
+  "n": "Dahua",
+  "p": "WiFi cameras, CCTV cameras and recorders.",
+  "logo": 1,
+  "w": 513,
+  "h0": 155
+ },
+ {
+  "k": "tp-link",
+  "n": "TP-Link",
+  "p": "Archer routers, Deco mesh, Omada for business and Tapo cameras.",
+  "logo": 1,
+  "w": 160,
+  "h0": 160,
+  "icon": 1
+ },
+ {
+  "k": "ezviz",
+  "n": "EZVIZ",
+  "p": "Home cameras, battery cameras, doorbells and locks.",
+  "logo": 1,
+  "w": 561,
+  "h0": 142
+ },
+ {
+  "k": "imou",
+  "n": "IMOU",
+  "p": "Easy WiFi cameras for homes and shops.",
+  "logo": 1,
+  "w": 579,
+  "h0": 138
+ },
+ {
+  "k": "ubiquiti",
+  "n": "Ubiquiti",
+  "p": "UniFi WiFi and cameras, and airMAX long-range links.",
+  "logo": 1,
+  "w": 160,
+  "h0": 160,
+  "icon": 1
+ },
+ {
+  "k": "ruijie",
+  "n": "Ruijie Reyee",
+  "p": "Cloud-managed WiFi and switches for offices and homes.",
+  "logo": 1,
+  "w": 440,
+  "h0": 160
+ },
+ {
+  "k": "tenda",
+  "n": "Tenda",
+  "p": "Simple, low-cost routers, mesh and switches.",
+  "logo": 1,
+  "w": 573,
+  "h0": 138
+ },
+ {
+  "k": "dany",
+  "n": "Dany",
+  "p": "Smartwatches, earbuds, tablets, TV boxes and power banks.",
+  "logo": 1,
+  "w": 547,
+  "h0": 145
+ },
+ {
+  "k": "sony",
+  "n": "Sony",
+  "p": "BRAVIA televisions.",
+  "logo": 1,
+  "w": 647,
+  "h0": 123
+ },
+ {
+  "k": "lg",
+  "n": "LG",
+  "p": "4K smart televisions.",
+  "logo": 1,
+  "w": 356,
+  "h0": 160
+ },
+ {
+  "k": "hikvision",
+  "n": "Hikvision",
+  "p": "CCTV cameras."
+ },
+ {
+  "k": "tiandy",
+  "n": "Tiandy",
+  "p": "CCTV cameras and recorders."
+ }
+]

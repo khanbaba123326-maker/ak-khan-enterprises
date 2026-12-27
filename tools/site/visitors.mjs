@@ -1,7 +1,7 @@
 // The owner's own page: visitors.html. Not linked from the shop, hidden from Google, and shut for everybody else:
 // it needs the owner's private link once and then the owner's PIN every time.
-import { SITE } from './lib.mjs';
-import { V, logo } from './parts.mjs';
+import fs from 'node:fs'; import { SITE, V } from './parts.mjs';
+const LOGO = fs.readFileSync(new URL('./data/logo.svg', import.meta.url), 'utf8').trim();
 const PERIOD = [['today', 'Today'], ['yesterday', 'Yesterday'], ['d7', '7 days'], ['d30', '30 days']];
 const LINKS = [['Instagram', 'instagram'], ['TikTok', 'tiktok'], ['Facebook', 'facebook'], ['WhatsApp', 'whatsapp'], ['YouTube', 'youtube']];
 const card = (id, title, more = '', cls = '') => `<section class="card ${cls}" aria-labelledby="h-${id}"><h2 id="h-${id}">${title}</h2>${more}<ul class="bars" id="${id}"></ul></section>`;
@@ -23,7 +23,7 @@ export const visitors = () => `<!DOCTYPE html>
 <script type="module" src="assets/js/visitors.js?v=${V}"></script>
 </head>
 <body>
-<header><a class="mark" href="index.html">${logo}<span><b>AK KHAN</b> <i>ENTERPRISES</i></span></a><p id="live" hidden><i></i><span></span></p></header>
+<header><a class="mark" href="./" aria-label="AK Khan Enterprises">${LOGO}</a><p id="live" hidden><i></i><span></span></p></header>
 <main>
 <h1>Who came to the shop</h1>
 <section id="gate" class="card" hidden>

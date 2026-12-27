@@ -1,0 +1,9 @@
+{
+ "products/v380-pro-wifi-camera.html": ["categories/cctv.html", "Security"],
+ "products/v380-e27.html": ["categories/cctv.html", "Security"],
+ "products/icsee-v1-single-lens.html": ["categories/cctv.html", "Security"],
+ "brands/v380.html": ["brands/", "All brands"],
+ "brands/icsee.html": ["brands/", "All brands"],
+ "brands/signature.html": ["brands/audionic.html", "Audionic"],
+ "explore.html": ["index.html", "AK Khan Enterprises"]
+}
