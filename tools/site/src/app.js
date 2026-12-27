@@ -36,8 +36,8 @@ D.addEventListener('click', e => { const a = e.target.closest?.('a[href]'); if (
 // ---------- the valley behind the page: evening turns into night while you go down; at the end the shop's sign stands at the water ----------
 { const vl = $('.vl'), vs = view, nite = $('i', vl), sign = $('b', vl), end = $('.fs'), words = $('.fb'), film = home && $('#film'), open1 = B.classList.contains('nt'), ez = k => { k = Math.min(1, Math.max(0, k)); return k * k * (3 - 2 * k); }; let q = 0;
   const f = () => { q = 0; const h = D.documentElement.scrollHeight - innerHeight, e = end.getBoundingClientRect().top, w = words.getBoundingClientRect(), H = innerHeight; vs.on = (open1 || e < H * 1.1) && w.bottom - w.height * .72 > 0 && !(film && film.getBoundingClientRect().bottom > H + 2); if (!vs.on) return; vs.wake?.(); vs.n = open1 ? Math.max(ez((scrollY / h - (home ? .55 : .10)) / (home ? .2 : .5)), ez((H * 1.5 - e) / H)) : 1; vs.s = ez((H * .52 - e) / (H * .46)) * ez((w.top - H * .74) / (H * .24)); nite.style.opacity = vs.n; sign.style.opacity = vs.s; };
-  addEventListener('scroll', () => { q ||= requestAnimationFrame(f); }, { passive: true }); addEventListener('load', () => { vl.classList.add('on'); f(); });
-  const live = () => import('./valley.js').then(m => m.valley(vl, +(/\bv(\d)\b/.exec(B.className)?.[1] ?? 3), vs) || vs.fail?.()).then(() => f()).catch(() => vs.fail?.());
+  addEventListener('scroll', () => { q ||= requestAnimationFrame(f); }, { passive: true }); addEventListener('load', f);
+  const still = () => { D.documentElement.classList.remove('w2'); vl.classList.add('on'); vs.fail?.(); }, live = () => import('./valley.js').then(m => m.valley(vl, +(/\bv(\d)\b/.exec(B.className)?.[1] ?? 3), vs, still) || still()).then(f).catch(still);
   if (open1 && !home) addEventListener('load', () => setTimeout(live, 350)); else { const o = new IntersectionObserver(([e]) => { if (e.isIntersecting) { o.disconnect(); live(); } }, { rootMargin: '0px 0px 220% 0px' }); o.observe(film || end); } }
 
 // ---------- the top picture comes to life when the page has finished loading ----------

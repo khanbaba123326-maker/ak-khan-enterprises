@@ -36,7 +36,7 @@ ${robots ? `<meta name="robots" content="${robots}">\n` : ''}<link rel="canonica
 <link rel="icon" href="${r}assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="${r}apple-touch-icon.png">
 <link rel="preload" href="${r}assets/fonts/poppins-500.woff2" as="font" type="font/woff2" crossorigin>
 ${pre}<link rel="stylesheet" href="${r}assets/ak.css?v=${V}">${css.map(c => `<link rel="stylesheet" href="${r}assets/${c}?v=${V}">`).join('')}
-<script>${FLY}</script><script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/visitors*"}}]},"eagerness":"moderate"}]}</script>
+<script>try{if(window.WebGL2RenderingContext&&!matchMedia('(prefers-reduced-motion:reduce)').matches&&!(navigator.connection||{}).saveData)document.documentElement.classList.add('w2')}catch(e){}${FLY}</script><script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/visitors*"}}]},"eagerness":"moderate"}]}</script>
 <script type="module" src="${r}assets/js/app.js?v=${V}"></script>${SHOP.umami ? `\n<script defer src="https://cloud.umami.is/script.js" data-website-id="${SHOP.umami}" data-domains="akkhanenterprises.store" data-do-not-track="true"></script>` : ''}
 ${ld.map(o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`).join('\n')}
 </head>`;

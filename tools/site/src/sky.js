@@ -16,7 +16,7 @@ export function sky(root, { small, fine }) {
   let t = 0, want = 0, on = false, raf = 0, last = 0, slow = 0, seen = 0, fly = 1, go = false, px = 0, py = 0, mx = 0, my = 0, lab = -1; const T0 = performance.now();
   const read = () => { const r = root.getBoundingClientRect(), d = root.offsetHeight - innerHeight * (root.dataset.over ? 2 : 1); want = cl(-r.top / Math.max(1, d)) * (n - 1); };
   const path = v => { const i = Math.min(n - 1, Math.floor(v)), f = v - i; return i + mix(f, s5(f), .8); };
-  const frame = now => { raf = on ? requestAnimationFrame(frame) : 0; const dt = Math.max(.002, Math.min(.05, (now - last) / 1000 || .016)); last = now; const T = (now - T0) / 1000;
+  const frame = now => { raf = on ? requestAnimationFrame(frame) : 0; if (!E.ready()) { last = now; return; } const dt = Math.max(.002, Math.min(.05, (now - last) / 1000 || .016)); last = now; const T = (now - T0) / 1000;
     if (seen++ > 20 && seen < 400) { slow = slow * .95 + dt * .05; if (seen % 60 === 0 && slow > .023 && cap > .5) { cap *= .8; size(); } }
     t += (want - t) * (1 - Math.exp(-dt * 7)); mx += (px - mx) * .05; my += (py - my) * .05; if (go) { fly += (0 - fly) * (1 - Math.exp(-dt * 1.55)); morning = Math.min(1, morning + dt / 3.1); }
     const q = path(t), i0 = Math.min(n - 1, Math.floor(q)), i1 = Math.min(n - 1, i0 + 1), f = q - i0, cx = mix(it[i0].x * A, it[i1].x * A, ss(0, 1, f)) + mx * .10, cz = q * G, ha = it[i0].h, hb = it[i1].h, hm = ha === hb ? 0 : ss(.10, .90, f), tA = S[ha] || S[it[0].h], tB = S[hb] || tA; if (!tA || !N) return; const me = Math.round(q); let rp = null; const early = !i0 && morning < 1 && S[1] ? 1 - s5(morning) : 0;   // the page opens under the stars, then the sun comes

@@ -54,3 +54,5 @@
 @media (max-width:760px){.lv .sp0 .rail{grid-auto-columns:74vw}.lv .sp0 .c-i img{left:6%;width:88%}.lv .sp0 .c-n{font-size:19px}.lv .sp0 .c-t{font-size:15px}.lv .sp0 .c-p{font-size:19px}.lv .sp0 .add{right:14px;width:42px;height:42px}}
 /* a phone turned on its side */
 @media (max-height:520px) and (orientation:landscape){.sk-h{inset-block-start:12px}.sk-h svg{width:210px}.sk-n b{font-size:46px;white-space:nowrap}.sk-n span{font-size:16px}.sk-l>li{bottom:22px}.sk-b strong{font-size:19px}.sk-b .b{min-height:46px;padding:0 22px;font-size:16px}}
+/* where the living valley comes, the still pictures of the home page are not fetched at all */
+.w2 .hm .vl::before,.w2 .hm .vl i{background-image:none!important}.w2 .hm :is(.gl-r,.sp0 .rail) .c-i::before{background-image:none!important;content:none!important}
