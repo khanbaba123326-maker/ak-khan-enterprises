@@ -2,7 +2,7 @@
 // The name, the city and the address go only into the message the customer sends. They are not stored or counted.
 import { $, $$, B, D, data, esc, hit, read, rs, write } from './core.js';
 const id = n => D.getElementById(n), list = id('oi'), form = id('of'), NUM = '923067000682'; let by = {}, sizes = {};
-const items = () => read().filter(x => by[x.s]).map(x => ({ ...x, p: by[x.s], pr: x.z ? (sizes[x.s]?.find(v => v[0] === x.z)?.[1] ?? 0) : by[x.s].p, nm: by[x.s].bn + ' ' + by[x.s].n + (x.z ? ` ${x.z}"` : '') }));
+const items = () => read().filter(x => by[x.s]).map(x => ({ ...x, p: by[x.s], pr: x.z ? (sizes[x.s]?.find(v => v[0] === x.z)?.[1] ?? 0) : by[x.s].p, nm: by[x.s].bn + ' ' + by[x.s].n + (x.z ? ` ${x.z}"` : '') + (by[x.s].k ? `, ${by[x.s].k}` : '') }));
 const same = (a, s, z) => a.s === s && (a.z || 0) === (z || 0);
 function setQ(s, z, q) { let a = read(); a = q < 1 ? a.filter(x => !same(x, s, z)) : a.map(x => same(x, s, z) ? { ...x, q: Math.min(99, q) } : x); write(a); draw(); }
 function draw() {
