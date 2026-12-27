@@ -153,6 +153,5 @@ D.addEventListener('visibilitychange', () => { if (!share || board.hidden) retur
 // the code never stays in the address, so a copied address opens nothing
 const byLink = () => { const x = read(location.hash); if (location.hash) history.replaceState(null, '', location.pathname + location.search); return x; };
 addEventListener('hashchange', () => { const x = byLink(); if (x) arrive(x); });
-const list = D.createElement('script'); list.src = 'assets/search-data.js';
 const boot = async () => { try { const j = await fetch('assets/products.json').then(r => r.json()); goods = Object.fromEntries(j.i.map(([s, n, b]) => [s, { name: j.b[b] + ' ' + n, cut: 'img/s/' + s + '.webp', tile: '' }])); } catch { goods = {}; } const x = byLink(); if (x) return arrive(x); let t; try { t = JSON.parse(store.get(TAB, sessionStorage)); } catch { /* nothing kept */ } if (t && Date.now() - t.t < REST && kept()) start(read(t.x)); else shut(); };
-list.onload = boot; list.onerror = boot; D.head.append(list);
+boot();
