@@ -1,0 +1,3 @@
+// The arrows beside every row of products.
+import { $$, D, calm } from './core.js';
+export function rails(root = D) { $$('.ar', root).forEach(a => { const r = D.getElementById(a.dataset.ar), [p, n] = $$('button', a); if (!r || a.dataset.on) return; a.dataset.on = 1; const go = d => r.scrollBy({ left: d * r.clientWidth * .82, behavior: calm ? 'auto' : 'smooth' }), up = () => { p.disabled = r.scrollLeft < 8; n.disabled = r.scrollLeft + r.clientWidth > r.scrollWidth - 8; }; p.onclick = () => go(-1); n.onclick = () => go(1); r.addEventListener('scroll', up, { passive: true }); new ResizeObserver(up).observe(r); up(); }); }

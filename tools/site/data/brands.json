@@ -4,8 +4,8 @@
   "n": "DJI",
   "p": "Drones, pocket cameras, gimbals and microphones.",
   "logo": 1,
-  "w": 262,
-  "h0": 160
+  "w": 196,
+  "h0": 120
  },
  {
   "k": "samsung",
@@ -20,24 +20,24 @@
   "n": "Audionic",
   "p": "Pakistan’s own sound: earbuds, soundbars and trolley speakers.",
   "logo": 1,
-  "w": 573,
-  "h0": 139
+  "w": 495,
+  "h0": 120
  },
  {
   "k": "dahua",
   "n": "Dahua",
   "p": "WiFi cameras, CCTV cameras and recorders.",
   "logo": 1,
-  "w": 513,
-  "h0": 155
+  "w": 397,
+  "h0": 120
  },
  {
   "k": "tp-link",
   "n": "TP-Link",
   "p": "Archer routers, Deco mesh, Omada for business and Tapo cameras.",
   "logo": 1,
-  "w": 160,
-  "h0": 160,
+  "w": 120,
+  "h0": 120,
   "icon": 1
  },
  {
@@ -45,24 +45,24 @@
   "n": "EZVIZ",
   "p": "Home cameras, battery cameras, doorbells and locks.",
   "logo": 1,
-  "w": 561,
-  "h0": 142
+  "w": 474,
+  "h0": 120
  },
  {
   "k": "imou",
   "n": "IMOU",
   "p": "Easy WiFi cameras for homes and shops.",
   "logo": 1,
-  "w": 579,
-  "h0": 138
+  "w": 503,
+  "h0": 120
  },
  {
   "k": "ubiquiti",
   "n": "Ubiquiti",
   "p": "UniFi WiFi and cameras, and airMAX long-range links.",
   "logo": 1,
-  "w": 160,
-  "h0": 160,
+  "w": 120,
+  "h0": 120,
   "icon": 1
  },
  {
@@ -70,40 +70,40 @@
   "n": "Ruijie Reyee",
   "p": "Cloud-managed WiFi and switches for offices and homes.",
   "logo": 1,
-  "w": 440,
-  "h0": 160
+  "w": 330,
+  "h0": 120
  },
  {
   "k": "tenda",
   "n": "Tenda",
   "p": "Simple, low-cost routers, mesh and switches.",
   "logo": 1,
-  "w": 573,
-  "h0": 138
+  "w": 498,
+  "h0": 120
  },
  {
   "k": "dany",
   "n": "Dany",
   "p": "Smartwatches, earbuds, tablets, TV boxes and power banks.",
   "logo": 1,
-  "w": 547,
-  "h0": 145
+  "w": 453,
+  "h0": 120
  },
  {
   "k": "sony",
   "n": "Sony",
   "p": "BRAVIA televisions.",
   "logo": 1,
-  "w": 647,
-  "h0": 123
+  "w": 631,
+  "h0": 120
  },
  {
   "k": "lg",
   "n": "LG",
   "p": "4K smart televisions.",
   "logo": 1,
-  "w": 356,
-  "h0": 160
+  "w": 267,
+  "h0": 120
  },
  {
   "k": "hikvision",

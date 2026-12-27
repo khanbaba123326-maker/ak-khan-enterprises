@@ -1,188 +1,286 @@
 {
- "slides": [
+ "tabs": [
   {
-   "i": "flip",
-   "h": "Your trips, from above",
-   "p": "DJI Flip folds into a small bag, takes off from your palm and films in 4K.",
-   "a": "See DJI Flip",
-   "u": "products/dji-flip.html"
+   "n": "DJI",
+   "u": "brands/dji.html",
+   "l": [
+    "dji-mini-5-pro",
+    "dji-air-3s",
+    "dji-neo",
+    "dji-mini-4k",
+    "dji-avata-2",
+    "dji-mini-4-pro",
+    "osmo-pocket-4",
+    "dji-mic-3",
+    "osmo-action-6",
+    "dji-mavic-4-pro"
+   ]
   },
   {
-   "i": "guard",
-   "h": "Know what happens at home",
-   "p": "See your door, your shop or your field on your phone, day and night.",
-   "a": "See security cameras",
-   "u": "categories/cctv.html"
+   "n": "TVs",
+   "u": "categories/displays.html",
+   "l": [
+    "samsung-crystal-uhd-u8000f",
+    "samsung-qled-q7f",
+    "samsung-oled-s90f",
+    "samsung-the-frame",
+    "samsung-neo-qled-qn70f",
+    "sony-55-inch-bravia",
+    "samsung-odyssey-g5-g55c",
+    "lg-55-inch-smart-led",
+    "samsung-43-inch-led",
+    "samsung-oled-s85f"
+   ]
   },
   {
-   "i": "frame",
-   "lt": 1,
-   "h": "A TV that hangs like a picture",
-   "p": "Samsung The Frame shows art when nobody is watching.",
-   "a": "See The Frame",
-   "u": "products/samsung-the-frame.html"
+   "n": "Audionic",
+   "u": "brands/audionic.html",
+   "l": [
+    "trance-move-speaker",
+    "orchestra-pro-soundbar",
+    "audionic-party-speaker",
+    "elite-2000-soundbar",
+    "trance-t400-trolley-speaker",
+    "mega-100-advance",
+    "prism-600-soundbar",
+    "mehfil-mh-40s-advance",
+    "boom-box-102",
+    "vision-55"
+   ]
   },
   {
-   "i": "dive",
-   "h": "Take it under water",
-   "p": "Osmo Action 5 Pro goes 20 metres deep without a case.",
-   "a": "See Osmo Action 5 Pro",
-   "u": "products/osmo-action-5-pro.html"
+   "n": "Headphones",
+   "u": "categories/headphones.html",
+   "l": [
+    "trance-airbud-850",
+    "trance-infinity-headphones",
+    "battlebuds-pro",
+    "airbud-550-slide",
+    "trance-airbud-830",
+    "dany-alpha-airdots-500",
+    "airbud-595",
+    "hammer-headphones",
+    "battlebuds-neo-32-db-anc",
+    "airbud-5"
+   ]
+  },
+  {
+   "n": "Security",
+   "u": "categories/cctv.html",
+   "l": [
+    "ezviz-outdoor-camera",
+    "imou-ranger-2-pro-2k",
+    "dahua-5mp-bullet-camera",
+    "ezviz-indoor-camera",
+    "imou-ranger-series",
+    "dahua-dhi-nvr2108hs-4ks3",
+    "hikvision-5mp-bullet-camera",
+    "tiandy-tc-c331",
+    "ezviz-hb8-pro-kit",
+    "imou-cruiser-dual-2c-4g"
+   ]
   }
  ],
- "new": {
-  "h": "Fly and film with DJI",
-  "p": "Drones, pocket cameras, gimbals and microphones.",
-  "l": [
-   "dji-mini-5-pro",
-   "osmo-pocket-4",
+ "sky": [
+  {
+   "s": "dji-inspire-3",
+   "b": "DJI",
+   "n": "Inspire 3",
+   "h": 0,
+   "g": 0,
+   "z": 1,
+   "r": 2.407
+  },
+  {
+   "s": "dji-ronin-4d",
+   "b": "DJI",
+   "n": "Ronin 4D",
+   "h": 0,
+   "g": 0,
+   "z": 1,
+   "r": 1.173
+  },
+  {
+   "s": "dji-matrice-400",
+   "b": "DJI",
+   "n": "Matrice 400",
+   "h": 0,
+   "g": 0,
+   "z": 1,
+   "r": 1.953
+  },
+  {
+   "s": "samsung-neo-qled-qn900f",
+   "b": "Samsung",
+   "n": "Neo QLED 8K",
+   "h": 1,
+   "g": 1,
+   "z": 1,
+   "r": 1.626,
+   "e": 1
+  },
+  {
+   "s": "samsung-oled-s90f",
+   "b": "Samsung",
+   "n": "OLED S90F",
+   "h": 1,
+   "g": 1,
+   "z": 1,
+   "r": 1.564,
+   "e": 1
+  },
+  {
+   "s": "trance-t400-trolley-speaker",
+   "b": "Audionic",
+   "n": "Trance T400",
+   "h": 1,
+   "g": 1.3,
+   "z": 1.1,
+   "r": 0.545
+  },
+  {
+   "s": "trance-move-speaker",
+   "b": "Audionic",
+   "n": "Trance Move",
+   "h": 1,
+   "g": 1.5,
+   "z": 0.94,
+   "r": 1.74
+  },
+  {
+   "s": "trance-infinity-headphones",
+   "b": "Audionic",
+   "n": "Trance Infinity",
+   "h": 1,
+   "g": 1.5,
+   "z": 0.94,
+   "r": 0.649
+  },
+  {
+   "s": "dji-rs-5",
+   "b": "DJI",
+   "n": "RS 5",
+   "h": 2,
+   "g": 0,
+   "z": 1.12,
+   "r": 0.563
+  },
+  {
+   "s": "osmo-360",
+   "b": "DJI",
+   "n": "Osmo 360",
+   "h": 2,
+   "g": 0,
+   "z": 0.9,
+   "r": 0.752
+  },
+  {
+   "s": "ezviz-hb8-pro-kit",
+   "b": "EZVIZ",
+   "n": "HB8 Pro Solar",
+   "h": 3,
+   "g": 0,
+   "z": 0.8,
+   "r": 1.362
+  },
+  {
+   "s": "dji-mavic-4-pro",
+   "b": "DJI",
+   "n": "Mavic 4 Pro",
+   "h": 3,
+   "g": 0,
+   "z": 1,
+   "r": 2.198
+  },
+  {
+   "s": "dji-air-3s",
+   "b": "DJI",
+   "n": "Air 3S",
+   "h": 3,
+   "g": 0,
+   "z": 1,
+   "r": 2.299
+  },
+  {
+   "s": "dji-mini-5-pro",
+   "b": "DJI",
+   "n": "Mini 5 Pro",
+   "h": 3,
+   "g": 0,
+   "z": 0.94,
+   "r": 1.799
+  }
+ ],
+ "film": [
+  [
+   0,
    "dji-air-3s",
-   "dji-neo",
-   "dji-mic-3",
-   "osmo-action-6",
-   "dji-mini-4k",
-   "dji-mavic-4-pro",
-   "dji-avata-2",
-   "osmo-mobile-8p",
-   "dji-neo-2",
-   "dji-rs-5"
-  ]
- },
- "fly": [
-  {
-   "i": "run",
-   "h": "It follows you by itself",
-   "p": "DJI Neo weighs 135 grams and needs no controller.",
-   "a": "See DJI Neo",
-   "u": "products/dji-neo.html"
-  },
-  {
-   "i": "car",
-   "h": "Steady shots, by hand",
-   "p": "DJI RS 5 carries your camera and takes the shake away.",
-   "a": "See DJI RS 5",
-   "u": "products/dji-rs-5.html"
-  }
- ],
- "loud": {
-  "h": "Audionic, loud and clear",
-  "p": "Pakistan’s own sound, for the living room and the street.",
-  "l": [
-   "trance-move-speaker",
-   "orchestra-pro-soundbar",
-   "audionic-party-speaker",
-   "elite-2000-soundbar",
-   "trance-t400-trolley-speaker",
-   "mega-100-advance",
-   "prism-600-soundbar",
-   "mehfil-mh-40s-advance",
-   "boom-box-102",
-   "vision-55"
-  ]
- },
- "guard": {
-  "top": {
-   "i": "solar",
-   "h": "The sun keeps it awake",
-   "p": "A camera with its own battery and solar panel. Put it where no cable reaches.",
-   "a": "See solar cameras",
-   "u": "categories/cctv.html?g=Battery%20and%20solar%20cameras"
-  },
-  "q": [
-   {
-    "c": "cctv",
-    "g": "Indoor WiFi cameras",
-    "s": "imou-ranger-2-pro-2k"
-   },
-   {
-    "c": "cctv",
-    "g": "Outdoor WiFi cameras",
-    "s": "ezviz-h9c-dual-3k"
-   },
-   {
-    "c": "cctv",
-    "g": "Recorders",
-    "s": "dahua-dhi-nvr2108hs-4ks3"
-   },
-   {
-    "c": "cctv",
-    "g": "Doorbells",
-    "s": "ezviz-db2-b"
-   }
-  ]
- },
- "tv": {
-  "h": "Screens for every wall",
-  "p": "From a 24-inch monitor to a 98-inch television.",
-  "l": [
-   "samsung-crystal-uhd-u8000f",
-   "samsung-qled-q7f",
-   "samsung-oled-s90f",
-   "samsung-the-frame",
-   "samsung-neo-qled-qn70f",
-   "sony-55-inch-bravia",
-   "samsung-odyssey-g5-g55c",
-   "lg-55-inch-smart-led",
-   "samsung-43-inch-led",
-   "samsung-oled-s85f"
-  ]
- },
- "wifi": {
-  "top": [
-   {
-    "i": "mesh",
-    "lt": 1,
-    "h": "One WiFi for the whole house",
-    "p": "Mesh units work together, so the signal follows you upstairs.",
-    "a": "See mesh WiFi",
-    "u": "categories/networking.html?g=Mesh%20WiFi"
-   },
-   {
-    "i": "router",
-    "lt": 1,
-    "h": "A router that keeps up",
-    "p": "TP-Link, Tenda and Ruijie, from a first router to WiFi 7.",
-    "a": "See routers",
-    "u": "categories/networking.html?g=WiFi%20routers"
-   }
+   "Air 3S"
   ],
-  "q": [
-   {
-    "c": "networking",
-    "g": "Long-range links",
-    "s": "ubiquiti-airmax-litebeam-5ac"
-   },
-   {
-    "c": "networking",
-    "g": "Access points",
-    "s": "ubiquiti-u7-pro"
-   },
-   {
-    "c": "networking",
-    "g": "4G and 5G routers",
-    "s": "tp-link-tl-mr100"
-   },
-   {
-    "c": "networking",
-    "g": "WiFi extenders",
-    "s": "tp-link-re705x"
-   }
+  [
+   1.52,
+   "dji-matrice-400",
+   "Matrice 400"
+  ],
+  [
+   2.88,
+   "dji-ronin-4d",
+   "Ronin 4D"
+  ],
+  [
+   4.88,
+   "dji-mavic-4-pro",
+   "Mavic 4 Pro"
+  ],
+  [
+   6.4,
+   "dji-ronin-4d",
+   "Ronin 4D"
+  ],
+  [
+   8.12,
+   "dji-mavic-4-pro",
+   "Mavic 4 Pro"
+  ],
+  [
+   9.64,
+   "dji-air-3s",
+   "Air 3S"
+  ],
+  [
+   11.0,
+   "dji-flycart-100",
+   "FlyCart 100"
+  ],
+  [
+   12.36,
+   "dji-neo",
+   "Neo"
+  ],
+  [
+   13.96,
+   "dji-agras-t100",
+   "Agras T100"
+  ],
+  [
+   15.36,
+   "dji-air-3s",
+   "Air 3S"
+  ],
+  [
+   16.72,
+   "dji-matrice-400",
+   "Matrice 400"
+  ],
+  [
+   18.08,
+   "dji-inspire-3",
+   "Inspire 3"
+  ],
+  [
+   20.72,
+   "dji-ronin-4d",
+   "Ronin 4D"
   ]
- },
- "ears": {
-  "h": "Earbuds and headphones",
-  "p": "For calls, for the gym, for the game.",
-  "l": [
-   "trance-airbud-850",
-   "trance-infinity-headphones",
-   "battlebuds-pro",
-   "airbud-550-slide",
-   "trance-airbud-830",
-   "dany-alpha-airdots-500",
-   "airbud-595",
-   "hammer-headphones",
-   "battlebuds-neo-32-db-anc",
-   "airbud-5"
-  ]
- }
+ ]
 }

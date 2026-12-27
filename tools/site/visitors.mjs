@@ -16,7 +16,7 @@ export const visitors = () => `<!DOCTYPE html>
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme:light)">
 <meta name="theme-color" content="#0b0b0b" media="(prefers-color-scheme:dark)">
-<link rel="preload" href="assets/fonts/ak-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/poppins-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="assets/visitors.css?v=${V}">
