@@ -33,4 +33,7 @@ const seen = $('#seen'); if (seen) { const me = B.dataset.s, a = looked().filter
 const SOCIAL = { 'instagram.com': 'Instagram', 'facebook.com': 'Facebook', 'youtube.com': 'YouTube', 'tiktok.com': 'TikTok' };
 D.addEventListener('click', e => { const a = e.target.closest?.('a[href]'); if (!a) return; if (a.protocol === 'tel:') return hit('call'); if (a.hostname === 'wa.me') return a.id === 'again' ? undefined : hit('whatsapp', B.dataset.s ? { p: B.dataset.s } : undefined); const s = SOCIAL[a.hostname.replace(/^www\./, '')]; if (s) hit('social', { to: s }); }, { capture: true });
 
+// ---------- the top picture comes to life when the page has finished loading ----------
+const hx = $('.hx[data-l]'); if (hx) { const go = () => import('./live.js').then(m => m.live(hx)).catch(() => { /* the picture stays */ }); if (D.readyState === 'complete') setTimeout(go, 200); else addEventListener('load', () => setTimeout(go, 200)); }
+
 const own = { home: () => import('./home.js'), list: () => import('./list.js'), product: () => import('./product.js'), order: () => import('./order.js'), search: () => import('./list.js'), compare: () => import('./compare.js') }[B.dataset.p]; own?.();

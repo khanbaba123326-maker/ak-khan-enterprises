@@ -108,11 +108,17 @@
  {
   "k": "hikvision",
   "n": "Hikvision",
-  "p": "CCTV cameras."
+  "p": "CCTV cameras.",
+  "logo": 1,
+  "w": 663,
+  "h0": 84
  },
  {
   "k": "tiandy",
   "n": "Tiandy",
-  "p": "CCTV cameras and recorders."
+  "p": "CCTV cameras and recorders.",
+  "logo": 1,
+  "w": 386,
+  "h0": 116
  }
 ]
