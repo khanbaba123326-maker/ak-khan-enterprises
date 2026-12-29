@@ -15,6 +15,7 @@ Everything is built from the data in `data/` into plain pages.
 - `has.mjs` "What it has / What it needs", read out of the product's own data
 - `kinds.mjs` the categories on the home page; `home.mjs` + `src/flight.js` + `src/reel.js` the flight on the home page
 - `data/made.json` pictures and films the maker took with this very product, in the order of a story: `i` picture (`img/v`), `v` film (`img/r`, `-m` upright), `t` small one in a pair, `L` one place through several lenses, `si`/`sv` the screen of a drone shown whole (last number = width : height)
+- `src/motion.css` soft movement of the whole site (made by somebody else for the owner, commit 68ac6fa0, taken over unchanged)
 - `src/scene.js` films that move with the scroll (`img/move/<name>.bin`, `-m` = upright)
 - `data/hd.json` sizes of the HD pictures, `data/roi.json` where the camera looks closely, `data/photos.json` the makers' photographs, `data/clips.json` their films, `data/screens.json` where the picture is on a television
 - `img/hd` HD cut-outs (`-m` for phones), `img/q` other views and colours, `img/t` small ones, `img/v` photographs, `img/r` short films, `img/e` places (`img/e/s` small ones for cards), `img/y` films and pictures of the stories and of the home page, `img/s` pictures for shared links
