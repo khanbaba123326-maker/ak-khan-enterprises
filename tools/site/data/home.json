@@ -81,148 +81,96 @@
    ]
   }
  ],
- "sky": [
+ "pass": [
   {
-   "s": "dji-mavic-4-pro",
-   "b": "DJI",
-   "n": "Mavic 4 Pro",
-   "h": 0,
-   "z": 1,
-   "r": 2.198,
-   "w": [
-    [
-     "dji-avata-360",
-     2.486,
-     -1.35,
-     0.8,
-     4.4,
-     0.86
+   "s": "dji-mini-5-pro",
+   "pic": "m5p-hero",
+   "x": {
+    "k": "close",
+    "i": "m5p-face",
+    "f": [
+     0.45,
+     0.42
     ],
-    [
-     "dji-mini-5-pro",
-     1.799,
-     1.55,
-     0.92,
-     5.6,
-     0.86
+    "fm": [
+     0.4,
+     0.43
+    ],
+    "p": [
+     0.517,
+     0.682,
+     0.0363,
+     0.0645
+    ],
+    "pm": [
+     0.53,
+     0.539,
+     0.08,
+     0.0452
     ]
-   ],
-   "u": 1
+   }
   },
   {
-   "s": "osmo-pocket-4",
-   "b": "DJI",
-   "n": "Osmo Pocket 4",
-   "h": 4,
-   "z": 1.12,
-   "r": 0.27
-  },
-  {
-   "s": "imou-cruiser-z",
-   "b": "IMOU",
-   "n": "Cruiser Z",
-   "h": 3,
-   "z": 1.12,
-   "r": 0.662
-  },
-  {
-   "s": "samsung-neo-qled-qn900f",
-   "b": "Samsung",
-   "n": "Neo QLED 8K",
-   "h": 1,
-   "z": 1,
-   "r": 1.626,
-   "g": 1,
-   "e": 1
+   "s": "osmo-action-6",
+   "pic": "a6-hero",
+   "x": {
+    "k": "lens",
+    "p": [
+     0.531,
+     0.555,
+     0.03,
+     0.0533
+    ],
+    "pm": [
+     0.595,
+     0.556,
+     0.085,
+     0.0571
+    ]
+   }
   },
   {
    "s": "trance-t400-trolley-speaker",
-   "b": "Audionic",
-   "n": "Trance T400",
-   "h": 1,
-   "z": 1.1,
-   "r": 0.545,
-   "g": 1.3
+   "w": "skyline",
+   "im": [
+    "trance-t400-trolley-speaker",
+    "trance-t400-trolley-speaker-2"
+   ],
+   "x": {
+    "k": "ring",
+    "t": [
+     0.62,
+     0.03
+    ],
+    "p": [
+     0.4995,
+     0.483,
+     0.3217,
+     0.313
+    ]
+   }
   },
   {
-   "s": "dany-boss-pro",
-   "b": "Dany",
-   "n": "Boss Pro",
-   "h": 2,
-   "z": 1,
-   "r": 0.866
+   "s": "dji-air-3s",
+   "pic": "a3s-dusk",
+   "x": {
+    "k": "on",
+    "f": [
+     0.473,
+     0.498
+    ],
+    "fm": [
+     0.432,
+     0.498
+    ]
+   }
+  },
+  {
+   "s": "dji-neo-2",
+   "pic": "neo2-dog",
+   "x": {
+    "k": "end"
+   }
   }
- ],
- "film": [
-  [
-   0,
-   "dji-air-3s",
-   "Air 3S"
-  ],
-  [
-   1.52,
-   "dji-matrice-400",
-   "Matrice 400"
-  ],
-  [
-   2.88,
-   "dji-ronin-4d",
-   "Ronin 4D"
-  ],
-  [
-   4.88,
-   "dji-mavic-4-pro",
-   "Mavic 4 Pro"
-  ],
-  [
-   6.4,
-   "dji-ronin-4d",
-   "Ronin 4D"
-  ],
-  [
-   8.12,
-   "dji-mavic-4-pro",
-   "Mavic 4 Pro"
-  ],
-  [
-   9.64,
-   "dji-air-3s",
-   "Air 3S"
-  ],
-  [
-   11,
-   "dji-flycart-100",
-   "FlyCart 100"
-  ],
-  [
-   12.36,
-   "dji-neo",
-   "Neo"
-  ],
-  [
-   13.96,
-   "dji-agras-t100",
-   "Agras T100"
-  ],
-  [
-   15.36,
-   "dji-air-3s",
-   "Air 3S"
-  ],
-  [
-   16.72,
-   "dji-matrice-400",
-   "Matrice 400"
-  ],
-  [
-   18.08,
-   "dji-inspire-3",
-   "Inspire 3"
-  ],
-  [
-   20.72,
-   "dji-ronin-4d",
-   "Ronin 4D"
-  ]
  ]
 }

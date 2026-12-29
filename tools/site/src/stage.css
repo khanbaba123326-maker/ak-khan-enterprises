@@ -1,0 +1,21 @@
+/* the stage of one product */
+.st{position:relative;height:calc((var(--n) - 1)*92vh + 100vh);height:calc((var(--n) - 1)*92svh + 100svh)}
+.pin{position:sticky;top:0;height:100vh;height:100svh;min-height:520px;overflow:hidden;background:#0b0d0f}
+/* a real place, out of focus, as a fast lens shows it; then the sign of the shop; then the product, sharp, in front */
+.wd{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;opacity:0;visibility:hidden}.wd.on{opacity:1;visibility:visible}.pin .wd{will-change:transform,opacity}
+.vg{position:absolute;inset:0;background:linear-gradient(rgb(4 5 7/.62),rgb(4 5 7/.20) 26%,rgb(4 5 7/.18) 52%,rgb(4 5 7/.42) 78%,rgb(4 5 7/.8))}.vg2{position:absolute;inset:0;background:linear-gradient(rgb(4 5 7/.66),rgb(4 5 7/.30) 7%,rgb(4 5 7/0) 15%,rgb(4 5 7/0) 50%,rgb(4 5 7/.34) 71%,rgb(4 5 7/.88));pointer-events:none}
+.sign{position:absolute;left:var(--gut);top:37%;width:min(37vw,780px);height:auto;translate:0 -50%;color:#fff;opacity:.36;will-change:transform}
+.l{--w:min(46vw,calc(66svh*var(--r)),calc(var(--n)*1.02px));position:absolute;left:68%;top:44%;width:var(--w);height:auto;aspect-ratio:var(--r);max-width:none;translate:-50% -50%;opacity:0;visibility:hidden;will-change:transform,opacity}.l.on{opacity:1;visibility:visible}
+.tx{position:absolute;z-index:2;left:var(--gut);right:var(--gut);bottom:clamp(28px,7svh,72px);display:flex;align-items:flex-end;justify-content:space-between;gap:28px;opacity:0;visibility:hidden}.tx.on{opacity:1;visibility:visible}
+.tx h1,.tx h2{font-size:clamp(46px,7.2vw,132px);max-width:9.5em}.tx h2{font-size:clamp(44px,6.6vw,120px)}.tx .n2{font-size:clamp(40px,5.6vw,102px)}.tx .n3{font-size:clamp(32px,3.9vw,72px);line-height:1.08;max-width:13em}.tx .n4{font-size:clamp(26px,3vw,54px);line-height:1.1;max-width:15em}
+.br{display:inline-block;font-size:clamp(15px,1.3vw,21px);font-weight:500;margin-bottom:4px}.br:hover{text-decoration:underline;text-underline-offset:4px}.tx p{font-size:clamp(17px,1.6vw,27px);line-height:1.35;margin-top:10px;max-width:26em}.tx .ty{font-size:clamp(16px,1.25vw,21px);color:var(--ink2)}.cd{overflow-wrap:anywhere}
+.r{display:flex;flex-direction:column;align-items:flex-end;gap:14px;flex:none}.tx .p{font-size:clamp(22px,2vw,34px);font-weight:500;line-height:1.15;margin:0;font-variant-numeric:tabular-nums;text-align:right}.p small{font-size:.62em;font-weight:400;opacity:.82}.p .kt{display:block;margin-top:4px}.by{display:flex;gap:12px}
+.co{display:flex;align-items:center;gap:10px}.co-n{font-size:15.5px;margin-right:6px}.co button{width:34px;height:34px;border-radius:50%;background:linear-gradient(115deg,var(--x) 50%,var(--y) 50.5%);box-shadow:0 0 0 1.5px rgb(255 255 255/.34);transition:box-shadow .2s}.co button[aria-pressed=true]{box-shadow:0 0 0 3px var(--bg),0 0 0 5px #fff}
+.sz{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px}.sz button{min-width:60px;min-height:44px;border-radius:99px;box-shadow:inset 0 0 0 1.5px rgb(255 255 255/.4);padding:0 16px;font-weight:500;font-size:16px;transition:background .2s,color .2s}.sz button:hover{background:var(--soft2)}.sz button[aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:none}
+.l.ph{border-radius:26px;object-fit:cover;background:#fff;box-shadow:0 40px 120px rgb(0 0 0/.5)}
+@media (min-aspect-ratio:1/1){.tx .n3,.tx .n4{max-width:min(13em,40vw)}}
+@media (max-aspect-ratio:1/1){.sign{left:50%;top:calc(var(--hd) + 5.4svh);width:min(66vw,440px);translate:-50% -50%;opacity:.92}.l{--w:min(88vw,calc(41svh*var(--r)),calc(var(--n)*.66px));left:50%;top:calc(var(--hd) + 33svh)}}
+@media (max-width:760px){.tx{display:block;bottom:24px}.co{min-height:47px}.co-n{line-height:1.45;flex:0 1 auto}.r{align-items:stretch;gap:12px;margin-top:14px}.tx .p{text-align:left}.by .b{flex:1;padding:0 14px}.sz{justify-content:flex-start}.p .kt{display:inline;margin-left:10px}}
+@media (max-height:520px) and (min-aspect-ratio:1/1){.pin{min-height:320px}.l{top:41%}.sign{top:30%;width:min(30vw,300px)}.tx h1,.tx h2,.tx .n2,.tx .n3,.tx .n4{font-size:34px;line-height:1.06}.tx{bottom:18px}}
+@media (max-aspect-ratio:1/1) and (max-height:790px){.l{--w:min(84vw,calc(36svh*var(--r)),calc(var(--n)*.62px));top:calc(var(--hd) + 30svh)}}
+@media (prefers-reduced-motion:reduce){.l{will-change:auto}}

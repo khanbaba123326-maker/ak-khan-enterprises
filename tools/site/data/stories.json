@@ -1,0 +1,77 @@
+{
+"dji-mavic-4-pro": {"hero": {"i": "y/m4p-hero", "m": "y/m4p-hero-m", "pos": "50% 82%"}, "end": {"i": "y/m4p-head", "pos": "6% 0", "c": "head", "mpos": "16% 0"}, "d": [["Main camera", "4/3 CMOS, 100 MP, f/2.0 to f/11"], ["Medium tele", "70 mm, 48 MP, f/2.8"], ["Long tele", "168 mm, 50 MP, f/2.8"], ["Film", "6K/60 HDR, 4K/120"], ["Gimbal", "360°, looks 70° up"], ["Flight time", "Up to 51 min"], ["Top speed", "90 km/h"], ["Wind", "Holds up to 43 km/h"], ["Picture to the remote", "Up to 30 km"], ["Obstacle sensing", "All directions, from 0.1 lux"], ["Return to home", "Flies back by itself"], ["Storage", "64 GB built in"], ["Weight", "1,063 g"], ["Folded", "25.8 × 12.5 × 10.3 cm"], ["Open", "32.9 × 39.1 × 13.5 cm"], ["Works in", "−10 to 40 °C"]], "parts": [
+  {"t": "film", "v": "y/m4p-turn", "h": "360° camera", "p": "It turns all the way round. The horizon stays level, and film can stand upright for the phone."},
+  {"t": "nums", "l": [["100 MP", "Hasselblad main camera"], ["6K", "HDR film, 60 pictures a second"], ["51 min", "in the air on one battery, at most"], ["30 km", "picture to the remote, at most"]]},
+  {"t": "lens", "h": "Three lenses", "l": [{"i": "y/m4p-e28", "n": "28 mm", "a": "Hasselblad, 100 MP", "b": "For the whole view"}, {"i": "y/m4p-e70", "n": "70 mm", "a": "Medium tele, 48 MP", "b": "For people and buildings"}, {"i": "y/m4p-e168", "n": "168 mm", "a": "Long tele, 50 MP", "b": "For what is far away"}]},
+  {"t": "pic", "i": "y/m4p-s168", "c": "far", "alt": "A person on the ice in front of snow mountains", "h": "168 mm lens", "p": "Brings far things close. This photo was taken with it.", "pos": "62% 50%"},
+  {"t": "film", "v": "y/m4p-arch", "h": "6K film", "p": "Bright sky and dark rock in one picture, without losing either."},
+  {"t": "two", "l": [{"i": "y/m4p-hand", "h": "Folds into one hand", "p": "25.8 × 12.5 × 10.3 cm, 1,063 g"}, {"i": "y/m4p-remote", "h": "Remote with its own screen", "p": "DJI RC 2, no phone needed"}]},
+  {"t": "pic", "i": "y/m4p-night", "alt": "Mavic 4 Pro flying past icebergs at dusk", "h": "Sees obstacles at night", "p": "Sensors on every side work down to 0.1 lux. That is about as dark as a night with a full moon.", "pos": "43% 50%"},
+  {"t": "box", "i": "y/m4p-box", "alt": "Everything in the box", "l": ["Mavic 4 Pro with battery", "RC 2 remote with screen", "Cover for the camera", "Spare propellers", "Power adapter", "Cables for charging"]}
+]},
+"dji-air-3s": {"hero": {"i": "y/a3s-dusk", "m": "y/a3s-dusk-m", "pos": "50% 50%"}, "parts": [
+  {"t": "film", "v": "y/a3s-fly", "h": "45 minutes in the air", "p": "On one battery, at most."},
+  {"t": "nums", "l": [["1″", "main sensor"], ["4K/60", "HDR film, both cameras"], ["45 min", "in the air, at most"], ["20 km", "picture to the remote, at most"]]},
+  {"t": "lens", "h": "Two cameras", "l": [{"i": "y/a3s-wide", "n": "24 mm", "a": "1-inch sensor, 50 MP", "b": "For the whole view"}, {"i": "y/a3s-tele", "n": "70 mm", "a": "Medium tele, 48 MP", "b": "Brings far things close"}]},
+  {"t": "film", "v": "y/a3s-world", "h": "Over dunes and rocks", "p": "Colours stay true from bright sand to deep shade."},
+  {"t": "film", "v": "y/a3s-lake", "h": "Follows you by itself", "p": "Choose a person on the screen. The drone keeps them in the picture."},
+  {"t": "film", "v": "y/a3s-city", "h": "Clear at night", "p": "The large sensor shows bright lamps and dark streets in one picture."},
+  {"t": "pic", "i": "y/a3s-ski", "h": "Sees what is in the way", "p": "Sensors on every side, and a laser in front that also works in the dark.", "alt": "A skier with the Air 3S flying behind", "m": "y/a3s-ski-m"},
+  {"t": "two", "l": [{"i": "y/a3s-bat", "h": "Battery in, and off you go", "p": "Full again in about 80 minutes"}, {"i": "y/a3s-rc", "h": "Two kinds of remote", "p": "One holds your phone, one has its own screen. Ask for the set you want."}]}
+]},
+"dji-mini-5-pro": {"hero": {"i": "y/m5p-hero", "m": "y/m5p-hero-m", "pos": "42% 50%", "r": 1}, "parts": [
+  {"t": "go", "q": "m5-fly", "up": 1, "h": "Unfolds in one hand", "p": "Out of the bag, open the arms, set it down. It is ready to fly."},
+  {"t": "pic", "i": "y/m5p-face", "h": "1-inch camera", "p": "50 MP photos and 4K film in HDR, from a drone that weighs 249.9 g.", "alt": "The camera of the Mini 5 Pro from the front", "m": "y/m5p-face-m"},
+  {"t": "go", "q": "m5-in", "up": 1, "h": "Inside the camera", "p": "Behind the glass sits a 1-inch sensor. It is as large as in a good travel camera."},
+  {"t": "nums", "l": [["1″", "sensor, 50 MP"], ["4K/120", "slow motion"], ["36 min", "in the air, at most"], ["249.9 g", "ready to fly"]]},
+  {"t": "film", "v": "y/m5p-hike", "h": "Follows you by itself", "p": "On foot, on the bike, in the car. From behind, from the side or from the front."},
+  {"t": "film", "v": "y/m5p-up", "h": "Upright for the phone", "p": "The camera itself turns, so stories and reels use the whole picture."},
+  {"t": "film", "v": "y/m5p-lav", "h": "Calm colours at sunset", "p": "They stay soft and natural, from the first light to the last."},
+  {"t": "pic", "i": "y/m5p-walk", "h": "Sees what is in the way", "p": "Sensors on every side, and a laser in front that also works in the dark.", "alt": "Mini 5 Pro above two walkers", "m": "y/m5p-walk-m"},
+  {"t": "film", "v": "y/m5p-bay", "h": "A bay from above", "p": "One button, and it flies the round by itself."},
+  {"t": "two", "l": [{"i": "y/m5p-bat", "h": "A battery for every trip", "p": "36 minutes, or 52 with the larger one"}, {"i": "y/m5p-rc", "h": "Two kinds of remote", "p": "One holds your phone, one has its own screen. Ask for the set you want."}]}
+]},
+"dji-neo-2": {"parts": [
+  {"t": "pic", "i": "y/neo2-palm", "h": "Starts from your hand", "p": "No remote needed. It takes off from your palm and lands there again.", "alt": "Neo 2 above an open hand", "m": "y/neo2-palm-m"},
+  {"t": "nums", "l": [["151 g", "light"], ["4K", "film, up to 100 pictures a second"], ["19 min", "in the air, at most"], ["12 m/s", "as fast as it follows"]]},
+  {"t": "film", "v": "y/neo2-hover", "h": "Stands still in the air", "p": "It holds its place by itself while you choose the shot."},
+  {"t": "film", "v": "y/neo2-bike", "h": "Follows you through the trees", "p": "It sees on every side and flies around what is in the way."},
+  {"t": "film", "v": "y/neo2-climb", "h": "Both hands stay free", "p": "Show it your hand: it comes closer, moves back or goes to the side."},
+  {"t": "pic", "i": "y/neo2-dog", "h": "For the whole family", "p": "Guards all round the propellers.", "alt": "Neo 2 filming two cyclists and a dog", "m": "y/neo2-dog-m"},
+  {"t": "film", "v": "y/neo2-kayak", "h": "Steady in the wind", "p": "The camera hangs on two moving axes and keeps the horizon level."},
+  {"t": "pic", "i": "y/neo2-set", "h": "Farther with the remote", "p": "With the remote and its antenna part it flies much farther. Ask for the set you want.", "alt": "Neo 2 with remote, batteries and charger", "m": "y/neo2-set-m"}
+]},
+"osmo-pocket-4": {"parts": [
+  {"t": "film", "v": "y/pk4-turn", "h": "Turn the screen, it films", "p": "That is all. No menu, nothing to set."},
+  {"t": "nums", "l": [["1″", "sensor"], ["4K/240", "slow motion"], ["240 min", "on one battery, at most"], ["18 min", "to charge to 80 %"]]},
+  {"t": "pic", "i": "y/pk4-grass", "h": "Stands and follows you", "p": "It finds your face, turns with you and keeps you in the middle.", "alt": "Osmo Pocket 4 standing in the grass", "m": "y/pk4-grass-m"},
+  {"t": "film", "v": "y/pk4-city", "h": "Films at night", "p": "The 1-inch sensor collects a lot of light, so the city stays clear."},
+  {"t": "pic", "i": "y/pk4-view", "h": "The whole view", "p": "A 20 mm lens. You, your friends and the city fit into one picture.", "alt": "Filming a city from above", "m": "y/pk4-view-m"},
+  {"t": "two", "l": [{"i": "y/pk4-hand", "h": "190 g", "p": "Fits in a pocket"}, {"i": "y/pk4-night", "h": "Three axes", "p": "Hold the head still while you walk"}]}
+]},
+"dji-avata-360": {"hero": {"i": "y/av-hero", "m": "y/av-hero-m", "pos": "50% 50%"}, "parts": [
+  {"t": "film", "v": "y/av-planet", "h": "Films everything around it", "p": "Two lenses see in all directions at once. You choose the direction later."},
+  {"t": "nums", "l": [["8K/60", "360° film in HDR"], ["23 min", "in the air, at most"], ["18 m/s", "top speed"], ["455 g", "with battery"]]},
+  {"t": "pic", "i": "y/av-ride", "h": "Right beside you", "p": "It follows a rider by itself.", "alt": "Avata 360 beside two cyclists above the sea", "m": "y/av-ride-m"},
+  {"t": "film", "v": "y/av-peak", "h": "Put on the goggles", "p": "You see what the drone sees, as if you sat in front."},
+  {"t": "film", "v": "y/av-road", "h": "Finds its line", "p": "Sensors on every side see rocks and trees."},
+  {"t": "two", "l": [{"i": "y/av-rock", "h": "Guards all round", "p": "They protect the propellers and what is near them"}, {"i": "y/av-set", "h": "Goggles and motion remote", "p": "Tilt your hand and it follows. Ask for the set you want."}]}
+]},
+"osmo-action-6": {"hero": {"i": "y/a6-hero", "m": "y/a6-hero-m", "pos": "50% 50%"}, "parts": [
+  {"t": "film", "v": "y/a6-dune", "h": "Made for dust and heat", "p": "It works from −20 to 45 °C."},
+  {"t": "nums", "l": [["1/1.1″", "square sensor"], ["20 m", "under water, no case"], ["4 h", "on one battery, at most"], ["149 g", "light"]]},
+  {"t": "go", "q": "a6-in", "up": 1, "h": "It opens and closes like an eye", "p": "In the dark it opens to f/2.0, in the sun it closes to f/4.0."},
+  {"t": "film", "v": "y/a6-ski", "h": "Stays level", "p": "You jump and turn. The picture does not."},
+  {"t": "pic", "i": "y/a6-snow", "h": "Snow, rain, mud", "p": "Take it out of the pocket and film. No case needed.", "alt": "Osmo Action 6 in the snow", "m": "y/a6-snow-m"},
+  {"t": "two", "l": [{"i": "y/a6-sea", "h": "20 m under water", "p": "60 m with the extra case"}, {"i": "y/a6-pack", "h": "Holds by magnet", "p": "On the bag, the helmet or the handlebar"}]},
+  {"t": "film", "v": "y/a6-hand", "h": "Two screens", "p": "One behind for the picture, one in front for yourself."}
+]},
+"dji-mic-3": {"parts": [
+  {"t": "film", "v": "y/mic-on", "h": "16 grams on the shirt", "p": "It holds by magnet or clip. Nobody notices it."},
+  {"t": "nums", "l": [["400 m", "range, in the open"], ["28 h", "with the case"], ["32-bit", "recording"], ["16 g", "each microphone"]]},
+  {"t": "pic", "i": "y/mic-hero", "h": "Every voice clear", "p": "The level sets itself. Loud and quiet voices both sound right.", "alt": "Two people with a small microphone on the jacket", "m": "y/mic-hero-m"},
+  {"t": "film", "v": "y/mic-knob", "h": "Four voices at once", "p": "One receiver shows and records up to four microphones."},
+  {"t": "two", "l": [{"i": "y/mic-table", "h": "Records by itself too", "p": "Each microphone keeps a copy inside"}, {"i": "y/mic-cam", "h": "On the camera or the phone", "p": "The adapters are in the case"}]},
+  {"t": "film", "v": "y/mic-macro", "h": "Quiet in the wind", "p": "Two steps of noise cancelling, and soft wind covers."}
+]}
+}

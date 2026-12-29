@@ -1,0 +1,185 @@
+{
+ "cat": {
+  "drones": [
+   10,
+   18
+  ],
+  "cameras": [
+   11,
+   14,
+   19
+  ],
+  "cctv": [
+   17,
+   16,
+   10
+  ],
+  "displays": [
+   12
+  ],
+  "networking": [
+   16,
+   19,
+   18
+  ],
+  "audio": [
+   13,
+   14
+  ],
+  "headphones": [
+   14,
+   13
+  ],
+  "watches": [
+   19,
+   11
+  ],
+  "power": [
+   18,
+   17
+  ],
+  "smart-home": [
+   15,
+   16
+  ]
+ },
+ "brand": {
+  "dji": 18,
+  "samsung": 12,
+  "audionic": 13,
+  "dahua": 17,
+  "tp-link": 16,
+  "ezviz": 15,
+  "imou": 10,
+  "ubiquiti": 19,
+  "ruijie": 16,
+  "tenda": 14,
+  "dany": 11,
+  "sony": 12,
+  "lg": 12,
+  "hikvision": 17,
+  "tiandy": 16,
+  "icsee": 15,
+  "v380": 10,
+  "signature": 13
+ },
+ "page": {
+  "about": 10,
+  "brands": 18,
+  "404": 30
+ },
+ "names": {
+  "10": "Passu, Hunza",
+  "11": "Attabad Lake, Hunza",
+  "12": "K2, Karakoram",
+  "13": "Hingol, Balochistan",
+  "14": "Kund Malir, Balochistan",
+  "15": "Laila Peak, Hushe",
+  "16": "Rakaposhi, Nagar",
+  "17": "Ganalo Peak, Nanga Parbat",
+  "18": "Passu Cones, Hunza",
+  "19": "Saif ul Malook, Kaghan"
+ },
+ "photos": [
+  [
+   10,
+   "Passu",
+   "Hunza, Gilgit-Baltistan",
+   "Jurjur Khona Sar and Passu Cones",
+   "Hunzavalley",
+   "https://commons.wikimedia.org/?curid=166690454",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0/"
+  ],
+  [
+   11,
+   "Attabad Lake",
+   "Hunza, Gilgit-Baltistan",
+   "Attabad lake 75",
+   "Hamza ahmed73",
+   "https://commons.wikimedia.org/wiki/File:Attabad_lake_75.jpg",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0/"
+  ],
+  [
+   12,
+   "K2",
+   "Karakoram, Gilgit-Baltistan",
+   "Last Light on the King",
+   "Muhammadbinmasood",
+   "https://commons.wikimedia.org/wiki/File:Last_Light_on_the_King.jpg",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0/"
+  ],
+  [
+   13,
+   "Hingol National Park",
+   "Balochistan",
+   "Hingol National Park Sunset, Balochistan",
+   "UmairAdeeb",
+   "https://commons.wikimedia.org/wiki/File:Hingol_National_Park_Sunset,_Balochistan.jpg",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0/"
+  ],
+  [
+   14,
+   "Kund Malir Beach",
+   "Balochistan",
+   "Kund Malir Beach, Hingol National Park, Balochistan",
+   "Furqanlw",
+   "https://commons.wikimedia.org/wiki/File:Kund_Malir_Beach,_Hingol_National_Park,_Balochistan.jpg",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0/"
+  ],
+  [
+   15,
+   "Laila Peak",
+   "Hushe Valley, Gilgit-Baltistan",
+   "Laila peak hushaye valley",
+   "Maqsood aktar",
+   "https://commons.wikimedia.org/wiki/File:Laila_peak_hushaye_valley.jpg",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0/"
+  ],
+  [
+   16,
+   "Rakaposhi",
+   "Nagar, Gilgit-Baltistan",
+   "Rakaposhi Mountain, GB",
+   "Thealimir",
+   "https://commons.wikimedia.org/wiki/File:Rakaposhi_Mountain,_GB.jpg",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0/"
+  ],
+  [
+   17,
+   "Ganalo Peak",
+   "Nanga Parbat, Gilgit-Baltistan",
+   "Sunset over Ganalo Peak",
+   "Mimalkera",
+   "https://commons.wikimedia.org/wiki/File:Sunset_over_Ganalo_Peak.jpg",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0/"
+  ],
+  [
+   18,
+   "Passu Cones",
+   "Hunza, Gilgit-Baltistan",
+   "Clouds in the Passu Cones - Hunza Valley",
+   "Shahbazaslam1",
+   "https://commons.wikimedia.org/wiki/File:Clouds_in_the_Passu_Cones_-_Hunza_Valley.jpg",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0/"
+  ],
+  [
+   19,
+   "Lake Saif ul Malook",
+   "Kaghan Valley, Khyber Pakhtunkhwa",
+   "Lake SaifulMalook",
+   "Muzaffar Bukhari",
+   "https://commons.wikimedia.org/wiki/File:Lake_SaifulMalook.jpeg",
+   "Free Art License 1.3",
+   "https://artlibre.org/licence/lal/en/"
+  ]
+ ]
+}
